@@ -1,128 +1,128 @@
 {
- "updated": "2026-11-27T16:13:06.171Z",
+ "updated": "2026-11-29T14:59:48.477Z",
  "basedOn": 200,
  "topics": [
   {
    "topic": "Jobs",
    "hashtag": "#Jobs",
-   "score": 30.38,
-   "headline": "TRM Labs: Lead Product Manager",
+   "score": 29,
+   "headline": "J.S. Held LLC: Senior Consultant, Program Operations",
    "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/trm-labs-lead-product-manager"
+   "url": "https://weworkremotely.com/remote-jobs/j-s-held-llc-senior-consultant-program-operations"
   },
   {
    "topic": "Business",
    "hashtag": "#Business",
-   "score": 25.27,
-   "headline": "‘Banks, oil giants’: Inside landmark court cases facing listed companies",
+   "score": 20.21,
+   "headline": "Top 10 NMX 100 company CEOs with the largest followers on LinkedIn",
    "source": "Nairametrics",
-   "url": "https://nairametrics.com/2026/11/27/banks-oil-giants-inside-landmark-court-cases-facing-listed-companies/"
+   "url": "https://nairametrics.com/2026/11/29/top-10-nmx-100-company-ceos-with-the-largest-followers-on-linkedin/"
+  },
+  {
+   "topic": "Lagos",
+   "hashtag": "#Lagos",
+   "score": 15.59,
+   "headline": "NDLEA busts UK deportee producing cannabis laced with rat poison in Lagos",
+   "source": "Nairametrics",
+   "url": "https://nairametrics.com/2026/11/29/ndlea-busts-uk-deportee-producing-cannabis-laced-with-rat-poison-in-lagos/"
   },
   {
    "topic": "Tech News",
    "hashtag": "#TechNews",
-   "score": 16.52,
-   "headline": "INEC mock exercise: Everything you need to know about Saturday’s test of BVAS and IReV",
-   "source": "Technext",
-   "url": "https://technext24.com/news/inec-mock-exercise-everything-you-need-to-know/"
+   "score": 14.31,
+   "headline": "GAP Raises $398M Through FIBRA GAP to Fund Airport Expansion",
+   "source": "Ventureburn",
+   "url": "https://ventureburn.com/gap-raises-398m-fibra-airport-expansion/"
+  },
+  {
+   "topic": "Senior",
+   "hashtag": "#Senior",
+   "score": 12.82,
+   "headline": "J.S. Held LLC: Senior Consultant, Program Operations",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/j-s-held-llc-senior-consultant-program-operations"
+  },
+  {
+   "topic": "Ai & Automation",
+   "hashtag": "#AiAutomation",
+   "score": 10.38,
+   "headline": "The Next Wave: Vodacom wants to build Kenya’s AI infrastructure. Who will pay for it?",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/11/29/the-next-wave-vodacom-wants-to-build-kenyas-ai-infrastructure-who-will-pay-for-it/"
+  },
+  {
+   "topic": "Million",
+   "hashtag": "#Million",
+   "score": 8.53,
+   "headline": "NCDMB commissions Monarch Alloys’ Lagos plant after $80 million investment",
+   "source": "Nairametrics",
+   "url": "https://nairametrics.com/2026/11/29/ncdmb-commissions-monarch-alloys-lagos-plant-after-80-million-investment/"
   },
   {
    "topic": "Manager",
    "hashtag": "#Manager",
-   "score": 12.9,
+   "score": 8.11,
    "headline": "TRM Labs: Lead Product Manager",
    "source": "We Work Remotely",
    "url": "https://weworkremotely.com/remote-jobs/trm-labs-lead-product-manager"
   },
   {
-   "topic": "Lagos",
-   "hashtag": "#Lagos",
-   "score": 12.08,
-   "headline": "Dubai is coming to Lagos: Binghatti developer lands at Eko Hotel on 28 November",
-   "source": "Nairametrics",
-   "url": "https://nairametrics.com/2026/11/27/dubai-is-coming-to-lagos-binghatti-developer-lands-at-eko-hotel-on-28-november/"
-  },
-  {
    "topic": "Naija Startups",
    "hashtag": "#NaijaStartups",
-   "score": 12.05,
-   "headline": "Bolt cuts driver commission to 15% in Lagos and Abuja",
+   "score": 8.06,
+   "headline": "Bolt drivers unimpressed by commission cut, demand 10% rate",
    "source": "Benjamin Dada",
-   "url": "https://thecondia.com/bolt-driver-commission-15-percent-lagos-abuja/"
-  },
-  {
-   "topic": "Senior",
-   "hashtag": "#Senior",
-   "score": 11.43,
-   "headline": "Truelogic Software: Senior QA Automation Engineer - Real Estate",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/truelogic-software-senior-qa-automation-engineer-real-estate"
-  },
-  {
-   "topic": "Ai & Automation",
-   "hashtag": "#AiAutomation",
-   "score": 11.05,
-   "headline": "Altair Raises $100 Million to Keep AI Glasses and Wearables Connected All Day",
-   "source": "Ventureburn",
-   "url": "https://ventureburn.com/altair-raises-100-million-connect-ai-devices/"
-  },
-  {
-   "topic": "Million",
-   "hashtag": "#Million",
-   "score": 9.93,
-   "headline": "Altair Raises $100 Million to Keep AI Glasses and Wearables Connected All Day",
-   "source": "Ventureburn",
-   "url": "https://ventureburn.com/altair-raises-100-million-connect-ai-devices/"
-  },
-  {
-   "topic": "Nvidia",
-   "hashtag": "#Nvidia",
-   "score": 7.87,
-   "headline": "US Commerce Department adds Megaspeed to trade blacklist as Huang retakes control of Nvidia",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/policy/1041270/nvidia-megaspeed-commerce-dept-entity-list"
-  },
-  {
-   "topic": "Data",
-   "hashtag": "#Data",
-   "score": 7.81,
-   "headline": "Nigeria and Togo bet $50M to keep West Africa’s data and internet speed at home",
-   "source": "Technext",
-   "url": "https://technext24.com/reviews/nigeria-togo-bet-50m-keep-west-africas-data/"
+   "url": "https://thecondia.com/bolt-commission-cut-15-percent-drivers-react/"
   },
   {
    "topic": "Bolt",
    "hashtag": "#Bolt",
-   "score": 7.65,
-   "headline": "Drivers demand 5% booking fee removal as Bolt slashes commission to 15%",
-   "source": "Technext",
-   "url": "https://technext24.com/news/bolt-slashes-commission-to-15-booking-fee/"
+   "score": 7.53,
+   "headline": "Bolt drivers unimpressed by commission cut, demand 10% rate",
+   "source": "Benjamin Dada",
+   "url": "https://thecondia.com/bolt-commission-cut-15-percent-drivers-react/"
+  },
+  {
+   "topic": "Engineer",
+   "hashtag": "#Engineer",
+   "score": 7.43,
+   "headline": "Arista Networks: BIOS Senior/Lead Software Engineer",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/arista-networks-bios-senior-lead-software-engineer"
   },
   {
    "topic": "Payaza",
    "hashtag": "#Payaza",
-   "score": 7.29,
-   "headline": "Nigerian Fintech Payaza Acquires Ghanaian Commerce Startup Seesail Technologies",
-   "source": "WeeTracker",
-   "url": "https://weetracker.com/2026/11/27/payaza-acquires-seesail-technologies/"
+   "score": 7.19,
+   "headline": "Payaza repays investors ₦88.94bn with commercial paper; here is all that we know",
+   "source": "Technext",
+   "url": "https://technext24.com/news/payaza-repays-investors-88-94bn-papers/"
   },
   {
-   "topic": "Grants & Funding",
-   "hashtag": "#GrantsFunding",
-   "score": 7.16,
-   "headline": "Google for Startups Accelerator: Sovereign AI 2027",
-   "source": "Opportunity Desk",
-   "url": "https://opportunitydesk.org/2026/11/26/google-for-startups-accelerator-sovereign-ai-2027/"
+   "topic": "Data",
+   "hashtag": "#Data",
+   "score": 6.74,
+   "headline": "John Snow Labs: Healthcare Data Scientist (Remote, International)",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/john-snow-labs-healthcare-data-scientist-remote-international"
+  },
+  {
+   "topic": "Ceo",
+   "hashtag": "#Ceo",
+   "score": 6.72,
+   "headline": "Zichis CEO seeks local supply chains to curb Nigeria’s animal feed costs",
+   "source": "Nairametrics",
+   "url": "https://nairametrics.com/2026/11/29/zichis-ceo-seeks-local-supply-chains-to-curb-nigerias-animal-feed-costs/"
   }
  ],
  "tags": [
   "Jobs",
-  "Tech News",
   "Business",
   "AI & Automation",
+  "Tech News",
+  "Design & Social",
   "Naija Startups",
-  "Payments",
   "Grants & Funding",
-  "Security"
+  "Payments"
  ]
 }
