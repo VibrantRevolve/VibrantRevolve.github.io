@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-03T06:09:53.775Z",
+ "updated": "2026-12-03T18:54:55.975Z",
  "basedOn": 200,
  "topics": [
   {
    "topic": "Jobs",
    "hashtag": "#Jobs",
-   "score": 21.57,
+   "score": 19.91,
    "headline": "Upstart: Senior Frontend Software Engineer, Personal Loans",
    "source": "We Work Remotely",
    "url": "https://weworkremotely.com/remote-jobs/upstart-senior-frontend-software-engineer-personal-loans"
@@ -13,7 +13,7 @@
   {
    "topic": "Business",
    "hashtag": "#Business",
-   "score": 17.13,
+   "score": 15.87,
    "headline": "CBN sets N20 million annual renewal fee for IMTOs, tightens remittance rule",
    "source": "Nairametrics",
    "url": "https://nairametrics.com/2026/12/03/cbn-sets-n20-million-annual-renewal-fee-for-imtos-tightens-remittance-rule/"
@@ -21,7 +21,7 @@
   {
    "topic": "Engineer",
    "hashtag": "#Engineer",
-   "score": 12.93,
+   "score": 11.63,
    "headline": "Upstart: Senior Frontend Software Engineer, Personal Loans",
    "source": "We Work Remotely",
    "url": "https://weworkremotely.com/remote-jobs/upstart-senior-frontend-software-engineer-personal-loans"
@@ -29,7 +29,7 @@
   {
    "topic": "Cbn",
    "hashtag": "#Cbn",
-   "score": 12.86,
+   "score": 11.53,
    "headline": "CBN sets N20 million annual renewal fee for IMTOs, tightens remittance rule",
    "source": "Nairametrics",
    "url": "https://nairametrics.com/2026/12/03/cbn-sets-n20-million-annual-renewal-fee-for-imtos-tightens-remittance-rule/"
@@ -37,7 +37,7 @@
   {
    "topic": "Ai & Automation",
    "hashtag": "#AiAutomation",
-   "score": 10.16,
+   "score": 9.39,
    "headline": "Outset Raises $80M Series C to Expand AI Customer Research Platform",
    "source": "Ventureburn",
    "url": "https://ventureburn.com/outset-raises-80m-series-c-ai-customer-research/"
@@ -45,7 +45,7 @@
   {
    "topic": "Manager",
    "hashtag": "#Manager",
-   "score": 10.13,
+   "score": 9.22,
    "headline": "Affirm: IT Product Manager",
    "source": "We Work Remotely",
    "url": "https://weworkremotely.com/remote-jobs/affirm-it-product-manager-1"
@@ -53,31 +53,31 @@
   {
    "topic": "Naija Startups",
    "hashtag": "#NaijaStartups",
-   "score": 9.19,
+   "score": 8.52,
    "headline": "Is AI the reason marketing titles suddenly sound technical?",
    "source": "Benjamin Dada",
    "url": "https://thecondia.com/is-ai-the-reason-marketing-titles-suddenly-sound-technical/"
   },
   {
-   "topic": "Series",
-   "hashtag": "#Series",
-   "score": 9.1,
-   "headline": "Outset Raises $80M Series C to Expand AI Customer Research Platform",
-   "source": "Ventureburn",
-   "url": "https://ventureburn.com/outset-raises-80m-series-c-ai-customer-research/"
-  },
-  {
    "topic": "Senior",
    "hashtag": "#Senior",
-   "score": 8.9,
+   "score": 8.29,
    "headline": "Upstart: Senior Frontend Software Engineer, Personal Loans",
    "source": "We Work Remotely",
    "url": "https://weworkremotely.com/remote-jobs/upstart-senior-frontend-software-engineer-personal-loans"
   },
   {
+   "topic": "Series",
+   "hashtag": "#Series",
+   "score": 8.25,
+   "headline": "Outset Raises $80M Series C to Expand AI Customer Research Platform",
+   "source": "Ventureburn",
+   "url": "https://ventureburn.com/outset-raises-80m-series-c-ai-customer-research/"
+  },
+  {
    "topic": "Lagos",
    "hashtag": "#Lagos",
-   "score": 8.48,
+   "score": 8.01,
    "headline": "NDLEA busts UK deportee producing cannabis laced with rat poison in Lagos",
    "source": "Nairametrics",
    "url": "https://nairametrics.com/2026/11/29/ndlea-busts-uk-deportee-producing-cannabis-laced-with-rat-poison-in-lagos/"
@@ -85,7 +85,7 @@
   {
    "topic": "Tech News",
    "hashtag": "#TechNews",
-   "score": 8.45,
+   "score": 7.98,
    "headline": "7 Best Apps to Create a USDT TRC20 Wallet in Africa",
    "source": "Tech in Africa",
    "url": "https://www.techinafrica.com/7-best-apps-to-create-a-usdt-trc20-wallet-in-africa-2/"
@@ -93,7 +93,7 @@
   {
    "topic": "Grants & Funding",
    "hashtag": "#GrantsFunding",
-   "score": 7.78,
+   "score": 7.21,
    "headline": "United Nations OHCHR Minorities Fellowship Program 2027 (Funded)",
    "source": "Opportunity Desk",
    "url": "https://opportunitydesk.org/2026/12/02/un-ohchr-minorities-fellowship-program-2027/"
@@ -101,7 +101,7 @@
   {
    "topic": "Million",
    "hashtag": "#Million",
-   "score": 7.26,
+   "score": 6.78,
    "headline": "CBN sets N20 million annual renewal fee for IMTOs, tightens remittance rule",
    "source": "Nairametrics",
    "url": "https://nairametrics.com/2026/12/03/cbn-sets-n20-million-annual-renewal-fee-for-imtos-tightens-remittance-rule/"
@@ -109,7 +109,7 @@
   {
    "topic": "Investors",
    "hashtag": "#Investors",
-   "score": 6.11,
+   "score": 5.48,
    "headline": "Investors commit N1.48 trillion to 364-day NTBs as CBN allots N1.39 trillion",
    "source": "Nairametrics",
    "url": "https://nairametrics.com/2026/12/03/investors-commit-n1-48-trillion-to-364-day-ntbs-as-cbn-allots-n1-39-trillion/"
