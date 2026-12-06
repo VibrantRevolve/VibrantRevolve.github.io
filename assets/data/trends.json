@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-05T15:10:23.767Z",
- "basedOn": 200,
+ "updated": "2026-12-06T11:09:39.068Z",
+ "basedOn": 188,
  "topics": [
   {
    "topic": "Jobs",
    "hashtag": "#Jobs",
-   "score": 21.63,
+   "score": 18.7,
    "headline": "Climavision: Senior Staff Product Designer (Design Lead)",
    "source": "We Work Remotely",
    "url": "https://weworkremotely.com/remote-jobs/climavision-senior-staff-product-designer-design-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
@@ -13,7 +13,7 @@
   {
    "topic": "Business",
    "hashtag": "#Business",
-   "score": 17.87,
+   "score": 14.79,
    "headline": "FilmOne’s ‘The Four’ becomes its widest UK release yet after sold-out London premiere, Screen Daily reports",
    "source": "Nairametrics",
    "url": "https://nairametrics.com/2026/12/05/filmones-the-four-becomes-its-widest-uk-release-yet-after-sold-out-london-premiere-screen-daily-reports/"
@@ -21,23 +21,15 @@
   {
    "topic": "Engineer",
    "hashtag": "#Engineer",
-   "score": 16.09,
+   "score": 13.97,
    "headline": "Miratech: Middle Full-Stack Engineer (React, Java)",
    "source": "We Work Remotely",
    "url": "https://weworkremotely.com/remote-jobs/miratech-middle-full-stack-engineer-react-java?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
   },
   {
-   "topic": "Senior",
-   "hashtag": "#Senior",
-   "score": 10.86,
-   "headline": "Climavision: Senior Staff Product Designer (Design Lead)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/climavision-senior-staff-product-designer-design-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
-  },
-  {
    "topic": "Lagos",
    "hashtag": "#Lagos",
-   "score": 10.44,
+   "score": 9.39,
    "headline": "Kenyan Governor Mutahi Kahiga and UAE Consul General Salem Al Jaberi to Join Diplomatic Leaders at GAH Summit in Lagos",
    "source": "Technext",
    "url": "https://technext24.com/news/mutahi-kahiga-al-jaberi-at-gah-summit-in-lagos/"
@@ -45,15 +37,23 @@
   {
    "topic": "Tech News",
    "hashtag": "#TechNews",
-   "score": 10.35,
+   "score": 9.3,
    "headline": "The Yale library worker who saved her wages to back African founders",
    "source": "TechCabal",
    "url": "https://techcabal.com/2026/12/05/jemimah-orevaoghene-morgan-stanley/"
   },
   {
+   "topic": "Senior",
+   "hashtag": "#Senior",
+   "score": 9.29,
+   "headline": "Climavision: Senior Staff Product Designer (Design Lead)",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/climavision-senior-staff-product-designer-design-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
+  },
+  {
    "topic": "Naija Startups",
    "hashtag": "#NaijaStartups",
-   "score": 10.27,
+   "score": 9,
    "headline": "Moove’s Nigeria exit leaves drivers questioning its promise of car ownership",
    "source": "Benjamin Dada",
    "url": "https://thecondia.com/moove-nigeria-driver-paid-5m-questions-35bn-giveaway/"
@@ -61,7 +61,7 @@
   {
    "topic": "Cbn",
    "hashtag": "#Cbn",
-   "score": 9.64,
+   "score": 8.58,
    "headline": "CBN tightens control over Nigeria’s remittance chain with new aggregator, sub-agent rules",
    "source": "Benjamin Dada",
    "url": "https://thecondia.com/cbn-remittance-aggregator-sub-agent-rules/"
@@ -69,7 +69,7 @@
   {
    "topic": "Ai & Automation",
    "hashtag": "#AiAutomation",
-   "score": 8.49,
+   "score": 7.28,
    "headline": "How to train your robot, with Odyssey CEO Oliver Cameron",
    "source": "The Verge",
    "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
@@ -77,7 +77,7 @@
   {
    "topic": "Aecom",
    "hashtag": "#Aecom",
-   "score": 8.25,
+   "score": 6.85,
    "headline": "AECOM: Senior ICT Designer, Remote (US)",
    "source": "We Work Remotely",
    "url": "https://weworkremotely.com/remote-jobs/aecom-senior-ict-designer-remote-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs"
@@ -85,34 +85,34 @@
   {
    "topic": "Miratech",
    "hashtag": "#Miratech",
-   "score": 8.24,
+   "score": 6.84,
    "headline": "Miratech: Middle Full-Stack Engineer (React, Java)",
    "source": "We Work Remotely",
    "url": "https://weworkremotely.com/remote-jobs/miratech-middle-full-stack-engineer-react-java?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
   },
   {
-   "topic": "Million",
-   "hashtag": "#Million",
-   "score": 7.22,
-   "headline": "Binance commits $10 million to crypto security as bitcoin falls below $42,000 on AI fears",
-   "source": "Nairametrics",
-   "url": "https://nairametrics.com/2026/12/05/binance-commits-10-million-to-crypto-security-as-bitcoin-falls-below-42000-on-ai-fears/"
-  },
-  {
    "topic": "Manager",
    "hashtag": "#Manager",
-   "score": 6.83,
+   "score": 6.21,
    "headline": "Affirm: IT Product Manager",
    "source": "We Work Remotely",
    "url": "https://weworkremotely.com/remote-jobs/affirm-it-product-manager-1"
   },
   {
-   "topic": "Grants & Funding",
-   "hashtag": "#GrantsFunding",
-   "score": 6.32,
-   "headline": "Istanbul Photo Awards 2027 ($6,000 prize)",
-   "source": "Opportunity Desk",
-   "url": "https://opportunitydesk.org/2026/12/04/istanbul-photo-awards-2027/"
+   "topic": "Series",
+   "hashtag": "#Series",
+   "score": 5.63,
+   "headline": "Outset Raises $80M Series C to Expand AI Customer Research Platform",
+   "source": "Ventureburn",
+   "url": "https://ventureburn.com/outset-raises-80m-series-c-ai-customer-research/"
+  },
+  {
+   "topic": "Million",
+   "hashtag": "#Million",
+   "score": 5.48,
+   "headline": "Binance commits $10 million to crypto security as bitcoin falls below $42,000 on AI fears",
+   "source": "Nairametrics",
+   "url": "https://nairametrics.com/2026/12/05/binance-commits-10-million-to-crypto-security-as-bitcoin-falls-below-42000-on-ai-fears/"
   }
  ],
  "tags": [
