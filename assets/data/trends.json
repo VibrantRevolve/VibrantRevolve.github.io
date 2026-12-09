@@ -1,127 +1,127 @@
 {
- "updated": "2026-12-06T16:27:01.015Z",
- "basedOn": 186,
+ "updated": "2026-12-09T19:55:11.130Z",
+ "basedOn": 160,
  "topics": [
   {
    "topic": "Jobs",
    "hashtag": "#Jobs",
-   "score": 23.59,
-   "headline": "Veriforce: Software Developer (.NETCore and React)",
+   "score": 19.17,
+   "headline": "Docker: Payroll Analyst",
    "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/veriforce-software-developer-netcore-and-react?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+   "url": "https://weworkremotely.com/remote-jobs/docker-payroll-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   {
    "topic": "Engineer",
    "hashtag": "#Engineer",
-   "score": 21.38,
-   "headline": "Franklin Electric: Technical Support Engineer",
+   "score": 15.73,
+   "headline": "Anthropic: Staff / Senior Data Center Security Engineer",
    "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/franklin-electric-technical-support-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+   "url": "https://weworkremotely.com/remote-jobs/anthropic-staff-senior-data-center-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   {
    "topic": "Business",
    "hashtag": "#Business",
-   "score": 18.54,
-   "headline": "When the banks go offline: Why Africa must prepare for a national cyber resilience era",
+   "score": 15.21,
+   "headline": "Scavengers strip Ogun’s N2.3bn streetlights, plunge highway into darkness",
    "source": "BusinessDay",
-   "url": "https://businessday.ng/life/article/when-the-banks-go-offline-why-africa-must-prepare-for-a-national-cyber-resilience-era/"
-  },
-  {
-   "topic": "Lagos",
-   "hashtag": "#Lagos",
-   "score": 13.63,
-   "headline": "Court orders forfeiture of ex-accountant’s Lagos property, Lexus SUV over alleged payroll fraud",
-   "source": "Nairametrics",
-   "url": "https://nairametrics.com/2026/12/06/court-orders-forfeiture-of-ex-accountants-lagos-property-lexus-suv-over-alleged-payroll-fraud/"
+   "url": "https://businessday.ng/investigation/article/scavengers-strip-oguns-n2-3bn-streetlights-plunge-highway-into-darkness/"
   },
   {
    "topic": "Senior",
    "hashtag": "#Senior",
-   "score": 11.61,
-   "headline": "Intermedia: Senior Fullstack Software Developer",
+   "score": 11.65,
+   "headline": "Anthropic: Staff / Senior Data Center Security Engineer",
    "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/intermedia-senior-fullstack-software-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
-  },
-  {
-   "topic": "Tech News",
-   "hashtag": "#TechNews",
-   "score": 9.73,
-   "headline": "The Next Wave: Who still wants food delivery? Chowdeck’s investors",
-   "source": "TechCabal",
-   "url": "https://techcabal.com/2026/12/06/chowdeck-the-next-wave/"
-  },
-  {
-   "topic": "Ai & Automation",
-   "hashtag": "#AiAutomation",
-   "score": 9.43,
-   "headline": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+   "url": "https://weworkremotely.com/remote-jobs/anthropic-staff-senior-data-center-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   {
    "topic": "Naija Startups",
    "hashtag": "#NaijaStartups",
-   "score": 9.29,
-   "headline": "Tech events happening in Nigeria this December 2026",
+   "score": 11.14,
+   "headline": "Supreme Court moves election petition appeals online ahead of 2027 polls",
    "source": "Benjamin Dada",
-   "url": "https://thecondia.com/tech-events-nigeria-december-2026/"
+   "url": "https://thecondia.com/supreme-court-moves-election-petition-appeals-online-ahead-of-2027-polls/"
+  },
+  {
+   "topic": "Ai & Automation",
+   "hashtag": "#AiAutomation",
+   "score": 9.86,
+   "headline": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+  },
+  {
+   "topic": "Anthropic",
+   "hashtag": "#Anthropic",
+   "score": 8.33,
+   "headline": "Anthropic: Staff / Senior Data Center Security Engineer",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/anthropic-staff-senior-data-center-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+  },
+  {
+   "topic": "Security",
+   "hashtag": "#Security",
+   "score": 7.82,
+   "headline": "Anthropic: Staff / Senior Data Center Security Engineer",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/anthropic-staff-senior-data-center-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   {
    "topic": "Openai",
    "hashtag": "#Openai",
-   "score": 8.96,
-   "headline": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+   "score": 6.08,
+   "headline": "Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production"
   },
   {
-   "topic": "Cbn",
-   "hashtag": "#Cbn",
-   "score": 8.33,
-   "headline": "CBN tightens control over Nigeria’s remittance chain with new aggregator, sub-agent rules",
-   "source": "Benjamin Dada",
-   "url": "https://thecondia.com/cbn-remittance-aggregator-sub-agent-rules/"
+   "topic": "Grants & Funding",
+   "hashtag": "#GrantsFunding",
+   "score": 6.01,
+   "headline": "International Monetary Fund Research Analyst Program (RAP) 2027",
+   "source": "Opportunity Desk",
+   "url": "https://opportunitydesk.org/2026/12/09/imf-research-analyst-program-2027/"
   },
   {
-   "topic": "Intermedia",
-   "hashtag": "#Intermedia",
-   "score": 8.14,
-   "headline": "Intermedia: Forward Deployed Engineer",
+   "topic": "Staff",
+   "hashtag": "#Staff",
+   "score": 6.01,
+   "headline": "Anthropic: Staff / Senior Data Center Security Engineer",
    "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/intermedia-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+   "url": "https://weworkremotely.com/remote-jobs/anthropic-staff-senior-data-center-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
   },
   {
-   "topic": "Aecom",
-   "hashtag": "#Aecom",
-   "score": 6.56,
-   "headline": "AECOM: Senior ICT Designer, Remote (US)",
+   "topic": "Manager",
+   "hashtag": "#Manager",
+   "score": 5.77,
+   "headline": "Dropbox: Senior Product Manager, Web Experience",
    "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/aecom-senior-ict-designer-remote-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs"
+   "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-product-manager-web-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
   },
   {
-   "topic": "Miratech",
-   "hashtag": "#Miratech",
-   "score": 6.55,
-   "headline": "Miratech: Middle Full-Stack Engineer (React, Java)",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/miratech-middle-full-stack-engineer-react-java?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+   "topic": "Million",
+   "hashtag": "#Million",
+   "score": 5.66,
+   "headline": "IATA projects Africa’s airline industry to record $100 million loss in 2027",
+   "source": "Nairametrics",
+   "url": "https://nairametrics.com/2026/12/09/iata-projects-africas-airline-industry-to-record-100-million-loss-in-2027/"
   },
   {
-   "topic": "Chowdeck",
-   "hashtag": "#Chowdeck",
-   "score": 5.9,
-   "headline": "The Next Wave: Who still wants food delivery? Chowdeck’s investors",
-   "source": "TechCabal",
-   "url": "https://techcabal.com/2026/12/06/chowdeck-the-next-wave/"
+   "topic": "Tech News",
+   "hashtag": "#TechNews",
+   "score": 5.62,
+   "headline": "Two in three Nomba business accounts sat idle in Q3 as stablecoin inflows jumped 35.5%",
+   "source": "Technext",
+   "url": "https://technext24.com/reviews/nomba-business-accounts-idle-q3-stablecoin/"
   }
  ],
  "tags": [
-  "Jobs",
-  "Tech News",
   "Business",
-  "Security",
-  "Naija Startups",
   "AI & Automation",
+  "Naija Startups",
+  "Jobs",
+  "Security",
+  "Tech News",
   "Design & Social",
   "Grants & Funding"
  ]
