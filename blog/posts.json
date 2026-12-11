@@ -1,5 +1,590 @@
 [
   {
+    "id": "aafa7c3ca4",
+    "title": "What It Takes to Add Cryptocurrency to an Existing Business",
+    "url": "https://businessday.ng/supported/article/what-it-takes-to-add-cryptocurrency-to-an-existing-business/",
+    "source": "BusinessDay",
+    "kind": "business",
+    "date": "2026-12-10T21:40:54.000Z",
+    "excerpt": "A payment company has spent years building its infrastructure around bank transfers and card transactions. Its accounting software works, employees read more What It Takes to Add Cryptocurrency to an Existing Business",
+    "tag": "Business",
+    "cta": {
+      "label": "Get a business website",
+      "href": "/services/web-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "2428f01339",
+    "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+    "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+    "source": "The Verge",
+    "kind": "news",
+    "date": "2026-12-10T21:28:16.000Z",
+    "excerpt": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to…",
+    "tag": "AI & Automation",
+    "cta": {
+      "label": "Custom software",
+      "href": "/services/software-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "23883b4442",
+    "title": "How to Download, Verify and Print Your INEC PVC Online in Nigeria",
+    "url": "https://thecondia.com/how-to-download-verify-inec-pvc-online/",
+    "source": "Benjamin Dada",
+    "kind": "startups",
+    "date": "2026-12-10T21:26:57.000Z",
+    "excerpt": "Learn who qualifies for an INEC PVC, how to download it, verify it and print it.",
+    "tag": "Naija Startups",
+    "cta": {
+      "label": "Brand your startup",
+      "href": "/brand-studio/"
+    },
+    "take": ""
+  },
+  {
+    "id": "8163b3f105",
+    "title": "Google engineer resigns over ‘reckless pace of AI development’",
+    "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+    "source": "TechCrunch",
+    "kind": "news",
+    "date": "2026-12-10T21:14:59.000Z",
+    "excerpt": "After 14 years at Google, engineer Jeff Klinger has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+    "tag": "AI & Automation",
+    "cta": {
+      "label": "Custom software",
+      "href": "/services/software-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "96c361e6fe",
+    "title": "Greenwheels Africa Raises $12M Debt to Double Its Electric Motorcycle Fleet in Kenya and Ghana",
+    "url": "https://www.techinafrica.com/greenwheels-africa-raises-12m-debt-to-double-its-electric-motorcycle-fleet-in-kenya-and-ghana/",
+    "source": "Tech in Africa",
+    "kind": "news",
+    "date": "2026-12-10T21:14:03.000Z",
+    "excerpt": "Greenwheels Africa, an electric fleet management company operating in Kenya and Ghana, has secured $12 million in senior secured debt. The facility comes from the Africa Go Green Fund (AGG), a climate-focused debt fund managed by Cygnum Capital, and marks the fund’s first investment in the company.…",
+    "tag": "Tech News",
+    "cta": {
+      "label": "Explore our services",
+      "href": "/services/"
+    },
+    "take": ""
+  },
+  {
+    "id": "e43ba28f5d",
+    "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise",
+    "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+    "source": "TechCrunch",
+    "kind": "news",
+    "date": "2026-12-10T21:09:57.000Z",
+    "excerpt": "Rogo, which offers AI powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
+    "tag": "Payments",
+    "cta": {
+      "label": "Ecommerce storefront",
+      "href": "/store/"
+    },
+    "take": ""
+  },
+  {
+    "id": "862afd1dbf",
+    "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+    "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+    "source": "TechCrunch",
+    "kind": "news",
+    "date": "2026-12-10T21:09:39.000Z",
+    "excerpt": "Rep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year.",
+    "tag": "Security",
+    "cta": {
+      "label": "Talk to us",
+      "href": "/contact/"
+    },
+    "take": ""
+  },
+  {
+    "id": "0658fd54d9",
+    "title": "Binance Invites Kenyans to Learn First, Start Small and Sign Up in Minutes",
+    "url": "https://www.techinafrica.com/binance-invites-kenyans-to-learn-first-start-small-and-sign-up-in-minutes/",
+    "source": "Tech in Africa",
+    "kind": "news",
+    "date": "2026-12-10T20:53:11.000Z",
+    "excerpt": "Getting started with crypto is easier than many Kenyans think. Binance, the world’s leading blockchain ecosystem and cryptocurrency exchange is inviting Kenyans to take a simple first step into digital assets by showing how simple it is to learn, start small and sign up. Many Kenyans are curious…",
+    "tag": "Tech News",
+    "cta": {
+      "label": "Explore our services",
+      "href": "/services/"
+    },
+    "take": ""
+  },
+  {
+    "id": "7ea9388f58",
+    "title": "Quidax Becomes Nigeria’s First Fully Registered Digital Assets Exchange",
+    "url": "https://www.techinafrica.com/quidax-becomes-nigerias-first-fully-registered-digital-assets-exchange/",
+    "source": "Tech in Africa",
+    "kind": "news",
+    "date": "2026-12-10T20:44:12.000Z",
+    "excerpt": "Quidax announced that it has received full approval from Nigeria’s Securities and Exchange Commission (SEC). In 2024, Quidax was the first exchange to receive an Approval in Principle from the SEC. Today’s approval marks a new beginning for Nigeria’s regulated digital assets sector. Quidax now…",
+    "tag": "Tech News",
+    "cta": {
+      "label": "Explore our services",
+      "href": "/services/"
+    },
+    "take": ""
+  },
+  {
+    "id": "a4e4209185",
+    "title": "Security flaws expose millions of travellers, world leaders, royals across six countries",
+    "url": "https://businessday.ng/technology/article/security-flaws-expose-millions-of-travellers-world-leaders-royals-across-six-countries/",
+    "source": "BusinessDay",
+    "kind": "business",
+    "date": "2026-12-10T20:42:52.000Z",
+    "excerpt": "…Nigeria’s 3.3m passport records exposed A year-long cybersecurity investigation has uncovered critical vulnerabilities in the immigration, passport and border management read more Security flaws expose millions of travellers, world leaders, royals across six countries",
+    "tag": "Business",
+    "cta": {
+      "label": "Get a business website",
+      "href": "/services/web-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "846b3e1c32",
+    "title": "Stock Market Sell-Off Wipes $1 Trillion Off Wall Street as NVIDIA Slides Again",
+    "url": "https://ventureburn.com/stock-market-sell-off-wipes-1-trillion-nvidia-slides-anthropic/",
+    "source": "Ventureburn",
+    "kind": "news",
+    "date": "2026-12-10T20:12:55.000Z",
+    "excerpt": "The stock market has suffered one of the biggest drops of 2026. The Thursday stock market sell-off wipes $1 trillion from the S&P 500. So what’s going on? A pile-up The post Stock Market Sell-Off Wipes $1 Trillion Off Wall Street as NVIDIA Slides Again appeared first on Ventureburn .",
+    "tag": "Tech News",
+    "cta": {
+      "label": "Explore our services",
+      "href": "/services/"
+    },
+    "take": ""
+  },
+  {
+    "id": "088f8c1484",
+    "title": "Nigerian equities shed N6.1 trillion as cement stocks tumble",
+    "url": "https://nairametrics.com/2026/12/10/breaking-nigerian-equities-shed-n6-1-trillion-as-cement-stocks-tumble/",
+    "source": "Nairametrics",
+    "kind": "business",
+    "date": "2026-12-10T19:35:32.000Z",
+    "excerpt": "Nigerian equities fell sharply on Thursday, December 10, 2026, as losses in Dangote Cement, BUA Cement and Dangote Refinery wiped N6.1 trillion off market capitalisation. The post Nigerian equities shed N6.1 trillion as cement stocks tumble appeared first on Nairametrics .",
+    "tag": "Business",
+    "cta": {
+      "label": "Get a business website",
+      "href": "/services/web-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "d02666a730",
+    "title": "Google’s new Gemini transcription models are built right into the app",
+    "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+    "source": "The Verge",
+    "kind": "news",
+    "date": "2026-12-10T19:29:32.000Z",
+    "excerpt": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's…",
+    "tag": "AI & Automation",
+    "cta": {
+      "label": "Custom software",
+      "href": "/services/software-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "0ef5fff9c4",
+    "title": "Allstate’s website is down again, while agents complain of continued outages",
+    "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
+    "source": "TechCrunch",
+    "kind": "news",
+    "date": "2026-12-10T19:18:10.000Z",
+    "excerpt": "Allstate's tech outage continues, as its website goes down again. Agents said their internal software is still impacted.",
+    "tag": "Web",
+    "cta": {
+      "label": "Website templates",
+      "href": "/store/"
+    },
+    "take": ""
+  },
+  {
+    "id": "c529c74e4c",
+    "title": "Nigeria’s CNG stations hit 128 as FG commissions four new facilities",
+    "url": "https://nairametrics.com/2026/12/10/nigerias-cng-stations-hit-128-as-fg-commissions-four-new-facilities/",
+    "source": "Nairametrics",
+    "kind": "business",
+    "date": "2026-12-10T19:17:43.000Z",
+    "excerpt": "The Federal Government on Thursday commissioned four new Compressed Natural Gas (CNG) stations, expanding the total number of commissioned facilities to 128. The post Nigeria’s CNG stations hit 128 as FG commissions four new facilities appeared first on Nairametrics .",
+    "tag": "Business",
+    "cta": {
+      "label": "Get a business website",
+      "href": "/services/web-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "b4e87c7f7e",
+    "title": "Gemini in Chrome can now automatically apply saved AI skills",
+    "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+    "source": "TechCrunch",
+    "kind": "news",
+    "date": "2026-12-10T18:49:39.000Z",
+    "excerpt": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+    "tag": "AI & Automation",
+    "cta": {
+      "label": "Custom software",
+      "href": "/services/software-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "97cdc769e1",
+    "title": "Oolka Raises $45 Million To Build an AI Finance Agent That Acts for You",
+    "url": "https://ventureburn.com/oolka-raises-45-million-ai-personal-finance-agent/",
+    "source": "Ventureburn",
+    "kind": "news",
+    "date": "2026-12-10T18:20:55.000Z",
+    "excerpt": "Currently, most people have to manage their own loans, repayments and subscriptions. However, because most are untrained for it, a single error on a credit report can set them back The post Oolka Raises $45 Million To Build an AI Finance Agent That Acts for You appeared first on Ventureburn .",
+    "tag": "Payments",
+    "cta": {
+      "label": "Ecommerce storefront",
+      "href": "/store/"
+    },
+    "take": ""
+  },
+  {
+    "id": "205a944d6b",
+    "title": "Nigerian Breweries Celebrates 80 Nigerians with ₦80 Million in 80th Anniversary National Story Collection",
+    "url": "https://nairametrics.com/2026/12/10/nigerian-breweries-celebrates-80-nigerians-with-%e2%82%a680-million-in-80th-anniversary-national-story-collection/",
+    "source": "Nairametrics",
+    "kind": "business",
+    "date": "2026-12-10T17:56:10.000Z",
+    "excerpt": "Eighty Nigerians have emerged as winners of Nigerian Breweries Plc’s 80th Anniversary National Story Collection campaign, with each winner set to receive ₦1 million for sharing memorable experiences and stories reflecting their connections with the company over the years. The campaign, part of…",
+    "tag": "Business",
+    "cta": {
+      "label": "Get a business website",
+      "href": "/services/web-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "94d73c3b3c",
+    "title": "UK cuts overseas recruitment occupations by 84% as government prioritises local workers",
+    "url": "https://nairametrics.com/2026/12/10/uk-cuts-overseas-recruitment-occupations-by-84-as-government-prioritises-local-workers/",
+    "source": "Nairametrics",
+    "kind": "business",
+    "date": "2026-12-10T16:13:21.000Z",
+    "excerpt": "The United Kingdom government has reduced the number of medium-skilled occupations eligible for overseas recruitment under its Temporary Shortage List to 28, representing an 84% decline from approximately 175 occupations previously eligible under the Skilled Worker route. The post UK cuts overseas…",
+    "tag": "Business",
+    "cta": {
+      "label": "Get a business website",
+      "href": "/services/web-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "8aea0c8571",
+    "title": "Senior Sales Engineer, CEE",
+    "url": "https://jobicy.com/jobs/168396-senior-sales-engineer-cee",
+    "source": "Jobicy",
+    "kind": "jobs",
+    "date": "2026-12-10T16:01:41.000Z",
+    "excerpt": "Get to Know Us Horizon3 is a fast-growing cybersecurity company dedicated to the mission of enabling organizations to proactively find and fix and verify exploitable attack vectors before criminals exploit...",
+    "tag": "Jobs",
+    "cta": {
+      "label": "Need a standout CV?",
+      "href": "/services/cv-creation.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "be0a2d5b41",
+    "title": "Cyber Incident Response Manager",
+    "url": "https://jobicy.com/jobs/168395-cyber-incident-response-manager",
+    "source": "Jobicy",
+    "kind": "jobs",
+    "date": "2026-12-10T16:00:39.000Z",
+    "excerpt": "Hey there! We’re Fever, the world’s leading tech platform for culture and live entertainment. Our mission? To democratize access to culture and entertainment. With our proprietary cutting-edge technology and data-driven...",
+    "tag": "Jobs",
+    "cta": {
+      "label": "Need a standout CV?",
+      "href": "/services/cv-creation.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "5af7f28a12",
+    "title": "Senior AI Product Engineer",
+    "url": "https://jobicy.com/jobs/168394-senior-ai-product-engineer",
+    "source": "Jobicy",
+    "kind": "jobs",
+    "date": "2026-12-10T16:00:23.000Z",
+    "excerpt": "Zone & Company Software Consulting LLC (“Zone”) is the ERP-native AI platform for financial operations, purpose-built for organizations running on Oracle NetSuite. We are redefining how finance teams operate by...",
+    "tag": "Jobs",
+    "cta": {
+      "label": "Need a standout CV?",
+      "href": "/services/cv-creation.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "475b02809e",
+    "title": "Engineering Manager, Rewards",
+    "url": "https://jobicy.com/jobs/168393-engineering-manager-rewards",
+    "source": "Jobicy",
+    "kind": "jobs",
+    "date": "2026-12-10T16:00:21.000Z",
+    "excerpt": "Please note that we are unable to consider applications from candidates based in France, Italy, or Germany for this role. Money is moving onto the internet, and the shift has...",
+    "tag": "Jobs",
+    "cta": {
+      "label": "Need a standout CV?",
+      "href": "/services/cv-creation.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "b3fc3e3842",
+    "title": "Sr. Product Marketing Manager, LATAM",
+    "url": "https://jobicy.com/jobs/168392-sr-product-marketing-manager-latam-2",
+    "source": "Jobicy",
+    "kind": "jobs",
+    "date": "2026-12-10T15:59:25.000Z",
+    "excerpt": "Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual’s freedom. OKX is a leading crypto exchange, and the...",
+    "tag": "Jobs",
+    "cta": {
+      "label": "Need a standout CV?",
+      "href": "/services/cv-creation.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "4be2ea4ea7",
+    "title": "Senior Sales Engineer – Majors",
+    "url": "https://jobicy.com/jobs/168390-senior-sales-engineer-majors-2",
+    "source": "Jobicy",
+    "kind": "jobs",
+    "date": "2026-12-10T15:59:07.000Z",
+    "excerpt": "As a Senior Enterprise Sales Engineer, you’ll serve as a trusted technical advisor and strategic partner to both customers and Sales. You’ll lead complex technical evaluations, align solutions to business...",
+    "tag": "Jobs",
+    "cta": {
+      "label": "Need a standout CV?",
+      "href": "/services/cv-creation.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "feab2a9ce0",
+    "title": "Assistant VIP Relationship Manager – Western Europe",
+    "url": "https://jobicy.com/jobs/168389-assistant-vip-relationship-manager-western-europe",
+    "source": "Jobicy",
+    "kind": "jobs",
+    "date": "2026-12-10T15:59:05.000Z",
+    "excerpt": "Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual’s freedom. OKX is a leading crypto exchange, and the...",
+    "tag": "Jobs",
+    "cta": {
+      "label": "Need a standout CV?",
+      "href": "/services/cv-creation.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "e0f7c7cbe8",
+    "title": "Senior Support Engineer",
+    "url": "https://jobicy.com/jobs/168386-senior-support-engineer-5",
+    "source": "Jobicy",
+    "kind": "jobs",
+    "date": "2026-12-10T15:59:00.000Z",
+    "excerpt": "At Sanity.io, we’re building the future of AI-powered Content Operations. Our AI Content Operating System gives teams the freedom to model, create, and automate content the way their business works,...",
+    "tag": "Jobs",
+    "cta": {
+      "label": "Need a standout CV?",
+      "href": "/services/cv-creation.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "8e08b164f1",
+    "title": "VP, Partner Ecosystem",
+    "url": "https://jobicy.com/jobs/168385-vp-partner-ecosystem-2",
+    "source": "Jobicy",
+    "kind": "jobs",
+    "date": "2026-12-10T15:58:58.000Z",
+    "excerpt": "At Instructure, we believe in the power of people to grow and succeed throughout their lives. Our goal is to amplify that power by creating intuitive products that simplify learning...",
+    "tag": "Jobs",
+    "cta": {
+      "label": "Need a standout CV?",
+      "href": "/services/cv-creation.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "3a82d74464",
+    "title": "NUC warns Nigerians against enrolling in seven institutions flagged in Ghana",
+    "url": "https://nairametrics.com/2026/12/10/nuc-warns-nigerians-against-enrolling-in-seven-institutions-flagged-in-ghana/",
+    "source": "Nairametrics",
+    "kind": "business",
+    "date": "2026-12-10T15:30:40.000Z",
+    "excerpt": "The National Universities Commission (NUC) has warned Nigerians against enrolling in seven Nigerian-linked institutions listed as unrecognised by Ghana’s Tertiary Education Commission (GTEC), saying certificates obtained from them are not recognised in Nigeria. The post NUC warns Nigerians against…",
+    "tag": "Business",
+    "cta": {
+      "label": "Get a business website",
+      "href": "/services/web-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "dc186151cf",
+    "title": "Senior Insurance Product Manager, Property",
+    "url": "https://jobicy.com/jobs/168382-senior-insurance-product-manager-property",
+    "source": "Jobicy",
+    "kind": "jobs",
+    "date": "2026-12-10T15:26:33.000Z",
+    "excerpt": "We are looking for a Senior Insurance Product Manager to join our team in creating the most loved insurance on the planet. This is a critical role within the Insurance...",
+    "tag": "Jobs",
+    "cta": {
+      "label": "Need a standout CV?",
+      "href": "/services/cv-creation.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "459eb426e8",
+    "title": "Nigeria’s superior cocoa exports collapse 97.6% to N4.60 billion in Q3 2026",
+    "url": "https://nairametrics.com/2026/12/10/nigerias-superior-cocoa-exports-collapse-97-6-to-n4-60-billion-in-q3-2026/",
+    "source": "Nairametrics",
+    "kind": "business",
+    "date": "2026-12-10T15:12:49.000Z",
+    "excerpt": "Nigeria's exports of superior-quality cocoa beans fell sharply to N4.60 billion in the third quarter of 2026, representing a 97.6% decline from N193.96 billion recorded in the corresponding period of 2025. The post Nigeria’s superior cocoa exports collapse 97.6% to N4.60 billion in Q3 2026 appeared…",
+    "tag": "Business",
+    "cta": {
+      "label": "Get a business website",
+      "href": "/services/web-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "5a2d90eb88",
+    "title": "Court restrains Terrahaptix founders over alleged unauthorised share transfer",
+    "url": "https://thecondia.com/terrahaptix-founders-restrained-over-share-transfer-dispute/",
+    "source": "Benjamin Dada",
+    "kind": "startups",
+    "date": "2026-12-10T11:05:04.000Z",
+    "excerpt": "Terrahaptix's ownership dispute has taken a new turn after a Court restrained co-founders from acting as directors or managing the company over allegations of an unauthorised share transfer.",
+    "tag": "Naija Startups",
+    "cta": {
+      "label": "Brand your startup",
+      "href": "/brand-studio/"
+    },
+    "take": ""
+  },
+  {
+    "id": "e6be820196",
+    "title": "Quidax secures full SEC approval, a first for a Nigerian digital assets exchange",
+    "url": "https://thecondia.com/quidax-secures-full-sec-approval/",
+    "source": "Benjamin Dada",
+    "kind": "startups",
+    "date": "2026-12-10T10:14:50.000Z",
+    "excerpt": "Quidax says it is now fully authorised by Nigeria's SEC, moving beyond the Approval in Principle it received in 2024 under the commission's accelerated regulatory incubation programme.",
+    "tag": "Naija Startups",
+    "cta": {
+      "label": "Brand your startup",
+      "href": "/brand-studio/"
+    },
+    "take": ""
+  },
+  {
+    "id": "7730eea836",
+    "title": "What lending data can tell us about how Nigerian small businesses handle money?",
+    "url": "https://thecondia.com/what-lending-data-reveals-about-nigerian-small-businesses/",
+    "source": "Benjamin Dada",
+    "kind": "startups",
+    "date": "2026-12-10T09:49:13.000Z",
+    "excerpt": "Lending data can reveal more than repayment rates. Elizabeth Oyelade examines how Nigerian SMEs manage cash flow, debt and business finances.",
+    "tag": "Naija Startups",
+    "cta": {
+      "label": "Brand your startup",
+      "href": "/brand-studio/"
+    },
+    "take": ""
+  },
+  {
+    "id": "1aeef63593",
+    "title": "CJF Indigenous Health Journalism Fellowship 2027 ($100,000 stipend)",
+    "url": "https://opportunitydesk.org/2026/12/10/cjf-indigenous-health-journalism-fellowship-2027/",
+    "source": "Opportunity Desk",
+    "kind": "grants",
+    "date": "2026-12-10T04:45:10.000Z",
+    "excerpt": "Deadline: January 22, 2027 Applications are open for the CJF Indigenous Health Journalism Fellowship 2027. The CJF Indigenous Health Journalism Fellowship, in partnership with CMA, is aimed at fostering expert reporting on critical health issues affecting Indigenous communities in Canada. Fellows…",
+    "tag": "Grants & Funding",
+    "cta": {
+      "label": "Need a website for your application?",
+      "href": "/services/web-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "c5f3a854ff",
+    "title": "CJF Black Journalism Fellowships 2027 (up to $35,000)",
+    "url": "https://opportunitydesk.org/2026/12/10/cjf-black-journalism-fellowships-2027/",
+    "source": "Opportunity Desk",
+    "kind": "grants",
+    "date": "2026-12-10T04:23:40.000Z",
+    "excerpt": "Deadline: January 22, 2027 Applications are invited for the Canadian Journalism Foundation (CJF) Black Journalism Fellowships 2027. The fellowships aim to amplify Black voices, improve coverage of Black issues in the news and cultivate future Black media leaders. Each fellowship provides a unique…",
+    "tag": "Grants & Funding",
+    "cta": {
+      "label": "Need a website for your application?",
+      "href": "/services/web-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "a2fbcd9295",
+    "title": "Allbritton Journalism Institute (AJI) Fellowship 2027-2029 (up to $60,000)",
+    "url": "https://opportunitydesk.org/2026/12/10/aji-fellowship-2027-2029/",
+    "source": "Opportunity Desk",
+    "kind": "grants",
+    "date": "2026-12-10T04:06:09.000Z",
+    "excerpt": "Deadline: January 31, 2027 Applications are open for the Allbritton Journalism Institute (AJI) Fellowship 2027-2029. Every September, AJI welcomes a cohort of early-career reporters to D.C. for a two-year fellowship. The program begins with a four-week immersion course in the practical application…",
+    "tag": "Grants & Funding",
+    "cta": {
+      "label": "Need a website for your application?",
+      "href": "/services/web-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "8e870b39ad",
+    "title": "Data & Society New Futures Fellowship 2027 ($10,000 stipend)",
+    "url": "https://opportunitydesk.org/2026/12/10/data-society-new-futures-fellowship-2027/",
+    "source": "Opportunity Desk",
+    "kind": "grants",
+    "date": "2026-12-10T03:47:12.000Z",
+    "excerpt": "Deadline: January 15, 2027 Applications are open for the Data & Society New Futures Fellowship 2027. Data & Society is seeking up to six (6) part-time Fellows who will advance bold policy ideas through the New Futures Fellowship. During the Fellowship (which is fully remote and expected to run from…",
+    "tag": "Grants & Funding",
+    "cta": {
+      "label": "Need a website for your application?",
+      "href": "/services/web-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "2e22d9c68c",
+    "title": "American Innovation Project (AIP) Policy Innovation Fellowship 2027-2028 (Funded)",
+    "url": "https://opportunitydesk.org/2026/12/10/aip-policy-innovation-fellowship-2027-2028/",
+    "source": "Opportunity Desk",
+    "kind": "grants",
+    "date": "2026-12-10T03:09:28.000Z",
+    "excerpt": "Deadline: January 8, 2027 Applications are open for the American Innovation Project (AIP) Policy Innovation Fellowship 2027-2028. The fellowship equips tomorrow’s Hill staff with hands-on education about emerging technologies and their policy implications. AIP is expanding the 2027-2028 cohort to…",
+    "tag": "Grants & Funding",
+    "cta": {
+      "label": "Need a website for your application?",
+      "href": "/services/web-development.html"
+    },
+    "take": ""
+  },
+  {
     "id": "10dca1bcfe",
     "title": "Scavengers strip Ogun’s N2.3bn streetlights, plunge highway into darkness",
     "url": "https://businessday.ng/investigation/article/scavengers-strip-oguns-n2-3bn-streetlights-plunge-highway-into-darkness/",
@@ -622,6 +1207,66 @@
     "kind": "startups",
     "date": "2026-12-08T15:24:27.000Z",
     "excerpt": "Profitable digital health startup Zuri Health buys back 2022 SAFE stakes from early investors using cash flow amid tough African VC exit conditions.",
+    "tag": "Naija Startups",
+    "cta": {
+      "label": "Brand your startup",
+      "href": "/brand-studio/"
+    },
+    "take": ""
+  },
+  {
+    "id": "f863149189",
+    "title": "Payaza taps ex-LemFi executive for Americas expansion",
+    "url": "https://thecondia.com/payaza-appoints-former-lemfi-executive-philip-daniel-americas-expansion/",
+    "source": "Benjamin Dada",
+    "kind": "startups",
+    "date": "2026-12-08T14:30:54.000Z",
+    "excerpt": "Payaza appoints former LemFi executive Philip Daniel to lead growth and expansion in the Americas as the Nigerian fintech scales its international payments business.",
+    "tag": "Naija Startups",
+    "cta": {
+      "label": "Brand your startup",
+      "href": "/brand-studio/"
+    },
+    "take": ""
+  },
+  {
+    "id": "f27e9cf9e8",
+    "title": "AXIAN Investment joins Agrails’ $3.2 million seed round to expand embedded insurance in Africa",
+    "url": "https://thecondia.com/axian-investment-agrails-seed-round/",
+    "source": "Benjamin Dada",
+    "kind": "startups",
+    "date": "2026-12-08T13:36:09.000Z",
+    "excerpt": "Nairobi-based Agrails, which builds embedded insurance infrastructure for emerging markets, has added AXIAN Investment to its $3.2 million seed round",
+    "tag": "Naija Startups",
+    "cta": {
+      "label": "Brand your startup",
+      "href": "/brand-studio/"
+    },
+    "take": ""
+  },
+  {
+    "id": "60c33ffb99",
+    "title": "South Africa’s treasury rates its money laundering prosecutions as weak, 14 months after grey list exit",
+    "url": "https://thecondia.com/south-africa-money-laundering-prosecutions-weak/",
+    "source": "Benjamin Dada",
+    "kind": "startups",
+    "date": "2026-12-08T11:28:52.000Z",
+    "excerpt": "South Africa's National Treasury assessments name fraud and corruption as the most severe threats and record the gaps that remain before the next FATF assessment round.",
+    "tag": "Naija Startups",
+    "cta": {
+      "label": "Brand your startup",
+      "href": "/brand-studio/"
+    },
+    "take": ""
+  },
+  {
+    "id": "b6ecdbb46c",
+    "title": "Sim Shagaya steps down as CEO of uLesson Group as it becomes Candela Education Group",
+    "url": "https://thecondia.com/ulesson-rebrands-candela-education-group-ceo-handover/",
+    "source": "Benjamin Dada",
+    "kind": "startups",
+    "date": "2026-12-08T10:52:30.000Z",
+    "excerpt": "Nigerian edtech firm uLesson Group has renamed itself Candela Education Group as founder Sim Shagaya transitions to Executive Chairman and Iheanyi Akwitti becomes CEO.",
     "tag": "Naija Startups",
     "cta": {
       "label": "Brand your startup",
@@ -2351,651 +2996,6 @@
     "cta": {
       "label": "Brand your startup",
       "href": "/brand-studio/"
-    },
-    "take": ""
-  },
-  {
-    "id": "75bac2ccc9",
-    "title": "Chowdeck raises $21 million Series B to expand across Africa",
-    "url": "https://thecondia.com/chowdeck-raises-21m-series-b/",
-    "source": "Benjamin Dada",
-    "kind": "startups",
-    "date": "2026-12-01T09:16:56.000Z",
-    "excerpt": "Chowdeck raises $21 million in a Series B round to scale Chowstore, expand across Africa and launch financial services for vendors and riders.",
-    "tag": "Naija Startups",
-    "cta": {
-      "label": "Brand your startup",
-      "href": "/brand-studio/"
-    },
-    "take": ""
-  },
-  {
-    "id": "010006debc",
-    "title": "Verto gets Malta payments licence, plans to onboard European businesses in 2027",
-    "url": "https://thecondia.com/verto-gets-malta-payments-licence/",
-    "source": "Benjamin Dada",
-    "kind": "startups",
-    "date": "2026-11-30T14:43:09.000Z",
-    "excerpt": "Verto secures a Malta payments licence, paving the way to onboard European businesses in 2027 with SEPA collections and payouts to African markets.",
-    "tag": "Naija Startups",
-    "cta": {
-      "label": "Brand your startup",
-      "href": "/brand-studio/"
-    },
-    "take": ""
-  },
-  {
-    "id": "c8dfcc7c71",
-    "title": "His parents wanted an engineer. He became an international designer",
-    "url": "https://thecondia.com/shalom-jacobs-international-design-career/",
-    "source": "Benjamin Dada",
-    "kind": "startups",
-    "date": "2026-11-30T09:37:28.000Z",
-    "excerpt": "Shalom Jacobs buried his love for design to please his parents, who wanted an engineer. In this Level Up edition, he explains how he found his way back, what international companies look for in designers, and how he fits AI into his work.",
-    "tag": "Naija Startups",
-    "cta": {
-      "label": "Brand your startup",
-      "href": "/brand-studio/"
-    },
-    "take": ""
-  },
-  {
-    "id": "a26c5909fe",
-    "title": "J.S. Held LLC: Senior Consultant, Program Operations",
-    "url": "https://weworkremotely.com/remote-jobs/j-s-held-llc-senior-consultant-program-operations",
-    "source": "We Work Remotely",
-    "kind": "jobs",
-    "date": "2026-11-29T14:40:49.000Z",
-    "excerpt": "Headquarters: Jericho, NY, United States Company Description Are you looking to join an organization that is growing and dynamic? What about a high-energy, collaborative environment that rewards hard work? J.S. Held is a global consulting firm that combines technical, scientific, financial, and…",
-    "tag": "Jobs",
-    "cta": {
-      "label": "Need a standout CV?",
-      "href": "/services/cv-creation.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "bceefa5e15",
-    "title": "Top 10 NMX 100 company CEOs with the largest followers on LinkedIn",
-    "url": "https://nairametrics.com/2026/11/29/top-10-nmx-100-company-ceos-with-the-largest-followers-on-linkedin/",
-    "source": "Nairametrics",
-    "kind": "business",
-    "date": "2026-11-29T14:31:05.000Z",
-    "excerpt": "The chief executives of Nigeria’s largest companies command varying levels of visibility on LinkedIn, the professional networking platform increasingly used by business leaders to communicate corporate strategy, industry developments and investment priorities. The post Top 10 NMX 100 company CEOs…",
-    "tag": "Business",
-    "cta": {
-      "label": "Get a business website",
-      "href": "/services/web-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "de1a8edb9a",
-    "title": "Altisource: Specialist, Trustee Operations",
-    "url": "https://weworkremotely.com/remote-jobs/altisource-specialist-trustee-operations",
-    "source": "We Work Remotely",
-    "kind": "jobs",
-    "date": "2026-11-29T14:20:51.000Z",
-    "excerpt": "Headquarters: United States, UNITED STATES, United States Company Description We are seeking a Foreclosure Operations Specialist to provide non-legal, back-office operational support for residential foreclosure matters. The role will support foreclosure files from referral through sale by performing…",
-    "tag": "Jobs",
-    "cta": {
-      "label": "Need a standout CV?",
-      "href": "/services/cv-creation.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "50d2b3a868",
-    "title": "The Next Wave: Vodacom wants to build Kenya’s AI infrastructure. Who will pay for it?",
-    "url": "https://techcabal.com/2026/11/29/the-next-wave-vodacom-wants-to-build-kenyas-ai-infrastructure-who-will-pay-for-it/",
-    "source": "TechCabal",
-    "kind": "news",
-    "date": "2026-11-29T14:19:48.000Z",
-    "excerpt": "Vodacom's plan to build data centres in Kenya has a demand problem.",
-    "tag": "AI & Automation",
-    "cta": {
-      "label": "Custom software",
-      "href": "/services/software-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "423780c0c2",
-    "title": "Ex-convict arrested over rat-poison cannabis as elderly drug dealers nabbed in nationwide sweep",
-    "url": "https://businessday.ng/news/article/ex-convict-arrested-over-rat-poison-cannabis-as-elderly-drug-dealers-nabbed-in-nationwide-sweep/",
-    "source": "BusinessDay",
-    "kind": "business",
-    "date": "2026-11-29T14:03:14.000Z",
-    "excerpt": "Operatives of the National Drug Law Enforcement Agency (NDLEA) have arrested Rilwan Bankole, a 46-year-old ex-convict, for making colos, a read more Ex-convict arrested over rat-poison cannabis as elderly drug dealers nabbed in nationwide sweep",
-    "tag": "Business",
-    "cta": {
-      "label": "Get a business website",
-      "href": "/services/web-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "b089640dff",
-    "title": "Averna: Test Equipment Planner (English version)",
-    "url": "https://weworkremotely.com/remote-jobs/averna-test-equipment-planner-english-version",
-    "source": "We Work Remotely",
-    "kind": "jobs",
-    "date": "2026-11-29T14:01:00.000Z",
-    "excerpt": "Headquarters: Montréal, QC, Canada Company Description As of January 2026, Averna and Spherea joined forces to form the Spherea Group. A global Test & Quality Solution leader, Averna Powered by Spherea partners with product designers, developers and manufacturers to help them achieve higher product…",
-    "tag": "Jobs",
-    "cta": {
-      "label": "Need a standout CV?",
-      "href": "/services/cv-creation.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "2a7f687f01",
-    "title": "Cielo: Recruiter-Financial Services",
-    "url": "https://weworkremotely.com/remote-jobs/cielo-recruiter-financial-services",
-    "source": "We Work Remotely",
-    "kind": "jobs",
-    "date": "2026-11-29T13:41:14.000Z",
-    "excerpt": "Headquarters: Wauwatosa, WI, United States Company Description Are you ready to accelerate your career? As a Cielo Recruiter , you will be responsible for service excellence throughout the recruitment cycle. You will act as a brand ambassador for the client, focusing on delivering exceptional talent…",
-    "tag": "Jobs",
-    "cta": {
-      "label": "Need a standout CV?",
-      "href": "/services/cv-creation.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "6974c60449",
-    "title": "SGS: Freelance Social Systems Lead Auditor",
-    "url": "https://weworkremotely.com/remote-jobs/sgs-freelance-social-systems-lead-auditor",
-    "source": "We Work Remotely",
-    "kind": "jobs",
-    "date": "2026-11-29T13:20:49.000Z",
-    "excerpt": "Headquarters: UK Field Based, , United Kingdom Company Description We are SGS – the world's leading testing, inspection and certification company. We are recognized as the global benchmark for sustainability, quality and integrity. Our 100,000 employees operate a network of 2,600 offices and…",
-    "tag": "Jobs",
-    "cta": {
-      "label": "Need a standout CV?",
-      "href": "/services/cv-creation.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "c7b560c900",
-    "title": "NDLEA busts UK deportee producing cannabis laced with rat poison in Lagos",
-    "url": "https://nairametrics.com/2026/11/29/ndlea-busts-uk-deportee-producing-cannabis-laced-with-rat-poison-in-lagos/",
-    "source": "Nairametrics",
-    "kind": "business",
-    "date": "2026-11-29T13:18:57.000Z",
-    "excerpt": "The National Drug Law Enforcement Agency (NDLEA) has arrested a 46-year-old UK deportee and former convict, Rilwan Bankole, for allegedly producing a synthetic strain of cannabis known as Colorado or Colos, which he laces with rat poison. The post NDLEA busts UK deportee producing cannabis laced…",
-    "tag": "Business",
-    "cta": {
-      "label": "Get a business website",
-      "href": "/services/web-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "5092ff0443",
-    "title": "John Snow Labs: Healthcare Data Scientist (Remote, International)",
-    "url": "https://weworkremotely.com/remote-jobs/john-snow-labs-healthcare-data-scientist-remote-international",
-    "source": "We Work Remotely",
-    "kind": "jobs",
-    "date": "2026-11-29T13:00:58.000Z",
-    "excerpt": "Headquarters: Remote, Remote, United Kingdom Company Description John Snow Labs is looking for senior healthcare data scientists to build clinical LLM and NLP pipelines for more than 500 enterprise customers in healthcare and life sciences. This is a remote contract of at least 30 hours a week, open…",
-    "tag": "Jobs",
-    "cta": {
-      "label": "Need a standout CV?",
-      "href": "/services/cv-creation.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "02351bd485",
-    "title": "Zichis CEO seeks local supply chains to curb Nigeria’s animal feed costs",
-    "url": "https://nairametrics.com/2026/11/29/zichis-ceo-seeks-local-supply-chains-to-curb-nigerias-animal-feed-costs/",
-    "source": "Nairametrics",
-    "kind": "business",
-    "date": "2026-11-29T12:43:32.000Z",
-    "excerpt": "Nigeria's animal feed industry needs stronger domestic raw-material supply chains, increased investment in agricultural storage and structured partnerships with farmers to reduce manufacturers' exposure to seasonal price fluctuations and supply disruptions. The post Zichis CEO seeks local supply…",
-    "tag": "Business",
-    "cta": {
-      "label": "Get a business website",
-      "href": "/services/web-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "801b622bf7",
-    "title": "Xplor: Financial Accountant (12 Month FTC)",
-    "url": "https://weworkremotely.com/remote-jobs/xplor-financial-accountant-12-month-ftc",
-    "source": "We Work Remotely",
-    "kind": "jobs",
-    "date": "2026-11-29T12:41:18.000Z",
-    "excerpt": "Headquarters: Newcastle upon Tyne, England, United Kingdom Company Description Xplor Technologies powers the experiences at the heart of everyday life. Through modern vertical software, embedded payments, and AI-powered capabilities, we help businesses in fitness, recreation, golf and club, field…",
-    "tag": "Jobs",
-    "cta": {
-      "label": "Need a standout CV?",
-      "href": "/services/cv-creation.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "996dac4574",
-    "title": "Arista Networks: BIOS Senior/Lead Software Engineer",
-    "url": "https://weworkremotely.com/remote-jobs/arista-networks-bios-senior-lead-software-engineer",
-    "source": "We Work Remotely",
-    "kind": "jobs",
-    "date": "2026-11-29T12:20:48.000Z",
-    "excerpt": "Headquarters: Vancouver, BC, Canada Company Description Arista Networks is an industry leader in data-driven, client-to-cloud networking for large data center, campus and routing environments. What sets us apart is our relentless pursuit of innovation. We leverage the latest advancements in cloud…",
-    "tag": "Jobs",
-    "cta": {
-      "label": "Need a standout CV?",
-      "href": "/services/cv-creation.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "b8d44b31f9",
-    "title": "Arista Networks: Expert/Principal Software Engineer",
-    "url": "https://weworkremotely.com/remote-jobs/arista-networks-expert-principal-software-engineer",
-    "source": "We Work Remotely",
-    "kind": "jobs",
-    "date": "2026-11-29T12:00:48.000Z",
-    "excerpt": "Headquarters: Vancouver, BC, Canada Company Description Arista Networks is an industry leader in data-driven, client-to-cloud networking for large data center, campus and routing environments. What sets us apart is our relentless pursuit of innovation. We leverage the latest advancements in cloud…",
-    "tag": "Jobs",
-    "cta": {
-      "label": "Need a standout CV?",
-      "href": "/services/cv-creation.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "19693d2805",
-    "title": "Arista Networks: Senior/Lead Software Engineer (Packet Forwarding Engines)",
-    "url": "https://weworkremotely.com/remote-jobs/arista-networks-senior-lead-software-engineer-packet-forwarding-engines",
-    "source": "We Work Remotely",
-    "kind": "jobs",
-    "date": "2026-11-29T11:40:48.000Z",
-    "excerpt": "Headquarters: Vancouver, BC, Canada Company Description Arista Networks is an industry leader in data-driven, client-to-cloud networking for large data center, campus and routing environments. What sets us apart is our relentless pursuit of innovation. We leverage the latest advancements in cloud…",
-    "tag": "Jobs",
-    "cta": {
-      "label": "Need a standout CV?",
-      "href": "/services/cv-creation.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "127b419f52",
-    "title": "NCDMB commissions Monarch Alloys’ Lagos plant after $80 million investment",
-    "url": "https://nairametrics.com/2026/11/29/ncdmb-commissions-monarch-alloys-lagos-plant-after-80-million-investment/",
-    "source": "Nairametrics",
-    "kind": "business",
-    "date": "2026-11-29T11:31:10.000Z",
-    "excerpt": "The Nigerian Content Development and Monitoring Board (NCDMB) has commissioned a Concrete Weight Coating (CWC) plant operated by Monarch Alloys Limited in Ikorodu, Lagos State, as the company disclosed an investment of approximately $80 million in Nigeria’s oil and gas industry. The post NCDMB…",
-    "tag": "Business",
-    "cta": {
-      "label": "Get a business website",
-      "href": "/services/web-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "aff8005bb5",
-    "title": "Nigerian FMCG stocks rally 71.4% as sector begins real growth recovery – SBG Securities",
-    "url": "https://nairametrics.com/2026/11/29/nigerian-fmcg-stocks-rally-71-4-as-sector-begins-real-growth-recovery-sbg-securities/",
-    "source": "Nairametrics",
-    "kind": "business",
-    "date": "2026-11-29T10:12:22.000Z",
-    "excerpt": "Nigeria’s leading fast-moving consumer goods (FMCG) stocks gained an average 71.4% in naira terms between November 2025 and November 2026, slightly outperforming the Nigerian Exchange (NGX) All Share Index, which rose 68.7% over the same period. The post Nigerian FMCG stocks rally 71.4% as sector…",
-    "tag": "Business",
-    "cta": {
-      "label": "Get a business website",
-      "href": "/services/web-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "058b148571",
-    "title": "Moniepoint CEO warns AI could displace millions of white-collar workers",
-    "url": "https://nairametrics.com/2026/11/29/moniepoint-ceo-warns-ai-could-displace-millions-of-white-collar-workers/",
-    "source": "Nairametrics",
-    "kind": "business",
-    "date": "2026-11-29T09:55:08.000Z",
-    "excerpt": "The Chief Executive Officer of Moniepoint, Tosin Eniolorunda, has raised concerns over the potential impact of artificial intelligence (AI) on white-collar employment, warning that millions of professionals could face job displacement as the technology increasingly takes over cognitive tasks. The…",
-    "tag": "Business",
-    "cta": {
-      "label": "Get a business website",
-      "href": "/services/web-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "4f03fb2372",
-    "title": "EXCLUSIVE: MA’AM Energy, FCCPC ‘clash in court’ over Geregu ‘transaction’ probe",
-    "url": "https://nairametrics.com/2026/11/29/exclusive-maam-energy-fccpc-clash-in-court-over-geregu-transaction-probe/",
-    "source": "Nairametrics",
-    "kind": "business",
-    "date": "2026-11-29T09:37:44.000Z",
-    "excerpt": "MA’AM Energy Limited and the Federal Competition and Consumer Protection Commission (FCCPC) have filed court processes, arguing over the Commission’s summons and investigation notice concerning the acquisition of Geregu Power Plc, Nairametrics exclusively reports. The post EXCLUSIVE: MA’AM Energy,…",
-    "tag": "Business",
-    "cta": {
-      "label": "Get a business website",
-      "href": "/services/web-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "c26864e3ac",
-    "title": "GAP Raises $398M Through FIBRA GAP to Fund Airport Expansion",
-    "url": "https://ventureburn.com/gap-raises-398m-fibra-airport-expansion/",
-    "source": "Ventureburn",
-    "kind": "news",
-    "date": "2026-11-29T06:07:59.000Z",
-    "excerpt": "GAP Raises $398M Through FIBRA GAP Offering Grupo Aeroportuario del Pacífico (GAP) has successfully raised 7.82 billion pesos (approximately US$398 million) from its FIBRA GAP public offering. The airport group, The post GAP Raises $398M Through FIBRA GAP to Fund Airport Expansion appeared first on…",
-    "tag": "Tech News",
-    "cta": {
-      "label": "Explore our services",
-      "href": "/services/"
-    },
-    "take": ""
-  },
-  {
-    "id": "ebef124f72",
-    "title": "Harbinger Secures $340M to Expand Electric Truck Production",
-    "url": "https://ventureburn.com/harbinger-secures-340m-electric-truck-expansion/",
-    "source": "Ventureburn",
-    "kind": "news",
-    "date": "2026-11-29T05:30:00.000Z",
-    "excerpt": "Harbinger Adds Debt Financing Following Series D Harbinger, American electric commercial vehicle and industrial technology manufacturer has secured more than $100 million in additional financing following its $240 million Series The post Harbinger Secures $340M to Expand Electric Truck Production…",
-    "tag": "Tech News",
-    "cta": {
-      "label": "Explore our services",
-      "href": "/services/"
-    },
-    "take": ""
-  },
-  {
-    "id": "995886d9e1",
-    "title": "INEC mock exercise: BVAS performs smoothly in Lagos; faults, absent officials and low turnout affect many states",
-    "url": "https://technext24.com/news/inec-mock-exercise-bvas-perform-smoothly-lagos/",
-    "source": "Technext",
-    "kind": "news",
-    "date": "2026-11-28T20:12:36.000Z",
-    "excerpt": "The Independent National Electoral Commission (INEC) has staged its nationwide mock accreditation and result upload exercise, the last…",
-    "tag": "Tech News",
-    "cta": {
-      "label": "Explore our services",
-      "href": "/services/"
-    },
-    "take": ""
-  },
-  {
-    "id": "5abb7c7837",
-    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-    "source": "TechCrunch",
-    "kind": "news",
-    "date": "2026-11-28T17:46:47.000Z",
-    "excerpt": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-    "tag": "AI & Automation",
-    "cta": {
-      "label": "Custom software",
-      "href": "/services/software-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "1fb67f66e9",
-    "title": "This new sports app is designed specifically for women’s sports",
-    "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
-    "source": "TechCrunch",
-    "kind": "news",
-    "date": "2026-11-28T16:43:39.000Z",
-    "excerpt": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
-    "tag": "Design & Social",
-    "cta": {
-      "label": "Design assets",
-      "href": "/store/"
-    },
-    "take": ""
-  },
-  {
-    "id": "1504649fb3",
-    "title": "Bolt drivers unimpressed by commission cut, demand 10% rate",
-    "url": "https://thecondia.com/bolt-commission-cut-15-percent-drivers-react/",
-    "source": "Benjamin Dada",
-    "kind": "startups",
-    "date": "2026-11-28T15:12:00.000Z",
-    "excerpt": "Despite a recent reduction in the commission it charges, ride-hailing drivers who spoke to Condia insist on a 10% commission.",
-    "tag": "Naija Startups",
-    "cta": {
-      "label": "Brand your startup",
-      "href": "/brand-studio/"
-    },
-    "take": ""
-  },
-  {
-    "id": "1ec26a5eb7",
-    "title": "FATE Foundation Youth Entrepreneurship Incubation Programme (YEIP) 2027",
-    "url": "https://opportunitydesk.org/2026/11/28/youth-entrepreneurship-incubation-programme-2027/",
-    "source": "Opportunity Desk",
-    "kind": "grants",
-    "date": "2026-11-28T14:44:18.000Z",
-    "excerpt": "Deadline: January 16, 2027 Applications for the Youth Entrepreneurship Incubation Programme (YEIP) 2027 are now open. The Youth Entrepreneurship Incubation Programme (YEIP) is a free programme supported by Citi Foundation, designed to equip young Nigerians aged 18–35 with the financial literacy,…",
-    "tag": "Grants & Funding",
-    "cta": {
-      "label": "Need a website for your application?",
-      "href": "/services/web-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "753a74951e",
-    "title": "Harry Frank Guggenheim African Fellow Awards 2027-2028 ($10,000 grant)",
-    "url": "https://opportunitydesk.org/2026/11/28/harry-frank-guggenheim-african-fellow-awards-2027-2028/",
-    "source": "Opportunity Desk",
-    "kind": "grants",
-    "date": "2026-11-28T14:25:08.000Z",
-    "excerpt": "Deadline: January 15, 2027 Applications are open for the Harry Frank Guggenheim African Fellow Awards 2027-2028. The Harry Frank Guggenheim African Fellow Awards (formerly the Harry Frank Guggenheim Young African Scholars) recognize African doctoral candidates studying aspects of violence on or…",
-    "tag": "Grants & Funding",
-    "cta": {
-      "label": "Need a website for your application?",
-      "href": "/services/web-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "765ab0a36b",
-    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-    "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-    "source": "TechCrunch",
-    "kind": "news",
-    "date": "2026-11-28T14:00:00.000Z",
-    "excerpt": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-    "tag": "AI & Automation",
-    "cta": {
-      "label": "Custom software",
-      "href": "/services/software-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "07a0b16848",
-    "title": "How two brothers turned a brokerage business into a cross-border payments fintech",
-    "url": "https://techcabal.com/2026/11/28/80eight-day-1-1000/",
-    "source": "TechCabal",
-    "kind": "news",
-    "date": "2026-11-28T10:42:24.000Z",
-    "excerpt": "80eight began as a brokerage firm and is now a cross border fintech that processes approximately $18 million in monthly transactions.",
-    "tag": "Payments",
-    "cta": {
-      "label": "Ecommerce storefront",
-      "href": "/store/"
-    },
-    "take": ""
-  },
-  {
-    "id": "5433f5f2a6",
-    "title": "A practical guide to getting value out of tech events",
-    "url": "https://thecondia.com/how-to-get-value-from-tech-events/",
-    "source": "Benjamin Dada",
-    "kind": "startups",
-    "date": "2026-11-28T09:10:37.000Z",
-    "excerpt": "Tech events are getting more expensive for sponsors and attendees alike. Marketers, founders and communications professionals explain how to choose the right ones, work the room and turn conversations into results.",
-    "tag": "Naija Startups",
-    "cta": {
-      "label": "Brand your startup",
-      "href": "/brand-studio/"
-    },
-    "take": ""
-  },
-  {
-    "id": "62e60fad06",
-    "title": "Crypto Margin Trading: How Platform Rules Differ from Trading Strategies",
-    "url": "https://ventureburn.com/crypto-margin-trading-how-platform-rules-differ-from-trading-strategies/",
-    "source": "Ventureburn",
-    "kind": "news",
-    "date": "2026-11-27T23:23:02.000Z",
-    "excerpt": "An account may have enough collateral for a new position yet have no plan for it. The exchange can assess the first point through its rules. The second concerns the The post Crypto Margin Trading: How Platform Rules Differ from Trading Strategies appeared first on Ventureburn .",
-    "tag": "Tech News",
-    "cta": {
-      "label": "Explore our services",
-      "href": "/services/"
-    },
-    "take": ""
-  },
-  {
-    "id": "095b876007",
-    "title": "Lumepay discloses $6 million pre-seed as it takes cross-border payments into Kenya",
-    "url": "https://www.techinafrica.com/lumepay-discloses-6-million-pre-seed-as-it-takes-cross-border-payments-into-kenya/",
-    "source": "Tech in Africa",
-    "kind": "news",
-    "date": "2026-11-27T22:55:56.000Z",
-    "excerpt": "Cape Town fintech Lumepay has disclosed a $6 million pre-seed round to fund its cross-border payments business. Founder-led angels and South African fintech investors put up the money at the start of 2026, and the company has not identified a lead. A further $10 million or so sits in a capital…",
-    "tag": "Payments",
-    "cta": {
-      "label": "Ecommerce storefront",
-      "href": "/store/"
-    },
-    "take": ""
-  },
-  {
-    "id": "05067824c9",
-    "title": "Why Melas Beauty Is Building a Beauty Store for the African and Caribbean Diaspora in the UK",
-    "url": "https://www.techinafrica.com/why-melas-beauty-is-building-a-beauty-store-for-the-african-and-caribbean-diaspora-in-the-uk/",
-    "source": "Tech in Africa",
-    "kind": "news",
-    "date": "2026-11-27T22:25:56.000Z",
-    "excerpt": "A bathroom shelf can tell a surprisingly personal story. It might be a body lotion first recommended by a relative in Lagos, a hair product used since childhood in London, a Korean serum discovered online, or a French pharmacy cleanser bought on a friend’s advice. Together, those products make up…",
-    "tag": "Tech News",
-    "cta": {
-      "label": "Explore our services",
-      "href": "/services/"
-    },
-    "take": ""
-  },
-  {
-    "id": "11590ddfa4",
-    "title": "Payaza repays investors ₦88.94bn with commercial paper; here is all that we know",
-    "url": "https://technext24.com/news/payaza-repays-investors-88-94bn-papers/",
-    "source": "Technext",
-    "kind": "news",
-    "date": "2026-11-27T20:41:38.000Z",
-    "excerpt": "Nigerian payments company Payaza Africa Limited has marked a significant milestone by repaying ₦88.94 billion (about $66 million)…",
-    "tag": "Payments",
-    "cta": {
-      "label": "Ecommerce storefront",
-      "href": "/store/"
-    },
-    "take": ""
-  },
-  {
-    "id": "54310c0b76",
-    "title": "TRM Labs: Lead Product Manager",
-    "url": "https://weworkremotely.com/remote-jobs/trm-labs-lead-product-manager",
-    "source": "We Work Remotely",
-    "kind": "jobs",
-    "date": "2026-11-27T16:00:41.000Z",
-    "excerpt": "Headquarters: United States Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat…",
-    "tag": "Jobs",
-    "cta": {
-      "label": "Need a standout CV?",
-      "href": "/services/cv-creation.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "0d1d34957a",
-    "title": "INEC mock exercise: Everything you need to know about Saturday’s test of BVAS and IReV",
-    "url": "https://technext24.com/news/inec-mock-exercise-everything-you-need-to-know/",
-    "source": "Technext",
-    "kind": "news",
-    "date": "2026-11-27T16:00:00.000Z",
-    "excerpt": "The Independent National Electoral Commission (INEC) will on Saturday run a nationwide mock exercise to test the Bimodal…",
-    "tag": "Tech News",
-    "cta": {
-      "label": "Explore our services",
-      "href": "/services/"
-    },
-    "take": ""
-  },
-  {
-    "id": "109aa7fd59",
-    "title": "‘Banks, oil giants’: Inside landmark court cases facing listed companies",
-    "url": "https://nairametrics.com/2026/11/27/banks-oil-giants-inside-landmark-court-cases-facing-listed-companies/",
-    "source": "Nairametrics",
-    "kind": "business",
-    "date": "2026-11-27T15:59:36.000Z",
-    "excerpt": "Public companies listed on the Nigerian Exchange (NGX) and other foreign stock exchanges often face or initiate compliance-related and enforcement litigation in Nigeria in line with relevant laws and regulatory requirements. The post ‘Banks, oil giants’: Inside landmark court cases facing listed…",
-    "tag": "Business",
-    "cta": {
-      "label": "Get a business website",
-      "href": "/services/web-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "c205df1049",
-    "title": "Samsung and SIMS Nigeria announce massive Black Friday Sales Campaign with up to 80% off premium products",
-    "url": "https://nairametrics.com/2026/11/27/samsung-and-sims-nigeria-announce-massive-black-friday-sales-campaign-with-up-to-80-off-premium-products/",
-    "source": "Nairametrics",
-    "kind": "business",
-    "date": "2026-11-27T15:56:36.000Z",
-    "excerpt": "Global technology leader Samsung, in strategic partnership with Nigeria’s leading consumer electronics marketing company, SIMS Nigeria Limited, has announced an exciting two-day Black Friday sales campaign offering Nigerian consumers up to 80% off on a wide range of authentic Samsung products.…",
-    "tag": "Business",
-    "cta": {
-      "label": "Get a business website",
-      "href": "/services/web-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "c9fea7c339",
-    "title": "ClickUp: Market Development Representative",
-    "url": "https://weworkremotely.com/remote-jobs/clickup-market-development-representative",
-    "source": "We Work Remotely",
-    "kind": "jobs",
-    "date": "2026-11-27T15:44:59.000Z",
-    "excerpt": "Headquarters: Philippines At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we…",
-    "tag": "Jobs",
-    "cta": {
-      "label": "Need a standout CV?",
-      "href": "/services/cv-creation.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "100db6a5c4",
-    "title": "Oscilar: VP of Engineering",
-    "url": "https://weworkremotely.com/remote-jobs/oscilar-vp-of-engineering",
-    "source": "We Work Remotely",
-    "kind": "jobs",
-    "date": "2026-11-27T15:44:08.000Z",
-    "excerpt": "Headquarters: Remote Vice President of Engineering Shape the future of trust in the age of AI At Oscilar, we're building the most advanced AI Risk Decisioning™ Platform. Banks, fintechs, and digitally native organizations rely on us to manage their fraud, credit, and compliance risk with the power…",
-    "tag": "Jobs",
-    "cta": {
-      "label": "Need a standout CV?",
-      "href": "/services/cv-creation.html"
     },
     "take": ""
   }

@@ -1,128 +1,128 @@
 {
- "updated": "2026-12-09T21:51:15.581Z",
- "basedOn": 160,
+ "updated": "2026-12-10T21:56:05.908Z",
+ "basedOn": 200,
  "topics": [
   {
    "topic": "Jobs",
    "hashtag": "#Jobs",
-   "score": 18.91,
-   "headline": "Docker: Payroll Analyst",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/docker-payroll-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-  },
-  {
-   "topic": "Engineer",
-   "hashtag": "#Engineer",
-   "score": 15.54,
-   "headline": "Anthropic: Staff / Senior Data Center Security Engineer",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/anthropic-staff-senior-data-center-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+   "score": 23.74,
+   "headline": "Senior Sales Engineer, CEE",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/168396-senior-sales-engineer-cee"
   },
   {
    "topic": "Business",
    "hashtag": "#Business",
-   "score": 15,
-   "headline": "Scavengers strip Ogun’s N2.3bn streetlights, plunge highway into darkness",
+   "score": 19.04,
+   "headline": "What It Takes to Add Cryptocurrency to an Existing Business",
    "source": "BusinessDay",
-   "url": "https://businessday.ng/investigation/article/scavengers-strip-oguns-n2-3bn-streetlights-plunge-highway-into-darkness/"
+   "url": "https://businessday.ng/supported/article/what-it-takes-to-add-cryptocurrency-to-an-existing-business/"
+  },
+  {
+   "topic": "Engineer",
+   "hashtag": "#Engineer",
+   "score": 18.06,
+   "headline": "Google engineer resigns over ‘reckless pace of AI development’",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
   },
   {
    "topic": "Senior",
    "hashtag": "#Senior",
-   "score": 11.47,
-   "headline": "Anthropic: Staff / Senior Data Center Security Engineer",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/anthropic-staff-senior-data-center-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-  },
-  {
-   "topic": "Naija Startups",
-   "hashtag": "#NaijaStartups",
-   "score": 10.99,
-   "headline": "Supreme Court moves election petition appeals online ahead of 2027 polls",
-   "source": "Benjamin Dada",
-   "url": "https://thecondia.com/supreme-court-moves-election-petition-appeals-online-ahead-of-2027-polls/"
-  },
-  {
-   "topic": "Ai & Automation",
-   "hashtag": "#AiAutomation",
-   "score": 9.72,
-   "headline": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
-  },
-  {
-   "topic": "Anthropic",
-   "hashtag": "#Anthropic",
-   "score": 8.19,
-   "headline": "Anthropic: Staff / Senior Data Center Security Engineer",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/anthropic-staff-senior-data-center-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-  },
-  {
-   "topic": "Security",
-   "hashtag": "#Security",
-   "score": 7.7,
-   "headline": "Anthropic: Staff / Senior Data Center Security Engineer",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/anthropic-staff-senior-data-center-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
-  },
-  {
-   "topic": "Openai",
-   "hashtag": "#Openai",
-   "score": 6.01,
-   "headline": "Rivian is bringing Claude, OpenAI Voice, and route-timed Starbucks orders to its EVs",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production"
-  },
-  {
-   "topic": "Grants & Funding",
-   "hashtag": "#GrantsFunding",
-   "score": 5.94,
-   "headline": "International Monetary Fund Research Analyst Program (RAP) 2027",
-   "source": "Opportunity Desk",
-   "url": "https://opportunitydesk.org/2026/12/09/imf-research-analyst-program-2027/"
-  },
-  {
-   "topic": "Staff",
-   "hashtag": "#Staff",
-   "score": 5.9,
-   "headline": "Anthropic: Staff / Senior Data Center Security Engineer",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/anthropic-staff-senior-data-center-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs"
+   "score": 16.06,
+   "headline": "Senior Sales Engineer, CEE",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/168396-senior-sales-engineer-cee"
   },
   {
    "topic": "Manager",
    "hashtag": "#Manager",
-   "score": 5.69,
-   "headline": "Dropbox: Senior Product Manager, Web Experience",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-product-manager-web-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
+   "score": 14.65,
+   "headline": "Cyber Incident Response Manager",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/168395-cyber-incident-response-manager"
+  },
+  {
+   "topic": "Naija Startups",
+   "hashtag": "#NaijaStartups",
+   "score": 13.75,
+   "headline": "How to Download, Verify and Print Your INEC PVC Online in Nigeria",
+   "source": "Benjamin Dada",
+   "url": "https://thecondia.com/how-to-download-verify-inec-pvc-online/"
+  },
+  {
+   "topic": "Ai & Automation",
+   "hashtag": "#AiAutomation",
+   "score": 11.47,
+   "headline": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+  },
+  {
+   "topic": "Fellowship",
+   "hashtag": "#Fellowship",
+   "score": 10.63,
+   "headline": "CJF Indigenous Health Journalism Fellowship 2027 ($100,000 stipend)",
+   "source": "Opportunity Desk",
+   "url": "https://opportunitydesk.org/2026/12/10/cjf-indigenous-health-journalism-fellowship-2027/"
   },
   {
    "topic": "Million",
    "hashtag": "#Million",
-   "score": 5.57,
-   "headline": "IATA projects Africa’s airline industry to record $100 million loss in 2027",
-   "source": "Nairametrics",
-   "url": "https://nairametrics.com/2026/12/09/iata-projects-africas-airline-industry-to-record-100-million-loss-in-2027/"
+   "score": 10.42,
+   "headline": "Oolka Raises $45 Million To Build an AI Finance Agent That Acts for You",
+   "source": "Ventureburn",
+   "url": "https://ventureburn.com/oolka-raises-45-million-ai-personal-finance-agent/"
+  },
+  {
+   "topic": "Security",
+   "hashtag": "#Security",
+   "score": 9.98,
+   "headline": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+  },
+  {
+   "topic": "Google",
+   "hashtag": "#Google",
+   "score": 9.22,
+   "headline": "Google engineer resigns over ‘reckless pace of AI development’",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+  },
+  {
+   "topic": "Grants & Funding",
+   "hashtag": "#GrantsFunding",
+   "score": 8.53,
+   "headline": "CJF Indigenous Health Journalism Fellowship 2027 ($100,000 stipend)",
+   "source": "Opportunity Desk",
+   "url": "https://opportunitydesk.org/2026/12/10/cjf-indigenous-health-journalism-fellowship-2027/"
+  },
+  {
+   "topic": "Data",
+   "hashtag": "#Data",
+   "score": 8.49,
+   "headline": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
   },
   {
    "topic": "Tech News",
    "hashtag": "#TechNews",
-   "score": 5.55,
-   "headline": "Two in three Nomba business accounts sat idle in Q3 as stablecoin inflows jumped 35.5%",
-   "source": "Technext",
-   "url": "https://technext24.com/reviews/nomba-business-accounts-idle-q3-stablecoin/"
+   "score": 8,
+   "headline": "Greenwheels Africa Raises $12M Debt to Double Its Electric Motorcycle Fleet in Kenya and Ghana",
+   "source": "Tech in Africa",
+   "url": "https://www.techinafrica.com/greenwheels-africa-raises-12m-debt-to-double-its-electric-motorcycle-fleet-in-kenya-and-ghana/"
   }
  ],
  "tags": [
   "Business",
   "AI & Automation",
   "Naija Startups",
-  "Jobs",
-  "Security",
   "Tech News",
-  "Design & Social",
-  "Grants & Funding"
+  "Payments",
+  "Security",
+  "Web",
+  "Jobs"
  ]
 }
