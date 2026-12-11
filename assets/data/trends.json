@@ -1,128 +1,128 @@
 {
- "updated": "2026-12-11T12:22:08.506Z",
- "basedOn": 199,
+ "updated": "2026-12-11T22:49:32.669Z",
+ "basedOn": 200,
  "topics": [
   {
    "topic": "Jobs",
    "hashtag": "#Jobs",
-   "score": 21.56,
-   "headline": "Senior Sales Engineer, CEE",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/168396-senior-sales-engineer-cee"
+   "score": 26.32,
+   "headline": "Remote Office Assistant",
+   "source": "Remotive",
+   "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495"
   },
   {
    "topic": "Business",
    "hashtag": "#Business",
-   "score": 17.27,
-   "headline": "What It Takes to Add Cryptocurrency to an Existing Business",
+   "score": 20.29,
+   "headline": "Land acquisition hurdles expose cost of industrial development as Dangote recalls refinery struggles",
    "source": "BusinessDay",
-   "url": "https://businessday.ng/supported/article/what-it-takes-to-add-cryptocurrency-to-an-existing-business/"
+   "url": "https://businessday.ng/farsight/article/land-acquisition-hurdles-expose-cost-of-industrial-development-as-dangote-recalls-refinery-struggles/"
   },
   {
    "topic": "Engineer",
    "hashtag": "#Engineer",
-   "score": 16.53,
-   "headline": "Google engineer resigns over ‘reckless pace of AI development’",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+   "score": 17.42,
+   "headline": "Senior Software Engineer, Internal Tools & AI Automation",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/168527-senior-software-engineer-internal-tools-ai-automation"
   },
   {
    "topic": "Senior",
    "hashtag": "#Senior",
-   "score": 14.44,
-   "headline": "Senior Sales Engineer, CEE",
+   "score": 14.39,
+   "headline": "Senior Software Engineer, Internal Tools & AI Automation",
    "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/168396-senior-sales-engineer-cee"
-  },
-  {
-   "topic": "Manager",
-   "hashtag": "#Manager",
-   "score": 13.06,
-   "headline": "Cyber Incident Response Manager",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/168395-cyber-incident-response-manager"
+   "url": "https://jobicy.com/jobs/168527-senior-software-engineer-internal-tools-ai-automation"
   },
   {
    "topic": "Naija Startups",
    "hashtag": "#NaijaStartups",
-   "score": 12.32,
-   "headline": "How to Download, Verify and Print Your INEC PVC Online in Nigeria",
+   "score": 13.33,
+   "headline": "UK doubles Skilled Worker settlement wait to 10 years from 2027",
    "source": "Benjamin Dada",
-   "url": "https://thecondia.com/how-to-download-verify-inec-pvc-online/"
+   "url": "https://thecondia.com/uk-skilled-worker-settlement-wait-10-years/"
   },
   {
-   "topic": "Ai & Automation",
-   "hashtag": "#AiAutomation",
-   "score": 10.43,
-   "headline": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
-  },
-  {
-   "topic": "Fellowship",
-   "hashtag": "#Fellowship",
-   "score": 9.6,
-   "headline": "CJF Indigenous Health Journalism Fellowship 2027 ($100,000 stipend)",
-   "source": "Opportunity Desk",
-   "url": "https://opportunitydesk.org/2026/12/10/cjf-indigenous-health-journalism-fellowship-2027/"
+   "topic": "Manager",
+   "hashtag": "#Manager",
+   "score": 13.28,
+   "headline": "Customer Success Manager, Public Sector (German Speaking)",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/168521-customer-success-manager-public-sector-german-speaking"
   },
   {
    "topic": "Million",
    "hashtag": "#Million",
-   "score": 9.3,
-   "headline": "Oolka Raises $45 Million To Build an AI Finance Agent That Acts for You",
+   "score": 12.56,
+   "headline": "Conduct Raises $100 Million To Modernize Old Enterprise Software With AI",
    "source": "Ventureburn",
-   "url": "https://ventureburn.com/oolka-raises-45-million-ai-personal-finance-agent/"
+   "url": "https://ventureburn.com/conduct-raises-100-million-modernize-enterprise-software/"
   },
   {
    "topic": "Security",
    "hashtag": "#Security",
-   "score": 8.95,
-   "headline": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+   "score": 12.36,
+   "headline": "Bamboo issues second security alert in two months after account breach",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/11/bamboo-fintech-data-breach/"
   },
   {
-   "topic": "Google",
-   "hashtag": "#Google",
-   "score": 8.2,
-   "headline": "Google engineer resigns over ‘reckless pace of AI development’",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+   "topic": "Ai & Automation",
+   "hashtag": "#AiAutomation",
+   "score": 11.34,
+   "headline": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
   },
   {
-   "topic": "Grants & Funding",
-   "hashtag": "#GrantsFunding",
-   "score": 7.78,
-   "headline": "CJF Indigenous Health Journalism Fellowship 2027 ($100,000 stipend)",
+   "topic": "Fellowship",
+   "hashtag": "#Fellowship",
+   "score": 9.22,
+   "headline": "Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027",
    "source": "Opportunity Desk",
-   "url": "https://opportunitydesk.org/2026/12/10/cjf-indigenous-health-journalism-fellowship-2027/"
-  },
-  {
-   "topic": "Data",
-   "hashtag": "#Data",
-   "score": 7.61,
-   "headline": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
+   "url": "https://opportunitydesk.org/2026/12/11/icla-postdoctoral-research-fellowship-2027/"
   },
   {
    "topic": "Tech News",
    "hashtag": "#TechNews",
-   "score": 7.25,
-   "headline": "Greenwheels Africa Raises $12M Debt to Double Its Electric Motorcycle Fleet in Kenya and Ghana",
-   "source": "Tech in Africa",
-   "url": "https://www.techinafrica.com/greenwheels-africa-raises-12m-debt-to-double-its-electric-motorcycle-fleet-in-kenya-and-ghana/"
+   "score": 8.82,
+   "headline": "Top NMG executives bow out as over 90 staff take voluntary retirement offer",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/11/top-nmg-execs-90-staff-retire-offer/"
+  },
+  {
+   "topic": "Anthropic",
+   "hashtag": "#Anthropic",
+   "score": 8.52,
+   "headline": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
+  },
+  {
+   "topic": "Data",
+   "hashtag": "#Data",
+   "score": 7.71,
+   "headline": "Bamboo confirms security breach affecting 87 accounts, finds no evidence of wider data leak",
+   "source": "Technext",
+   "url": "https://technext24.com/news/bamboo-confirms-security-breach-87-accounts/"
+  },
+  {
+   "topic": "Google",
+   "hashtag": "#Google",
+   "score": 7.28,
+   "headline": "Google engineer resigns over ‘reckless pace of AI development’",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
   }
  ],
  "tags": [
   "Business",
-  "AI & Automation",
-  "Naija Startups",
-  "Tech News",
-  "Payments",
-  "Security",
   "Web",
-  "Jobs"
+  "Jobs",
+  "Naija Startups",
+  "AI & Automation",
+  "Tech News",
+  "Security",
+  "Design & Social"
  ]
 }
