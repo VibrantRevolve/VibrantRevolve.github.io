@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T21:56:05.908Z",
- "basedOn": 200,
+ "updated": "2026-12-11T12:22:08.506Z",
+ "basedOn": 199,
  "topics": [
   {
    "topic": "Jobs",
    "hashtag": "#Jobs",
-   "score": 23.74,
+   "score": 21.56,
    "headline": "Senior Sales Engineer, CEE",
    "source": "Jobicy",
    "url": "https://jobicy.com/jobs/168396-senior-sales-engineer-cee"
@@ -13,7 +13,7 @@
   {
    "topic": "Business",
    "hashtag": "#Business",
-   "score": 19.04,
+   "score": 17.27,
    "headline": "What It Takes to Add Cryptocurrency to an Existing Business",
    "source": "BusinessDay",
    "url": "https://businessday.ng/supported/article/what-it-takes-to-add-cryptocurrency-to-an-existing-business/"
@@ -21,7 +21,7 @@
   {
    "topic": "Engineer",
    "hashtag": "#Engineer",
-   "score": 18.06,
+   "score": 16.53,
    "headline": "Google engineer resigns over ‘reckless pace of AI development’",
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
@@ -29,7 +29,7 @@
   {
    "topic": "Senior",
    "hashtag": "#Senior",
-   "score": 16.06,
+   "score": 14.44,
    "headline": "Senior Sales Engineer, CEE",
    "source": "Jobicy",
    "url": "https://jobicy.com/jobs/168396-senior-sales-engineer-cee"
@@ -37,7 +37,7 @@
   {
    "topic": "Manager",
    "hashtag": "#Manager",
-   "score": 14.65,
+   "score": 13.06,
    "headline": "Cyber Incident Response Manager",
    "source": "Jobicy",
    "url": "https://jobicy.com/jobs/168395-cyber-incident-response-manager"
@@ -45,7 +45,7 @@
   {
    "topic": "Naija Startups",
    "hashtag": "#NaijaStartups",
-   "score": 13.75,
+   "score": 12.32,
    "headline": "How to Download, Verify and Print Your INEC PVC Online in Nigeria",
    "source": "Benjamin Dada",
    "url": "https://thecondia.com/how-to-download-verify-inec-pvc-online/"
@@ -53,7 +53,7 @@
   {
    "topic": "Ai & Automation",
    "hashtag": "#AiAutomation",
-   "score": 11.47,
+   "score": 10.43,
    "headline": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
    "source": "The Verge",
    "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
@@ -61,7 +61,7 @@
   {
    "topic": "Fellowship",
    "hashtag": "#Fellowship",
-   "score": 10.63,
+   "score": 9.6,
    "headline": "CJF Indigenous Health Journalism Fellowship 2027 ($100,000 stipend)",
    "source": "Opportunity Desk",
    "url": "https://opportunitydesk.org/2026/12/10/cjf-indigenous-health-journalism-fellowship-2027/"
@@ -69,7 +69,7 @@
   {
    "topic": "Million",
    "hashtag": "#Million",
-   "score": 10.42,
+   "score": 9.3,
    "headline": "Oolka Raises $45 Million To Build an AI Finance Agent That Acts for You",
    "source": "Ventureburn",
    "url": "https://ventureburn.com/oolka-raises-45-million-ai-personal-finance-agent/"
@@ -77,7 +77,7 @@
   {
    "topic": "Security",
    "hashtag": "#Security",
-   "score": 9.98,
+   "score": 8.95,
    "headline": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
@@ -85,7 +85,7 @@
   {
    "topic": "Google",
    "hashtag": "#Google",
-   "score": 9.22,
+   "score": 8.2,
    "headline": "Google engineer resigns over ‘reckless pace of AI development’",
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
@@ -93,7 +93,7 @@
   {
    "topic": "Grants & Funding",
    "hashtag": "#GrantsFunding",
-   "score": 8.53,
+   "score": 7.78,
    "headline": "CJF Indigenous Health Journalism Fellowship 2027 ($100,000 stipend)",
    "source": "Opportunity Desk",
    "url": "https://opportunitydesk.org/2026/12/10/cjf-indigenous-health-journalism-fellowship-2027/"
@@ -101,7 +101,7 @@
   {
    "topic": "Data",
    "hashtag": "#Data",
-   "score": 8.49,
+   "score": 7.61,
    "headline": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/"
@@ -109,7 +109,7 @@
   {
    "topic": "Tech News",
    "hashtag": "#TechNews",
-   "score": 8,
+   "score": 7.25,
    "headline": "Greenwheels Africa Raises $12M Debt to Double Its Electric Motorcycle Fleet in Kenya and Ghana",
    "source": "Tech in Africa",
    "url": "https://www.techinafrica.com/greenwheels-africa-raises-12m-debt-to-double-its-electric-motorcycle-fleet-in-kenya-and-ghana/"
