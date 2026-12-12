@@ -1,128 +1,128 @@
 {
- "updated": "2026-12-12T07:38:16.551Z",
+ "updated": "2026-12-12T21:30:51.595Z",
  "basedOn": 200,
  "topics": [
   {
    "topic": "Jobs",
    "hashtag": "#Jobs",
-   "score": 24.79,
-   "headline": "Remote Office Assistant",
-   "source": "Remotive",
-   "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495"
+   "score": 28.34,
+   "headline": "Strategy & Operations Manager, Global Operations & Service",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/168694-strategy-operations-manager-global-operations-service"
   },
   {
    "topic": "Business",
    "hashtag": "#Business",
-   "score": 19.06,
-   "headline": "Land acquisition hurdles expose cost of industrial development as Dangote recalls refinery struggles",
+   "score": 22.08,
+   "headline": "NSIA records $4bn assets under management, mobilises $1bn third-party capital in 2026",
    "source": "BusinessDay",
-   "url": "https://businessday.ng/farsight/article/land-acquisition-hurdles-expose-cost-of-industrial-development-as-dangote-recalls-refinery-struggles/"
-  },
-  {
-   "topic": "Engineer",
-   "hashtag": "#Engineer",
-   "score": 16.58,
-   "headline": "Senior Software Engineer, Internal Tools & AI Automation",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/168527-senior-software-engineer-internal-tools-ai-automation"
-  },
-  {
-   "topic": "Senior",
-   "hashtag": "#Senior",
-   "score": 13.6,
-   "headline": "Senior Software Engineer, Internal Tools & AI Automation",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/168527-senior-software-engineer-internal-tools-ai-automation"
-  },
-  {
-   "topic": "Naija Startups",
-   "hashtag": "#NaijaStartups",
-   "score": 12.63,
-   "headline": "UK doubles Skilled Worker settlement wait to 10 years from 2027",
-   "source": "Benjamin Dada",
-   "url": "https://thecondia.com/uk-skilled-worker-settlement-wait-10-years/"
+   "url": "https://businessday.ng/news-2/article/nsia-records-4bn-assets-under-management-mobilises-1bn-third-party-capital-in-2026/"
   },
   {
    "topic": "Manager",
    "hashtag": "#Manager",
-   "score": 12.42,
-   "headline": "Customer Success Manager, Public Sector (German Speaking)",
+   "score": 17.52,
+   "headline": "Strategy & Operations Manager, Global Operations & Service",
    "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/168521-customer-success-manager-public-sector-german-speaking"
+   "url": "https://jobicy.com/jobs/168694-strategy-operations-manager-global-operations-service"
+  },
+  {
+   "topic": "Senior",
+   "hashtag": "#Senior",
+   "score": 14.97,
+   "headline": "Senior Customer Success Engineer",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/168692-senior-customer-success-engineer-4"
+  },
+  {
+   "topic": "Openai",
+   "hashtag": "#Openai",
+   "score": 14.45,
+   "headline": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+  },
+  {
+   "topic": "Engineer",
+   "hashtag": "#Engineer",
+   "score": 14.32,
+   "headline": "Senior Customer Success Engineer",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/168692-senior-customer-success-engineer-4"
+  },
+  {
+   "topic": "Ai & Automation",
+   "hashtag": "#AiAutomation",
+   "score": 12.53,
+   "headline": "Researchers derailed AI cyberattacks with video games",
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+  },
+  {
+   "topic": "Naija Startups",
+   "hashtag": "#NaijaStartups",
+   "score": 12.37,
+   "headline": "A case for asking: Adesuwa Omoruyi on making opportunities for herself",
+   "source": "Benjamin Dada",
+   "url": "https://thecondia.com/adesuwa-omoruyi-accrue-founder-journey/"
   },
   {
    "topic": "Million",
    "hashtag": "#Million",
-   "score": 11.73,
-   "headline": "Conduct Raises $100 Million To Modernize Old Enterprise Software With AI",
-   "source": "Ventureburn",
-   "url": "https://ventureburn.com/conduct-raises-100-million-modernize-enterprise-software/"
+   "score": 10.78,
+   "headline": "Egypt’s Connect Money raises $3.5 million pre-Series A to expand into Saudi Arabia and Morocco",
+   "source": "Tech in Africa",
+   "url": "https://www.techinafrica.com/egypts-connect-money-raises-3-5-million-pre-series-a-to-expand-into-saudi-arabia-and-morocco/"
+  },
+  {
+   "topic": "Anthropic",
+   "hashtag": "#Anthropic",
+   "score": 10.06,
+   "headline": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
   },
   {
    "topic": "Security",
    "hashtag": "#Security",
-   "score": 11.56,
+   "score": 9.51,
    "headline": "Bamboo issues second security alert in two months after account breach",
    "source": "TechCabal",
    "url": "https://techcabal.com/2026/12/11/bamboo-fintech-data-breach/"
   },
   {
-   "topic": "Ai & Automation",
-   "hashtag": "#AiAutomation",
-   "score": 10.67,
-   "headline": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
-  },
-  {
-   "topic": "Fellowship",
-   "hashtag": "#Fellowship",
-   "score": 8.71,
-   "headline": "Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027",
-   "source": "Opportunity Desk",
-   "url": "https://opportunitydesk.org/2026/12/11/icla-postdoctoral-research-fellowship-2027/"
+   "topic": "Data",
+   "hashtag": "#Data",
+   "score": 8.12,
+   "headline": "575,000 passengers’ data stolen as European airlines suffer cyberattacks",
+   "source": "Nairametrics",
+   "url": "https://nairametrics.com/2026/12/12/575000-passengers-data-stolen-as-european-airlines-suffer-cyberattacks/"
   },
   {
    "topic": "Tech News",
    "hashtag": "#TechNews",
-   "score": 8.31,
-   "headline": "Top NMG executives bow out as over 90 staff take voluntary retirement offer",
-   "source": "TechCabal",
-   "url": "https://techcabal.com/2026/12/11/top-nmg-execs-90-staff-retire-offer/"
-  },
-  {
-   "topic": "Anthropic",
-   "hashtag": "#Anthropic",
-   "score": 8.03,
-   "headline": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
-  },
-  {
-   "topic": "Data",
-   "hashtag": "#Data",
-   "score": 7.26,
-   "headline": "Bamboo confirms security breach affecting 87 accounts, finds no evidence of wider data leak",
+   "score": 7.49,
+   "headline": "Detty December: Bolt records more ride requests in Uyo, Calabar, Benin",
    "source": "Technext",
-   "url": "https://technext24.com/news/bamboo-confirms-security-breach-87-accounts/"
+   "url": "https://technext24.com/news/detty-december-uyo-ibadan-calabar-lagos-bolt/"
   },
   {
-   "topic": "Google",
-   "hashtag": "#Google",
-   "score": 6.85,
-   "headline": "Google engineer resigns over ‘reckless pace of AI development’",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+   "topic": "Fellowship",
+   "hashtag": "#Fellowship",
+   "score": 7.11,
+   "headline": "Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027",
+   "source": "Opportunity Desk",
+   "url": "https://opportunitydesk.org/2026/12/11/icla-postdoctoral-research-fellowship-2027/"
   }
  ],
  "tags": [
   "Business",
-  "Web",
-  "Jobs",
-  "Naija Startups",
   "AI & Automation",
+  "Jobs",
+  "Design & Social",
   "Tech News",
-  "Security",
-  "Design & Social"
+  "Naija Startups",
+  "Grants & Funding",
+  "Payments"
  ]
 }
