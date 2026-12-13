@@ -1,128 +1,128 @@
 {
- "updated": "2026-12-12T07:38:16.551Z",
+ "updated": "2026-12-13T20:52:51.717Z",
  "basedOn": 200,
  "topics": [
   {
    "topic": "Jobs",
    "hashtag": "#Jobs",
-   "score": 24.79,
-   "headline": "Remote Office Assistant",
-   "source": "Remotive",
-   "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495"
+   "score": 25.52,
+   "headline": "Flag Theory: Junior Client Accounting Manager",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/flag-theory-junior-client-accounting-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
   },
   {
    "topic": "Business",
    "hashtag": "#Business",
-   "score": 19.06,
-   "headline": "Land acquisition hurdles expose cost of industrial development as Dangote recalls refinery struggles",
+   "score": 20.21,
+   "headline": "US, Nigeria deepen creative economy ties as Nollywood targets global markets",
    "source": "BusinessDay",
-   "url": "https://businessday.ng/farsight/article/land-acquisition-hurdles-expose-cost-of-industrial-development-as-dangote-recalls-refinery-struggles/"
-  },
-  {
-   "topic": "Engineer",
-   "hashtag": "#Engineer",
-   "score": 16.58,
-   "headline": "Senior Software Engineer, Internal Tools & AI Automation",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/168527-senior-software-engineer-internal-tools-ai-automation"
-  },
-  {
-   "topic": "Senior",
-   "hashtag": "#Senior",
-   "score": 13.6,
-   "headline": "Senior Software Engineer, Internal Tools & AI Automation",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/168527-senior-software-engineer-internal-tools-ai-automation"
-  },
-  {
-   "topic": "Naija Startups",
-   "hashtag": "#NaijaStartups",
-   "score": 12.63,
-   "headline": "UK doubles Skilled Worker settlement wait to 10 years from 2027",
-   "source": "Benjamin Dada",
-   "url": "https://thecondia.com/uk-skilled-worker-settlement-wait-10-years/"
+   "url": "https://businessday.ng/arts-and-life/article/us-nigeria-deepen-creative-economy-ties-as-nollywood-targets-global-markets/"
   },
   {
    "topic": "Manager",
    "hashtag": "#Manager",
-   "score": 12.42,
-   "headline": "Customer Success Manager, Public Sector (German Speaking)",
+   "score": 14,
+   "headline": "Flag Theory: Junior Client Accounting Manager",
+   "source": "We Work Remotely",
+   "url": "https://weworkremotely.com/remote-jobs/flag-theory-junior-client-accounting-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs"
+  },
+  {
+   "topic": "Senior",
+   "hashtag": "#Senior",
+   "score": 13.36,
+   "headline": "Senior Client Account Manager App Dev, APAC",
    "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/168521-customer-success-manager-public-sector-german-speaking"
+   "url": "https://jobicy.com/jobs/168849-senior-client-account-manager-app-dev-apac"
+  },
+  {
+   "topic": "Engineer",
+   "hashtag": "#Engineer",
+   "score": 12.19,
+   "headline": "Staff Backend Engineer, Trusted Agentic Development",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/168844-staff-backend-engineer-trusted-agentic-development"
+  },
+  {
+   "topic": "Ai & Automation",
+   "hashtag": "#AiAutomation",
+   "score": 11.95,
+   "headline": "Claude users’ biggest request is AI safety",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+  },
+  {
+   "topic": "Naija Startups",
+   "hashtag": "#NaijaStartups",
+   "score": 10.78,
+   "headline": "A case for asking: Adesuwa Omoruyi on making opportunities for herself",
+   "source": "Benjamin Dada",
+   "url": "https://thecondia.com/adesuwa-omoruyi-accrue-founder-journey/"
+  },
+  {
+   "topic": "November",
+   "hashtag": "#November",
+   "score": 9.1,
+   "headline": "NUPRC hails stable operations across asset as oil production hit 1.72mbpd in November",
+   "source": "BusinessDay",
+   "url": "https://businessday.ng/energy/oilandgas/article/nuprc-hails-stable-operations-across-asset-as-oil-production-hit-1-72mbpd-in-november/"
+  },
+  {
+   "topic": "Security",
+   "hashtag": "#Security",
+   "score": 9.01,
+   "headline": "How remembering Hong Kong’s deadly Tai Po fire became a ‘national security matter’",
+   "source": "Global Voices",
+   "url": "https://globalvoices.org/2026/12/13/how-remembering-hong-kongs-deadly-tai-po-fire-became-a-national-security-matter/"
+  },
+  {
+   "topic": "Tech News",
+   "hashtag": "#TechNews",
+   "score": 8.99,
+   "headline": "10 Best Crypto ETFs to Buy in 2026: Bitcoin, Ether & More",
+   "source": "Ventureburn",
+   "url": "https://ventureburn.com/best-crypto-etfs/"
   },
   {
    "topic": "Million",
    "hashtag": "#Million",
-   "score": 11.73,
+   "score": 8.55,
    "headline": "Conduct Raises $100 Million To Modernize Old Enterprise Software With AI",
    "source": "Ventureburn",
    "url": "https://ventureburn.com/conduct-raises-100-million-modernize-enterprise-software/"
   },
   {
-   "topic": "Security",
-   "hashtag": "#Security",
-   "score": 11.56,
-   "headline": "Bamboo issues second security alert in two months after account breach",
-   "source": "TechCabal",
-   "url": "https://techcabal.com/2026/12/11/bamboo-fintech-data-breach/"
-  },
-  {
-   "topic": "Ai & Automation",
-   "hashtag": "#AiAutomation",
-   "score": 10.67,
-   "headline": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
-  },
-  {
-   "topic": "Fellowship",
-   "hashtag": "#Fellowship",
-   "score": 8.71,
-   "headline": "Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027",
-   "source": "Opportunity Desk",
-   "url": "https://opportunitydesk.org/2026/12/11/icla-postdoctoral-research-fellowship-2027/"
-  },
-  {
-   "topic": "Tech News",
-   "hashtag": "#TechNews",
-   "score": 8.31,
-   "headline": "Top NMG executives bow out as over 90 staff take voluntary retirement offer",
-   "source": "TechCabal",
-   "url": "https://techcabal.com/2026/12/11/top-nmg-execs-90-staff-retire-offer/"
-  },
-  {
    "topic": "Anthropic",
    "hashtag": "#Anthropic",
-   "score": 8.03,
+   "score": 6.47,
    "headline": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
   },
   {
-   "topic": "Data",
-   "hashtag": "#Data",
-   "score": 7.26,
-   "headline": "Bamboo confirms security breach affecting 87 accounts, finds no evidence of wider data leak",
-   "source": "Technext",
-   "url": "https://technext24.com/news/bamboo-confirms-security-breach-87-accounts/"
+   "topic": "Openai",
+   "hashtag": "#Openai",
+   "score": 6.29,
+   "headline": "OpenAI’s numbers say ChatGPT uses a swimming pool of water a day",
+   "source": "Benjamin Dada",
+   "url": "https://thecondia.com/openai-chatgpt-swimming-pool-water/"
   },
   {
-   "topic": "Google",
-   "hashtag": "#Google",
-   "score": 6.85,
-   "headline": "Google engineer resigns over ‘reckless pace of AI development’",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+   "topic": "Fellowship",
+   "hashtag": "#Fellowship",
+   "score": 6.23,
+   "headline": "Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027",
+   "source": "Opportunity Desk",
+   "url": "https://opportunitydesk.org/2026/12/11/icla-postdoctoral-research-fellowship-2027/"
   }
  ],
  "tags": [
   "Business",
-  "Web",
+  "AI & Automation",
+  "Design & Social",
+  "Tech News",
   "Jobs",
   "Naija Startups",
-  "AI & Automation",
-  "Tech News",
-  "Security",
-  "Design & Social"
+  "Grants & Funding",
+  "Web"
  ]
 }
