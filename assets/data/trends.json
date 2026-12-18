@@ -1,128 +1,128 @@
 {
- "updated": "2026-12-16T12:48:08.158Z",
+ "updated": "2026-12-18T11:57:15.872Z",
  "basedOn": 200,
  "topics": [
   {
    "topic": "Jobs",
    "hashtag": "#Jobs",
-   "score": 25.08,
-   "headline": "C4Media Inc.: Enterprise Account Executive",
-   "source": "We Work Remotely",
-   "url": "https://weworkremotely.com/remote-jobs/c4media-inc-enterprise-account-executive-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs"
+   "score": 22.91,
+   "headline": "Commercial Counsel",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/169751-commercial-counsel-8"
   },
   {
    "topic": "Business",
    "hashtag": "#Business",
-   "score": 20.68,
-   "headline": "BlackRock warns of credit pressure if Nigeria reverses reforms after 2027 poll",
+   "score": 19.05,
+   "headline": "Oyebanji woos global investors to Ekiti Knowledge Zone",
    "source": "BusinessDay",
-   "url": "https://businessday.ng/business-economy/article/nigerias-credit-recovery-faces-election-risk-as-blackrock-warns-of-reform-reversal/"
+   "url": "https://businessday.ng/news-2/article/oyebanji-woos-global-investors-to-ekiti-knowledge-zone/"
   },
   {
    "topic": "Manager",
    "hashtag": "#Manager",
-   "score": 18.99,
-   "headline": "Senior PR Manager, Europe (m/w/d)",
+   "score": 16.53,
+   "headline": "Account Manager, Quebec",
    "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169235-senior-pr-manager-europe-m-w-d"
+   "url": "https://jobicy.com/jobs/169748-account-manager-quebec"
   },
   {
    "topic": "Ai & Automation",
    "hashtag": "#AiAutomation",
-   "score": 17.16,
-   "headline": "Sky blue is the future of LG’s RGB LED TVs",
+   "score": 14.2,
+   "headline": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
    "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027"
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
   },
   {
    "topic": "Senior",
    "hashtag": "#Senior",
-   "score": 14.41,
-   "headline": "Senior PR Manager, Europe (m/w/d)",
+   "score": 11.92,
+   "headline": "Senior Product Manager",
    "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169235-senior-pr-manager-europe-m-w-d"
+   "url": "https://jobicy.com/jobs/169747-senior-product-manager-25"
+  },
+  {
+   "topic": "Naija Startups",
+   "hashtag": "#NaijaStartups",
+   "score": 11.17,
+   "headline": "Lilia Stoyanov wants African female founders to rethink venture capital",
+   "source": "Benjamin Dada",
+   "url": "https://thecondia.com/lilia-stoyanov-wants-african-female-founders-to-rethink-venture-capital/"
+  },
+  {
+   "topic": "Grants & Funding",
+   "hashtag": "#GrantsFunding",
+   "score": 9.13,
+   "headline": "Africa AiPreneur Prize 2027 ($200,000 grand prize)",
+   "source": "Opportunity Desk",
+   "url": "https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027/"
+  },
+  {
+   "topic": "Tech News",
+   "hashtag": "#TechNews",
+   "score": 8.72,
+   "headline": "Fibre cut: New draft framework gives telecom operators 30 minutes to start repairs, 2 hrs for temporary fix",
+   "source": "Technext",
+   "url": "https://technext24.com/news/ncc-draft-fibre-cut-repair-timelines/"
+  },
+  {
+   "topic": "Tinubu",
+   "hashtag": "#Tinubu",
+   "score": 8.06,
+   "headline": "Tinubu, Obi, Atiku’s plans to tackle power crisis, estimated billing",
+   "source": "Nairametrics",
+   "url": "https://nairametrics.com/2026/12/18/tinubu-obi-atikus-plans-to-tackle-power-crisis-estimated-billing/"
   },
   {
    "topic": "Remote",
    "hashtag": "#Remote",
-   "score": 10.64,
+   "score": 7.86,
    "headline": "Senior Engineering Manager – Payments (100% Remote within Spain)",
    "source": "Jobicy",
    "url": "https://jobicy.com/jobs/169232-senior-engineering-manager-payments-100-remote-within-spain"
   },
   {
+   "topic": "Fellowship",
+   "hashtag": "#Fellowship",
+   "score": 7.61,
+   "headline": "WiDS Scholarship and CGAI Fellowship 2027",
+   "source": "Opportunity Desk",
+   "url": "https://opportunitydesk.org/2026/12/18/wids-scholarship-and-cgai-fellowship-2027/"
+  },
+  {
    "topic": "Engineer",
    "hashtag": "#Engineer",
-   "score": 9.82,
-   "headline": "Site Reliability Engineer (f/m/d)",
+   "score": 6.6,
+   "headline": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
    "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169231-site-reliability-engineer-f-m-d-2"
+   "url": "https://jobicy.com/jobs/169739-senior-backend-engineer-python-ai-platform-ai-model-services"
   },
   {
-   "topic": "Naija Startups",
-   "hashtag": "#NaijaStartups",
-   "score": 8.81,
-   "headline": "Canada pauses new MSB registrations to review compliance risks",
-   "source": "Benjamin Dada",
-   "url": "https://thecondia.com/canada-pauses-msb-registrations-compliance-risks/"
-  },
-  {
-   "topic": "Grants & Funding",
-   "hashtag": "#GrantsFunding",
-   "score": 8.71,
-   "headline": "MIT Climate & Energy Prize 2027 ($100,000+ in prize money)",
-   "source": "Opportunity Desk",
-   "url": "https://opportunitydesk.org/2026/12/15/mit-climate-energy-prize-2027/"
+   "topic": "Payments",
+   "hashtag": "#Payments",
+   "score": 5.86,
+   "headline": "Africa’s climate-tech boom in 2026 was built on a handful of big deals",
+   "source": "TechCabal",
+   "url": "https://techcabal.com/2026/12/18/a-handful-of-deals-drove-climatetech-boom/"
   },
   {
    "topic": "Google",
    "hashtag": "#Google",
-   "score": 8.58,
+   "score": 5.54,
    "headline": "The New York Times reaches AI licensing deal with Google",
    "source": "The Verge",
    "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
-  },
-  {
-   "topic": "Fellowship",
-   "hashtag": "#Fellowship",
-   "score": 8.2,
-   "headline": "Penn-TNC Sustainability and Conservation Science Postdoctoral Fellowship 2027 ($70,000 stipend)",
-   "source": "Opportunity Desk",
-   "url": "https://opportunitydesk.org/2026/12/15/penn-tnc-sustainability-and-conservation-science-postdoctoral-fellowship-2027/"
-  },
-  {
-   "topic": "Tinubu",
-   "hashtag": "#Tinubu",
-   "score": 7.38,
-   "headline": "Tinubu expects Warri, Port Harcourt Refinery work to begin in Q1 2027",
-   "source": "Nairametrics",
-   "url": "https://nairametrics.com/2026/12/15/tinubu-expects-warri-port-harcourt-refinery-work-to-begin-in-q1-2027/"
-  },
-  {
-   "topic": "Openai",
-   "hashtag": "#Openai",
-   "score": 7.09,
-   "headline": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
-  },
-  {
-   "topic": "Tech News",
-   "hashtag": "#TechNews",
-   "score": 6.51,
-   "headline": "Zinco Raises $25M to Expand AI-Powered Professional Services Across Europe",
-   "source": "Ventureburn",
-   "url": "https://ventureburn.com/zinco-raises-25m-ai-professional-services/"
   }
  ],
  "tags": [
-  "AI & Automation",
   "Business",
-  "Web",
   "Tech News",
-  "Jobs",
   "Naija Startups",
+  "Payments",
   "Grants & Funding",
-  "Design & Social"
+  "Jobs",
+  "Security",
+  "AI & Automation"
  ]
 }
