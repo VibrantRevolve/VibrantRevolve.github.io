@@ -1,128 +1,128 @@
 {
- "updated": "2026-12-18T22:41:56.888Z",
+ "updated": "2026-12-19T11:27:50.026Z",
  "basedOn": 200,
  "topics": [
   {
    "topic": "Jobs",
    "hashtag": "#Jobs",
-   "score": 21.38,
-   "headline": "Commercial Counsel",
+   "score": 24.97,
+   "headline": "Director, Growth Marketing & Revenue Operations",
    "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169751-commercial-counsel-8"
-  },
-  {
-   "topic": "Business",
-   "hashtag": "#Business",
-   "score": 17.75,
-   "headline": "Oyebanji woos global investors to Ekiti Knowledge Zone",
-   "source": "BusinessDay",
-   "url": "https://businessday.ng/news-2/article/oyebanji-woos-global-investors-to-ekiti-knowledge-zone/"
+   "url": "https://jobicy.com/jobs/169963-director-growth-marketing-revenue-operations"
   },
   {
    "topic": "Manager",
    "hashtag": "#Manager",
-   "score": 15.38,
-   "headline": "Account Manager, Quebec",
+   "score": 21.36,
+   "headline": "Senior Business Development Manager – robotics startup",
    "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169748-account-manager-quebec"
+   "url": "https://jobicy.com/jobs/169954-senior-business-development-manager-robotics-startup"
   },
   {
-   "topic": "Ai & Automation",
-   "hashtag": "#AiAutomation",
-   "score": 13.34,
-   "headline": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+   "topic": "Business",
+   "hashtag": "#Business",
+   "score": 20.77,
+   "headline": "Moniepoint opens Kano office weeks after Abuja HQ launch amid fintechs’ growing physical expansion",
+   "source": "Nairametrics",
+   "url": "https://nairametrics.com/2026/12/19/moniepoint-opens-kano-office-weeks-after-abuja-hq-launch-amid-fintechs-growing-physical-expansion/"
   },
   {
    "topic": "Senior",
    "hashtag": "#Senior",
-   "score": 11.09,
-   "headline": "Senior Product Manager",
+   "score": 15.43,
+   "headline": "Senior Business Development Manager – robotics startup",
    "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169747-senior-product-manager-25"
+   "url": "https://jobicy.com/jobs/169954-senior-business-development-manager-robotics-startup"
+  },
+  {
+   "topic": "Ai & Automation",
+   "hashtag": "#AiAutomation",
+   "score": 13.95,
+   "headline": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
   },
   {
    "topic": "Naija Startups",
    "hashtag": "#NaijaStartups",
-   "score": 10.39,
-   "headline": "Lilia Stoyanov wants African female founders to rethink venture capital",
-   "source": "Benjamin Dada",
-   "url": "https://thecondia.com/lilia-stoyanov-wants-african-female-founders-to-rethink-venture-capital/"
+   "score": 11.51,
+   "headline": "Nigeria Grid Collapse Fuels Solar, Battery Startup Workarounds",
+   "source": "WeeTracker",
+   "url": "https://weetracker.com/2026/12/18/nigeria-grid-collapse-solar-battery-startups/"
+  },
+  {
+   "topic": "Remote",
+   "hashtag": "#Remote",
+   "score": 9.6,
+   "headline": "Global Procurement Manager | Interim 6 Month Contract | 100% Remote",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/169940-global-procurement-manager-interim-6-month-contract-100-remote-2"
+  },
+  {
+   "topic": "Tech News",
+   "hashtag": "#TechNews",
+   "score": 8.35,
+   "headline": "A chat with Facebook’s Oluwasola Obagbemi about powering Nigerian stories to travel globally",
+   "source": "Technext",
+   "url": "https://technext24.com/interview/oluwasola-obagbemi-facebook-nigerian-creators/"
   },
   {
    "topic": "Grants & Funding",
    "hashtag": "#GrantsFunding",
-   "score": 8.5,
+   "score": 7.34,
    "headline": "Africa AiPreneur Prize 2027 ($200,000 grand prize)",
    "source": "Opportunity Desk",
    "url": "https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027/"
   },
   {
-   "topic": "Tech News",
-   "hashtag": "#TechNews",
-   "score": 8.11,
-   "headline": "Fibre cut: New draft framework gives telecom operators 30 minutes to start repairs, 2 hrs for temporary fix",
-   "source": "Technext",
-   "url": "https://technext24.com/news/ncc-draft-fibre-cut-repair-timelines/"
-  },
-  {
    "topic": "Tinubu",
    "hashtag": "#Tinubu",
-   "score": 7.47,
+   "score": 6.88,
    "headline": "Tinubu, Obi, Atiku’s plans to tackle power crisis, estimated billing",
    "source": "Nairametrics",
    "url": "https://nairametrics.com/2026/12/18/tinubu-obi-atikus-plans-to-tackle-power-crisis-estimated-billing/"
   },
   {
-   "topic": "Remote",
-   "hashtag": "#Remote",
-   "score": 7.42,
-   "headline": "Senior Engineering Manager – Payments (100% Remote within Spain)",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169232-senior-engineering-manager-payments-100-remote-within-spain"
-  },
-  {
-   "topic": "Fellowship",
-   "hashtag": "#Fellowship",
-   "score": 7.05,
-   "headline": "WiDS Scholarship and CGAI Fellowship 2027",
-   "source": "Opportunity Desk",
-   "url": "https://opportunitydesk.org/2026/12/18/wids-scholarship-and-cgai-fellowship-2027/"
+   "topic": "Synafare",
+   "hashtag": "#Synafare",
+   "score": 6.78,
+   "headline": "Synafare bets on electric bikes and appliances after a $10.3 million solar marketplace surge",
+   "source": "Technext",
+   "url": "https://technext24.com/news/synafare-electric-bikes-from-solar/"
   },
   {
    "topic": "Engineer",
    "hashtag": "#Engineer",
-   "score": 6.21,
-   "headline": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
+   "score": 6.72,
+   "headline": "Senior iOS Software Engineer – Brazil",
    "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169739-senior-backend-engineer-python-ai-platform-ai-model-services"
-  },
-  {
-   "topic": "Payments",
-   "hashtag": "#Payments",
-   "score": 5.46,
-   "headline": "Africa’s climate-tech boom in 2026 was built on a handful of big deals",
-   "source": "TechCabal",
-   "url": "https://techcabal.com/2026/12/18/a-handful-of-deals-drove-climatetech-boom/"
+   "url": "https://jobicy.com/jobs/169953-senior-ios-software-engineer-brazil-2"
   },
   {
    "topic": "Google",
    "hashtag": "#Google",
-   "score": 5.24,
-   "headline": "The New York Times reaches AI licensing deal with Google",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+   "score": 6.5,
+   "headline": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+  },
+  {
+   "topic": "Billion",
+   "hashtag": "#Billion",
+   "score": 6.2,
+   "headline": "Nigeria’s crude oil export earnings hit $27.93 billion in 9M 2026",
+   "source": "Nairametrics",
+   "url": "https://nairametrics.com/2026/12/19/nigerias-crude-oil-export-earnings-hit-27-93-billion-in-9m-2026/"
   }
  ],
  "tags": [
   "Business",
   "Tech News",
-  "Naija Startups",
-  "Payments",
-  "Grants & Funding",
   "Jobs",
   "Security",
-  "AI & Automation"
+  "Web",
+  "AI & Automation",
+  "Payments",
+  "Naija Startups"
  ]
 }
