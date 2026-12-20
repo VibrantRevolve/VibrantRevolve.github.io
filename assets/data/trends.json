@@ -1,128 +1,128 @@
 {
- "updated": "2026-12-18T22:41:56.888Z",
+ "updated": "2026-12-20T11:35:50.492Z",
  "basedOn": 200,
  "topics": [
   {
    "topic": "Jobs",
    "hashtag": "#Jobs",
-   "score": 21.38,
-   "headline": "Commercial Counsel",
+   "score": 23.86,
+   "headline": "Forward Deployed Engineer, AI Trust and Reliability",
    "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169751-commercial-counsel-8"
+   "url": "https://jobicy.com/jobs/170118-forward-deployed-engineer-ai-trust-and-reliability"
   },
   {
    "topic": "Business",
    "hashtag": "#Business",
-   "score": 17.75,
-   "headline": "Oyebanji woos global investors to Ekiti Knowledge Zone",
-   "source": "BusinessDay",
-   "url": "https://businessday.ng/news-2/article/oyebanji-woos-global-investors-to-ekiti-knowledge-zone/"
+   "score": 18.93,
+   "headline": "CBN may delay rate cuts despite easing inflation, Experts say",
+   "source": "Nairametrics",
+   "url": "https://nairametrics.com/2026/12/20/cbn-may-delay-rate-cuts-despite-easing-inflation-experts-say/"
   },
   {
    "topic": "Manager",
    "hashtag": "#Manager",
-   "score": 15.38,
-   "headline": "Account Manager, Quebec",
+   "score": 13.47,
+   "headline": "Threat Detection and Response Engineering Manager",
    "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169748-account-manager-quebec"
+   "url": "https://jobicy.com/jobs/170112-threat-detection-and-response-engineering-manager"
   },
   {
    "topic": "Ai & Automation",
    "hashtag": "#AiAutomation",
-   "score": 13.34,
-   "headline": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+   "score": 13.2,
+   "headline": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+  },
+  {
+   "topic": "Naija Startups",
+   "hashtag": "#NaijaStartups",
+   "score": 11.47,
+   "headline": "CBN holds firm on January 2027 payment data localisation deadline",
+   "source": "Benjamin Dada",
+   "url": "https://thecondia.com/cbn-payment-data-localisation-deadline/"
+  },
+  {
+   "topic": "Tinubu",
+   "hashtag": "#Tinubu",
+   "score": 11.41,
+   "headline": "Tinubu commissions N10 billion TETFund research laboratory at Bayero University Kano",
+   "source": "Nairametrics",
+   "url": "https://nairametrics.com/2026/12/20/tinubu-commissions-n10-billion-tetfund-research-laboratory-at-bayero-university-kano/"
+  },
+  {
+   "topic": "Tech News",
+   "hashtag": "#TechNews",
+   "score": 8.78,
+   "headline": "Yizhi Technology Raises $14.9M Series B to Scale Metal 3D Printing Production",
+   "source": "Ventureburn",
+   "url": "https://ventureburn.com/yizhi-technology-raises-14-9m-series-b/"
   },
   {
    "topic": "Senior",
    "hashtag": "#Senior",
-   "score": 11.09,
+   "score": 8.69,
    "headline": "Senior Product Manager",
    "source": "Jobicy",
    "url": "https://jobicy.com/jobs/169747-senior-product-manager-25"
   },
   {
-   "topic": "Naija Startups",
-   "hashtag": "#NaijaStartups",
-   "score": 10.39,
-   "headline": "Lilia Stoyanov wants African female founders to rethink venture capital",
+   "topic": "Cbn",
+   "hashtag": "#Cbn",
+   "score": 8.58,
+   "headline": "CBN holds firm on January 2027 payment data localisation deadline",
    "source": "Benjamin Dada",
-   "url": "https://thecondia.com/lilia-stoyanov-wants-african-female-founders-to-rethink-venture-capital/"
+   "url": "https://thecondia.com/cbn-payment-data-localisation-deadline/"
+  },
+  {
+   "topic": "Head",
+   "hashtag": "#Head",
+   "score": 8.05,
+   "headline": "Head of Verticals, Client Partners",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/170115-head-of-verticals-client-partners"
+  },
+  {
+   "topic": "Nigerians",
+   "hashtag": "#Nigerians",
+   "score": 6.58,
+   "headline": "Christmas: BEDC urges Nigerians to embrace hope, love, unity, togetherness",
+   "source": "BusinessDay",
+   "url": "https://businessday.ng/life/article/christmas-bedc-urges-nigerians-to-embrace-hope-love-unity-togetherness/"
   },
   {
    "topic": "Grants & Funding",
    "hashtag": "#GrantsFunding",
-   "score": 8.5,
+   "score": 6.41,
    "headline": "Africa AiPreneur Prize 2027 ($200,000 grand prize)",
    "source": "Opportunity Desk",
    "url": "https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027/"
   },
   {
-   "topic": "Tech News",
-   "hashtag": "#TechNews",
-   "score": 8.11,
-   "headline": "Fibre cut: New draft framework gives telecom operators 30 minutes to start repairs, 2 hrs for temporary fix",
-   "source": "Technext",
-   "url": "https://technext24.com/news/ncc-draft-fibre-cut-repair-timelines/"
-  },
-  {
-   "topic": "Tinubu",
-   "hashtag": "#Tinubu",
-   "score": 7.47,
-   "headline": "Tinubu, Obi, Atiku’s plans to tackle power crisis, estimated billing",
-   "source": "Nairametrics",
-   "url": "https://nairametrics.com/2026/12/18/tinubu-obi-atikus-plans-to-tackle-power-crisis-estimated-billing/"
-  },
-  {
    "topic": "Remote",
    "hashtag": "#Remote",
-   "score": 7.42,
+   "score": 6.23,
    "headline": "Senior Engineering Manager – Payments (100% Remote within Spain)",
    "source": "Jobicy",
    "url": "https://jobicy.com/jobs/169232-senior-engineering-manager-payments-100-remote-within-spain"
   },
   {
-   "topic": "Fellowship",
-   "hashtag": "#Fellowship",
-   "score": 7.05,
-   "headline": "WiDS Scholarship and CGAI Fellowship 2027",
-   "source": "Opportunity Desk",
-   "url": "https://opportunitydesk.org/2026/12/18/wids-scholarship-and-cgai-fellowship-2027/"
-  },
-  {
    "topic": "Engineer",
    "hashtag": "#Engineer",
-   "score": 6.21,
-   "headline": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
+   "score": 6.19,
+   "headline": "Forward Deployed Engineer, AI Trust and Reliability",
    "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/169739-senior-backend-engineer-python-ai-platform-ai-model-services"
-  },
-  {
-   "topic": "Payments",
-   "hashtag": "#Payments",
-   "score": 5.46,
-   "headline": "Africa’s climate-tech boom in 2026 was built on a handful of big deals",
-   "source": "TechCabal",
-   "url": "https://techcabal.com/2026/12/18/a-handful-of-deals-drove-climatetech-boom/"
-  },
-  {
-   "topic": "Google",
-   "hashtag": "#Google",
-   "score": 5.24,
-   "headline": "The New York Times reaches AI licensing deal with Google",
-   "source": "The Verge",
-   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+   "url": "https://jobicy.com/jobs/170118-forward-deployed-engineer-ai-trust-and-reliability"
   }
  ],
  "tags": [
+  "Naija Startups",
   "Business",
   "Tech News",
-  "Naija Startups",
-  "Payments",
-  "Grants & Funding",
   "Jobs",
+  "Payments",
+  "AI & Automation",
   "Security",
-  "AI & Automation"
+  "Grants & Funding"
  ]
 }
