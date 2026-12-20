@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T11:35:50.492Z",
+ "updated": "2026-12-20T16:46:44.839Z",
  "basedOn": 200,
  "topics": [
   {
    "topic": "Jobs",
    "hashtag": "#Jobs",
-   "score": 23.86,
+   "score": 23.04,
    "headline": "Forward Deployed Engineer, AI Trust and Reliability",
    "source": "Jobicy",
    "url": "https://jobicy.com/jobs/170118-forward-deployed-engineer-ai-trust-and-reliability"
@@ -13,7 +13,7 @@
   {
    "topic": "Business",
    "hashtag": "#Business",
-   "score": 18.93,
+   "score": 18.29,
    "headline": "CBN may delay rate cuts despite easing inflation, Experts say",
    "source": "Nairametrics",
    "url": "https://nairametrics.com/2026/12/20/cbn-may-delay-rate-cuts-despite-easing-inflation-experts-say/"
@@ -21,7 +21,7 @@
   {
    "topic": "Manager",
    "hashtag": "#Manager",
-   "score": 13.47,
+   "score": 13.08,
    "headline": "Threat Detection and Response Engineering Manager",
    "source": "Jobicy",
    "url": "https://jobicy.com/jobs/170112-threat-detection-and-response-engineering-manager"
@@ -29,7 +29,7 @@
   {
    "topic": "Ai & Automation",
    "hashtag": "#AiAutomation",
-   "score": 13.2,
+   "score": 12.82,
    "headline": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
@@ -37,7 +37,7 @@
   {
    "topic": "Naija Startups",
    "hashtag": "#NaijaStartups",
-   "score": 11.47,
+   "score": 11.14,
    "headline": "CBN holds firm on January 2027 payment data localisation deadline",
    "source": "Benjamin Dada",
    "url": "https://thecondia.com/cbn-payment-data-localisation-deadline/"
@@ -45,31 +45,31 @@
   {
    "topic": "Tinubu",
    "hashtag": "#Tinubu",
-   "score": 11.41,
+   "score": 10.99,
    "headline": "Tinubu commissions N10 billion TETFund research laboratory at Bayero University Kano",
    "source": "Nairametrics",
    "url": "https://nairametrics.com/2026/12/20/tinubu-commissions-n10-billion-tetfund-research-laboratory-at-bayero-university-kano/"
   },
   {
-   "topic": "Tech News",
-   "hashtag": "#TechNews",
-   "score": 8.78,
-   "headline": "Yizhi Technology Raises $14.9M Series B to Scale Metal 3D Printing Production",
-   "source": "Ventureburn",
-   "url": "https://ventureburn.com/yizhi-technology-raises-14-9m-series-b/"
-  },
-  {
    "topic": "Senior",
    "hashtag": "#Senior",
-   "score": 8.69,
+   "score": 8.47,
    "headline": "Senior Product Manager",
    "source": "Jobicy",
    "url": "https://jobicy.com/jobs/169747-senior-product-manager-25"
   },
   {
+   "topic": "Tech News",
+   "hashtag": "#TechNews",
+   "score": 8.47,
+   "headline": "Yizhi Technology Raises $14.9M Series B to Scale Metal 3D Printing Production",
+   "source": "Ventureburn",
+   "url": "https://ventureburn.com/yizhi-technology-raises-14-9m-series-b/"
+  },
+  {
    "topic": "Cbn",
    "hashtag": "#Cbn",
-   "score": 8.58,
+   "score": 8.2,
    "headline": "CBN holds firm on January 2027 payment data localisation deadline",
    "source": "Benjamin Dada",
    "url": "https://thecondia.com/cbn-payment-data-localisation-deadline/"
@@ -77,7 +77,7 @@
   {
    "topic": "Head",
    "hashtag": "#Head",
-   "score": 8.05,
+   "score": 7.66,
    "headline": "Head of Verticals, Client Partners",
    "source": "Jobicy",
    "url": "https://jobicy.com/jobs/170115-head-of-verticals-client-partners"
@@ -85,7 +85,7 @@
   {
    "topic": "Nigerians",
    "hashtag": "#Nigerians",
-   "score": 6.58,
+   "score": 6.29,
    "headline": "Christmas: BEDC urges Nigerians to embrace hope, love, unity, togetherness",
    "source": "BusinessDay",
    "url": "https://businessday.ng/life/article/christmas-bedc-urges-nigerians-to-embrace-hope-love-unity-togetherness/"
@@ -93,7 +93,7 @@
   {
    "topic": "Grants & Funding",
    "hashtag": "#GrantsFunding",
-   "score": 6.41,
+   "score": 6.24,
    "headline": "Africa AiPreneur Prize 2027 ($200,000 grand prize)",
    "source": "Opportunity Desk",
    "url": "https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027/"
@@ -101,7 +101,7 @@
   {
    "topic": "Remote",
    "hashtag": "#Remote",
-   "score": 6.23,
+   "score": 6.09,
    "headline": "Senior Engineering Manager – Payments (100% Remote within Spain)",
    "source": "Jobicy",
    "url": "https://jobicy.com/jobs/169232-senior-engineering-manager-payments-100-remote-within-spain"
@@ -109,7 +109,7 @@
   {
    "topic": "Engineer",
    "hashtag": "#Engineer",
-   "score": 6.19,
+   "score": 5.99,
    "headline": "Forward Deployed Engineer, AI Trust and Reliability",
    "source": "Jobicy",
    "url": "https://jobicy.com/jobs/170118-forward-deployed-engineer-ai-trust-and-reliability"
