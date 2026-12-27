@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-26T12:23:35.952Z",
- "basedOn": 161,
+ "updated": "2026-12-27T12:07:10.447Z",
+ "basedOn": 157,
  "topics": [
   {
    "topic": "Jobs",
    "hashtag": "#Jobs",
-   "score": 20.61,
+   "score": 17.56,
    "headline": "Curriculum Developer",
    "source": "Jobicy",
    "url": "https://jobicy.com/jobs/171787-curriculum-developer"
@@ -13,7 +13,7 @@
   {
    "topic": "Business",
    "hashtag": "#Business",
-   "score": 15.9,
+   "score": 13.48,
    "headline": "Best performing Nigerian stocks for the week ended December 24, 2026",
    "source": "Nairametrics",
    "url": "https://nairametrics.com/2026/12/26/best-performing-nigerian-stocks-for-the-week-ended-december-24-2026/"
@@ -21,7 +21,7 @@
   {
    "topic": "Engineer",
    "hashtag": "#Engineer",
-   "score": 11.18,
+   "score": 9.3,
    "headline": "AI Agent Engineer – US Remote",
    "source": "Jobicy",
    "url": "https://jobicy.com/jobs/171786-ai-agent-engineer-us-remote"
@@ -29,39 +29,47 @@
   {
    "topic": "Tech News",
    "hashtag": "#TechNews",
-   "score": 10.34,
+   "score": 8.97,
    "headline": "Nigerian cinemas record first ₦2 billion week as admissions beat 2018 record",
    "source": "Technext",
    "url": "https://technext24.com/news/nigerian-cinemas-record-%e2%82%a62-bi-week/"
   },
   {
-   "topic": "December",
-   "hashtag": "#December",
-   "score": 10.05,
-   "headline": "Best performing Nigerian stocks for the week ended December 24, 2026",
-   "source": "Nairametrics",
-   "url": "https://nairametrics.com/2026/12/26/best-performing-nigerian-stocks-for-the-week-ended-december-24-2026/"
-  },
-  {
    "topic": "Airdrop",
    "hashtag": "#Airdrop",
-   "score": 10,
+   "score": 8.5,
    "headline": "What Is Linea? Complete Guide to the Airdrop and Claim Process",
    "source": "Ventureburn",
    "url": "https://ventureburn.com/linea-airdrop/"
   },
   {
+   "topic": "December",
+   "hashtag": "#December",
+   "score": 8.33,
+   "headline": "Best performing Nigerian stocks for the week ended December 24, 2026",
+   "source": "Nairametrics",
+   "url": "https://nairametrics.com/2026/12/26/best-performing-nigerian-stocks-for-the-week-ended-december-24-2026/"
+  },
+  {
    "topic": "Naija Startups",
    "hashtag": "#NaijaStartups",
-   "score": 9.99,
+   "score": 8.27,
    "headline": "How to recover a banned or hacked TikTok account (2027 Guide)",
    "source": "Benjamin Dada",
    "url": "https://thecondia.com/recover-banned-hacked-tiktok-account/"
   },
   {
+   "topic": "Manager",
+   "hashtag": "#Manager",
+   "score": 6.82,
+   "headline": "Senior Product Manager, Federal",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/171785-senior-product-manager-federal"
+  },
+  {
    "topic": "Project",
    "hashtag": "#Project",
-   "score": 8,
+   "score": 6.8,
    "headline": "What Is Polymarket? Project, Token, Airdrop, Roadmap Explained",
    "source": "Ventureburn",
    "url": "https://ventureburn.com/what-is-polymarket/"
@@ -69,50 +77,42 @@
   {
    "topic": "Token",
    "hashtag": "#Token",
-   "score": 8,
+   "score": 6.8,
    "headline": "What Is Polymarket? Project, Token, Airdrop, Roadmap Explained",
    "source": "Ventureburn",
    "url": "https://ventureburn.com/what-is-polymarket/"
   },
   {
-   "topic": "Manager",
-   "hashtag": "#Manager",
-   "score": 7.96,
-   "headline": "Senior Product Manager, Federal",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/171785-senior-product-manager-federal"
-  },
-  {
-   "topic": "Lagos",
-   "hashtag": "#Lagos",
-   "score": 7.69,
-   "headline": "LASTMA impounds over 200 vehicles for traffic obstruction in Lagos",
-   "source": "Nairametrics",
-   "url": "https://nairametrics.com/2026/12/26/lastma-impounds-over-200-vehicles-for-traffic-obstruction-in-lagos/"
-  },
-  {
    "topic": "Cbn",
    "hashtag": "#Cbn",
-   "score": 7.56,
+   "score": 6.57,
    "headline": "Nigerian business confidence rises to 11.6 in December on stronger 2027 outlook – CBN",
    "source": "Nairametrics",
    "url": "https://nairametrics.com/2026/12/25/nigerian-business-confidence-rises-to-11-6-in-december-on-stronger-2027-outlook-cbn/"
   },
   {
-   "topic": "Senior",
-   "hashtag": "#Senior",
-   "score": 6.34,
-   "headline": "Senior Product Manager, Federal",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/171785-senior-product-manager-federal"
+   "topic": "Lagos",
+   "hashtag": "#Lagos",
+   "score": 6.26,
+   "headline": "LASTMA impounds over 200 vehicles for traffic obstruction in Lagos",
+   "source": "Nairametrics",
+   "url": "https://nairametrics.com/2026/12/26/lastma-impounds-over-200-vehicles-for-traffic-obstruction-in-lagos/"
   },
   {
    "topic": "Ai & Automation",
    "hashtag": "#AiAutomation",
-   "score": 6.29,
+   "score": 5.49,
    "headline": "2026 was the year AI pace-quitting became a thing",
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+  },
+  {
+   "topic": "Senior",
+   "hashtag": "#Senior",
+   "score": 5.37,
+   "headline": "Senior Product Manager, Federal",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/171785-senior-product-manager-federal"
   }
  ],
  "tags": [
