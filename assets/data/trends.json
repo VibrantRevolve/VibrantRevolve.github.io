@@ -1,35 +1,67 @@
 {
- "updated": "2026-12-25T15:17:27.939Z",
- "basedOn": 145,
+ "updated": "2026-12-26T12:23:35.952Z",
+ "basedOn": 161,
  "topics": [
   {
    "topic": "Jobs",
    "hashtag": "#Jobs",
-   "score": 15.29,
-   "headline": "Client Growth & Success, Senior Manager- Enterprise Accounts (Direct)",
+   "score": 20.61,
+   "headline": "Curriculum Developer",
    "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/171471-client-growth-success-senior-manager-enterprise-accounts-direct"
+   "url": "https://jobicy.com/jobs/171787-curriculum-developer"
   },
   {
    "topic": "Business",
    "hashtag": "#Business",
-   "score": 12.88,
-   "headline": "Nigerian business confidence rises to 11.6 in December on stronger 2027 outlook – CBN",
+   "score": 15.9,
+   "headline": "Best performing Nigerian stocks for the week ended December 24, 2026",
    "source": "Nairametrics",
-   "url": "https://nairametrics.com/2026/12/25/nigerian-business-confidence-rises-to-11-6-in-december-on-stronger-2027-outlook-cbn/"
+   "url": "https://nairametrics.com/2026/12/26/best-performing-nigerian-stocks-for-the-week-ended-december-24-2026/"
+  },
+  {
+   "topic": "Engineer",
+   "hashtag": "#Engineer",
+   "score": 11.18,
+   "headline": "AI Agent Engineer – US Remote",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/171786-ai-agent-engineer-us-remote"
+  },
+  {
+   "topic": "Tech News",
+   "hashtag": "#TechNews",
+   "score": 10.34,
+   "headline": "Nigerian cinemas record first ₦2 billion week as admissions beat 2018 record",
+   "source": "Technext",
+   "url": "https://technext24.com/news/nigerian-cinemas-record-%e2%82%a62-bi-week/"
+  },
+  {
+   "topic": "December",
+   "hashtag": "#December",
+   "score": 10.05,
+   "headline": "Best performing Nigerian stocks for the week ended December 24, 2026",
+   "source": "Nairametrics",
+   "url": "https://nairametrics.com/2026/12/26/best-performing-nigerian-stocks-for-the-week-ended-december-24-2026/"
   },
   {
    "topic": "Airdrop",
    "hashtag": "#Airdrop",
-   "score": 11.86,
+   "score": 10,
    "headline": "What Is Linea? Complete Guide to the Airdrop and Claim Process",
    "source": "Ventureburn",
    "url": "https://ventureburn.com/linea-airdrop/"
   },
   {
+   "topic": "Naija Startups",
+   "hashtag": "#NaijaStartups",
+   "score": 9.99,
+   "headline": "How to recover a banned or hacked TikTok account (2027 Guide)",
+   "source": "Benjamin Dada",
+   "url": "https://thecondia.com/recover-banned-hacked-tiktok-account/"
+  },
+  {
    "topic": "Project",
    "hashtag": "#Project",
-   "score": 9.49,
+   "score": 8,
    "headline": "What Is Polymarket? Project, Token, Airdrop, Roadmap Explained",
    "source": "Ventureburn",
    "url": "https://ventureburn.com/what-is-polymarket/"
@@ -37,63 +69,7 @@
   {
    "topic": "Token",
    "hashtag": "#Token",
-   "score": 9.49,
-   "headline": "What Is Polymarket? Project, Token, Airdrop, Roadmap Explained",
-   "source": "Ventureburn",
-   "url": "https://ventureburn.com/what-is-polymarket/"
-  },
-  {
-   "topic": "Tech News",
-   "hashtag": "#TechNews",
-   "score": 8.81,
-   "headline": "2026 crypto market recap: Lost over $2.5tn in value and $9.62bn to hackers",
-   "source": "Technext",
-   "url": "https://technext24.com/crypto/crypto-market-2026-wipeout-record-hacks/"
-  },
-  {
-   "topic": "Cbn",
-   "hashtag": "#Cbn",
-   "score": 8.77,
-   "headline": "Nigerian business confidence rises to 11.6 in December on stronger 2027 outlook – CBN",
-   "source": "Nairametrics",
-   "url": "https://nairametrics.com/2026/12/25/nigerian-business-confidence-rises-to-11-6-in-december-on-stronger-2027-outlook-cbn/"
-  },
-  {
-   "topic": "December",
-   "hashtag": "#December",
-   "score": 8.75,
-   "headline": "Nigerian business confidence rises to 11.6 in December on stronger 2027 outlook – CBN",
-   "source": "Nairametrics",
-   "url": "https://nairametrics.com/2026/12/25/nigerian-business-confidence-rises-to-11-6-in-december-on-stronger-2027-outlook-cbn/"
-  },
-  {
-   "topic": "Naija Startups",
-   "hashtag": "#NaijaStartups",
-   "score": 8.31,
-   "headline": "How to recover a banned or hacked TikTok account (2027 Guide)",
-   "source": "Benjamin Dada",
-   "url": "https://thecondia.com/recover-banned-hacked-tiktok-account/"
-  },
-  {
-   "topic": "Ai & Automation",
-   "hashtag": "#AiAutomation",
-   "score": 6.77,
-   "headline": "In defense of OpenAI’s anti-capitalist poet AI agents",
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
-  },
-  {
-   "topic": "Engineer",
-   "hashtag": "#Engineer",
-   "score": 6.64,
-   "headline": "Lead Sales Engineer",
-   "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/171469-lead-sales-engineer"
-  },
-  {
-   "topic": "Roadmap Explained",
-   "hashtag": "#RoadmapExplained",
-   "score": 6.1,
+   "score": 8,
    "headline": "What Is Polymarket? Project, Token, Airdrop, Roadmap Explained",
    "source": "Ventureburn",
    "url": "https://ventureburn.com/what-is-polymarket/"
@@ -101,28 +77,52 @@
   {
    "topic": "Manager",
    "hashtag": "#Manager",
-   "score": 5.79,
-   "headline": "Contracts Manager",
+   "score": 7.96,
+   "headline": "Senior Product Manager, Federal",
    "source": "Jobicy",
-   "url": "https://jobicy.com/jobs/171464-contracts-manager-2"
+   "url": "https://jobicy.com/jobs/171785-senior-product-manager-federal"
   },
   {
-   "topic": "Grants & Funding",
-   "hashtag": "#GrantsFunding",
-   "score": 5.65,
-   "headline": "Hospital Partnerships Alliance Global Innovation Challenge 2027 (up to €1.5 million in seed funding)",
-   "source": "Opportunity Desk",
-   "url": "https://opportunitydesk.org/2026/12/25/hospital-partnerships-alliance-global-innovation-challenge-2027/"
+   "topic": "Lagos",
+   "hashtag": "#Lagos",
+   "score": 7.69,
+   "headline": "LASTMA impounds over 200 vehicles for traffic obstruction in Lagos",
+   "source": "Nairametrics",
+   "url": "https://nairametrics.com/2026/12/26/lastma-impounds-over-200-vehicles-for-traffic-obstruction-in-lagos/"
+  },
+  {
+   "topic": "Cbn",
+   "hashtag": "#Cbn",
+   "score": 7.56,
+   "headline": "Nigerian business confidence rises to 11.6 in December on stronger 2027 outlook – CBN",
+   "source": "Nairametrics",
+   "url": "https://nairametrics.com/2026/12/25/nigerian-business-confidence-rises-to-11-6-in-december-on-stronger-2027-outlook-cbn/"
+  },
+  {
+   "topic": "Senior",
+   "hashtag": "#Senior",
+   "score": 6.34,
+   "headline": "Senior Product Manager, Federal",
+   "source": "Jobicy",
+   "url": "https://jobicy.com/jobs/171785-senior-product-manager-federal"
+  },
+  {
+   "topic": "Ai & Automation",
+   "hashtag": "#AiAutomation",
+   "score": 6.29,
+   "headline": "2026 was the year AI pace-quitting became a thing",
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
   }
  ],
  "tags": [
   "Business",
-  "Naija Startups",
-  "Tech News",
+  "Payments",
   "Jobs",
-  "Grants & Funding",
+  "Tech News",
   "AI & Automation",
-  "Security",
-  "Payments"
+  "Naija Startups",
+  "Grants & Funding",
+  "Security"
  ]
 }
