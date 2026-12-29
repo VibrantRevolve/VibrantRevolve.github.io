@@ -1,5 +1,545 @@
 [
   {
+    "id": "920d51b02a",
+    "title": "2026 was a big year for African fintech. These 5 companies show why",
+    "url": "https://thecondia.com/african-fintech-companies-milestones-2026/",
+    "source": "Benjamin Dada",
+    "kind": "startups",
+    "date": "2026-12-29T14:27:08.000Z",
+    "excerpt": "From billion-dollar valuations and public listings to new licences and product expansions, these five African fintechs capture the milestones that made 2026 a defining year for the industry.",
+    "tag": "Naija Startups",
+    "cta": {
+      "label": "Brand your startup",
+      "href": "/brand-studio/"
+    },
+    "take": ""
+  },
+  {
+    "id": "d3fc2a73b6",
+    "title": "We have laid foundation for single coherent annual budget, Tinubu assures",
+    "url": "https://businessday.ng/news-2/article/we-have-laid-foundation-for-single-coherent-annual-budget-tinubu-assures/",
+    "source": "BusinessDay",
+    "kind": "business",
+    "date": "2026-12-29T14:14:37.000Z",
+    "excerpt": "President Bola Tinubu says his administration has laid the foundation for a single, coherent annual budget through the harmonisation of read more We have laid foundation for single coherent annual budget, Tinubu assures",
+    "tag": "Business",
+    "cta": {
+      "label": "Get a business website",
+      "href": "/services/web-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "b5622c0fc5",
+    "title": "BREAKING: Tinubu proposes N69.38 trillion 2027 budget, projects N28.35 trillion deficit",
+    "url": "https://nairametrics.com/2026/12/29/tinubu-proposes-n69-38-trillion-2027-budget-projects-n28-35-trillion-deficit/",
+    "source": "Nairametrics",
+    "kind": "business",
+    "date": "2026-12-29T14:11:44.000Z",
+    "excerpt": "President Bola Tinubu has proposed a total expenditure of N69.38 trillion for the 2027 fiscal year, with a projected budget deficit of N28.35 trillion, representing 4.95% of Gross Domestic Product (GDP). The post BREAKING: Tinubu proposes N69.38 trillion 2027 budget, projects N28.35 trillion deficit…",
+    "tag": "Business",
+    "cta": {
+      "label": "Get a business website",
+      "href": "/services/web-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "0651947f74",
+    "title": "Maimai Technology Raises $33.6 Million to Build Vertical AI Models for Farming",
+    "url": "https://ventureburn.com/maimai-technology-raises-33-6-million-series-a-ai-farming/",
+    "source": "Ventureburn",
+    "kind": "news",
+    "date": "2026-12-29T14:10:38.000Z",
+    "excerpt": "Only a small portion of farm AI is interconnected. A tool here. A pilot there. According to Maimai Technology, the difficult part is putting everything together. The Chinese startup is The post Maimai Technology Raises $33.6 Million to Build Vertical AI Models for Farming appeared first on…",
+    "tag": "AI & Automation",
+    "cta": {
+      "label": "Custom software",
+      "href": "/services/software-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "28ab2c2be6",
+    "title": "A new app tries to redefine your relationship with phone calls",
+    "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+    "source": "The Verge",
+    "kind": "news",
+    "date": "2026-12-29T14:00:00.000Z",
+    "excerpt": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the co-founders of Clicks, and it's designed to help you find more time for calls with the people you care about. Sounds suspiciously…",
+    "tag": "Design & Social",
+    "cta": {
+      "label": "Design assets",
+      "href": "/store/"
+    },
+    "take": ""
+  },
+  {
+    "id": "91e4d69ff7",
+    "title": "PlayStation has been training AI on your personal data for months",
+    "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "source": "The Verge",
+    "kind": "news",
+    "date": "2026-12-29T13:57:14.000Z",
+    "excerpt": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December…",
+    "tag": "AI & Automation",
+    "cta": {
+      "label": "Custom software",
+      "href": "/services/software-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "1462794344",
+    "title": "Turtles: Live Show Producer (Remote - Canada)",
+    "url": "https://weworkremotely.com/remote-jobs/turtles-live-show-producer-remote-canada?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+    "source": "We Work Remotely",
+    "kind": "jobs",
+    "date": "2026-12-29T13:46:06.000Z",
+    "excerpt": "Headquarters: New York URL: https://www.turtles.com/ Live Show Producer Run our live shopping shows from behind the scenes and make every one of them great. Remote (Canada) · full-time · Turtles Live Location: Remote Canada Compensation: CA$6,250/month We're looking to fill this role immediately, so…",
+    "tag": "Jobs",
+    "cta": {
+      "label": "Need a standout CV?",
+      "href": "/services/cv-creation.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "0c742d8bac",
+    "title": "A guide to Congress’ big plans for Big Tech",
+    "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+    "source": "The Verge",
+    "kind": "news",
+    "date": "2026-12-29T13:00:00.000Z",
+    "excerpt": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data…",
+    "tag": "AI & Automation",
+    "cta": {
+      "label": "Custom software",
+      "href": "/services/software-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "1798e705d8",
+    "title": "Tinubu transmits 2027-2029 MTEF, FSP to National Assembly ahead of budget presentation",
+    "url": "https://nairametrics.com/2026/12/29/tinubu-transmits-2027-2029-mtef-fsp-to-national-assembly-ahead-of-budget-presentation/",
+    "source": "Nairametrics",
+    "kind": "business",
+    "date": "2026-12-29T12:34:40.000Z",
+    "excerpt": "President Bola Tinubu has transmitted the 2027-2029 Medium-Term Expenditure Framework and Fiscal Strategy Paper (MTEF/FSP) to the National Assembly for consideration and approval ahead of his presentation of the proposed 2027 budget. The post Tinubu transmits 2027-2029 MTEF, FSP to National Assembly…",
+    "tag": "Business",
+    "cta": {
+      "label": "Get a business website",
+      "href": "/services/web-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "da8271ac43",
+    "title": "Final-year student builds University Life, a dating and social app for Nigerian students",
+    "url": "https://technext24.com/news/university-life-dating-app-for-students/",
+    "source": "Technext",
+    "kind": "news",
+    "date": "2026-12-29T12:05:58.000Z",
+    "excerpt": "Funbi Onaeko, a final-year Computer Science student at Pan-Atlantic University, has built a social and dating app for…",
+    "tag": "Tech News",
+    "cta": {
+      "label": "Explore our services",
+      "href": "/services/"
+    },
+    "take": ""
+  },
+  {
+    "id": "fbd37d067e",
+    "title": "JAMB: Lagos leads 2027 UTME registration with 135,643 candidates, Ogun ranks second",
+    "url": "https://nairametrics.com/2026/12/29/jamb-lagos-leads-2027-utme-registration-with-135643-candidates-ogun-ranks-second/",
+    "source": "Nairametrics",
+    "kind": "business",
+    "date": "2026-12-29T11:43:54.000Z",
+    "excerpt": "Lagos State has recorded the highest number of registrations for the 2027 Unified Tertiary Matriculation Examination (UTME), with 135,643 candidates registered as of December 29, 2026, according to the Joint Admissions and Matriculation Board (JAMB). The post JAMB: Lagos leads 2027 UTME registration…",
+    "tag": "Business",
+    "cta": {
+      "label": "Get a business website",
+      "href": "/services/web-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "2c53c26eff",
+    "title": "Cyabra Affiliate Secures $500K Credit Line from Alpha Capital",
+    "url": "https://ventureburn.com/cyabra-affiliate-secures-500k-credit-line/",
+    "source": "Ventureburn",
+    "kind": "news",
+    "date": "2026-12-29T11:33:14.000Z",
+    "excerpt": "Cyabra Strategy secures a $500,000 revolving accounts receivable credit facility from Alpha Capital Anstalt to support short-term operations. The post Cyabra Affiliate Secures $500K Credit Line from Alpha Capital appeared first on Ventureburn .",
+    "tag": "Tech News",
+    "cta": {
+      "label": "Explore our services",
+      "href": "/services/"
+    },
+    "take": ""
+  },
+  {
+    "id": "8a60dc4655",
+    "title": "Provider Data Operations Lead",
+    "url": "https://jobicy.com/jobs/171954-provider-data-operations-lead",
+    "source": "Jobicy",
+    "kind": "jobs",
+    "date": "2026-12-29T11:25:16.000Z",
+    "excerpt": "Oscar is hiring a Provider Data Operations Lead to join our Network Operations. About the role: The Provider Data Operations Lead is a provider data and production workflow expert within...",
+    "tag": "Jobs",
+    "cta": {
+      "label": "Need a standout CV?",
+      "href": "/services/cv-creation.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "4721d8e615",
+    "title": "Starlink becomes the largest ISP in Nigeria, displaces Spectranet",
+    "url": "https://nairametrics.com/2026/12/29/starlink-becomes-the-largest-isp-in-nigeria-displaces-spectranet/",
+    "source": "Nairametrics",
+    "kind": "business",
+    "date": "2026-12-29T11:08:29.000Z",
+    "excerpt": "Elon Musk’s internet company, Starlink, has become the largest ISP in Nigeria by customer number as it overtook the long-time market leader, Spectranet. The post Starlink becomes the largest ISP in Nigeria, displaces Spectranet appeared first on Nairametrics .",
+    "tag": "Business",
+    "cta": {
+      "label": "Get a business website",
+      "href": "/services/web-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "bd2f4fbaf4",
+    "title": "Robbyant Raises $898 Million Series A To Advance Robotics With AI Models",
+    "url": "https://ventureburn.com/robbyant-raises-898-million-series-a-robotics/",
+    "source": "Ventureburn",
+    "kind": "news",
+    "date": "2026-12-29T10:36:32.000Z",
+    "excerpt": "Most robots are built to perform one task to perfection. If a robot is built to pick up a box, when the box changes shape, it will freeze. This is The post Robbyant Raises $898 Million Series A To Advance Robotics With AI Models appeared first on Ventureburn .",
+    "tag": "AI & Automation",
+    "cta": {
+      "label": "Custom software",
+      "href": "/services/software-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "3a6380afa6",
+    "title": "VP, Sales",
+    "url": "https://jobicy.com/jobs/173093-vp-sales-3",
+    "source": "Jobicy",
+    "kind": "jobs",
+    "date": "2026-12-29T10:28:23.000Z",
+    "excerpt": "Banyan Software is the best permanent home for software businesses that serve specialized industries, their employees, and their customers. With a buy-grow-and-hold-for-life approach and a permanent capital base, Banyan acquires...",
+    "tag": "Jobs",
+    "cta": {
+      "label": "Need a standout CV?",
+      "href": "/services/cv-creation.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "316cf4ea02",
+    "title": "Project Manager, International Production",
+    "url": "https://jobicy.com/jobs/173091-project-manager-international-production",
+    "source": "Jobicy",
+    "kind": "jobs",
+    "date": "2026-12-29T10:28:06.000Z",
+    "excerpt": "Who is BAMKO? BAMKO is one of the top 10 largest companies in the branded merchandise space and the fastest growing of any of the top 50 companies in the...",
+    "tag": "Jobs",
+    "cta": {
+      "label": "Need a standout CV?",
+      "href": "/services/cv-creation.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "c556d6645f",
+    "title": "Sr. Performance Marketing Specialist",
+    "url": "https://jobicy.com/jobs/173088-sr-performance-marketing-specialist",
+    "source": "Jobicy",
+    "kind": "jobs",
+    "date": "2026-12-29T10:28:04.000Z",
+    "excerpt": "Sr. Performance Marketing Specialist (Scopely, Inc.; Culver City, CA): Manage performance marketing budgets across multiple channels to drive growth and profitability. Strategize, develop, execute, and optimize mobile marketing campaigns across...",
+    "tag": "Jobs",
+    "cta": {
+      "label": "Need a standout CV?",
+      "href": "/services/cv-creation.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "117a914c54",
+    "title": "Sales Manager",
+    "url": "https://jobicy.com/jobs/173087-sales-manager",
+    "source": "Jobicy",
+    "kind": "jobs",
+    "date": "2026-12-29T10:27:42.000Z",
+    "excerpt": "Banyan Software is the best permanent home for software businesses that serve specialized industries, their employees, and their customers. With a buy-grow-and-hold-for-life approach and a permanent capital base, Banyan acquires...",
+    "tag": "Jobs",
+    "cta": {
+      "label": "Need a standout CV?",
+      "href": "/services/cv-creation.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "83ec71b2ee",
+    "title": "Software Engineering Manager, Managed Gateways SREs",
+    "url": "https://jobicy.com/jobs/173086-software-engineering-manager-managed-gateways-sres",
+    "source": "Jobicy",
+    "kind": "jobs",
+    "date": "2026-12-29T10:27:40.000Z",
+    "excerpt": "Help the world move AI. At Kong, we’re building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate faster, more securely, and more efficiently....",
+    "tag": "Jobs",
+    "cta": {
+      "label": "Need a standout CV?",
+      "href": "/services/cv-creation.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "3bcefd3537",
+    "title": "Director of Product, Growth – Unannounced Game",
+    "url": "https://jobicy.com/jobs/173082-director-of-product-growth-unannounced-game-2",
+    "source": "Jobicy",
+    "kind": "jobs",
+    "date": "2026-12-29T10:27:37.000Z",
+    "excerpt": "We are looking for a Director of Product to join our team developing an unannounced and groundbreaking new title with a popular IP. Our game is F2P (mobile + PC)...",
+    "tag": "Jobs",
+    "cta": {
+      "label": "Need a standout CV?",
+      "href": "/services/cv-creation.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "c9f2ce0afb",
+    "title": "Chief Product & Technology Officer (CPTO)",
+    "url": "https://jobicy.com/jobs/173081-chief-product-technology-officer-cpto",
+    "source": "Jobicy",
+    "kind": "jobs",
+    "date": "2026-12-29T10:27:35.000Z",
+    "excerpt": "Banyan Software is the best permanent home for software businesses that serve specialized industries, their employees, and their customers. With a buy-grow-and-hold-for-life approach and a permanent capital base, Banyan acquires...",
+    "tag": "Jobs",
+    "cta": {
+      "label": "Need a standout CV?",
+      "href": "/services/cv-creation.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "c04017026c",
+    "title": "Senior Director, Solutions Engineering",
+    "url": "https://jobicy.com/jobs/173080-senior-director-solutions-engineering-4",
+    "source": "Jobicy",
+    "kind": "jobs",
+    "date": "2026-12-29T10:27:34.000Z",
+    "excerpt": "Help the world move AI. At Kong, we’re building the connectivity layer that brings AI, APIs, and applications together. Our work helps organizations innovate faster, more securely, and more efficiently....",
+    "tag": "Jobs",
+    "cta": {
+      "label": "Need a standout CV?",
+      "href": "/services/cv-creation.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "2b52075988",
+    "title": "Fatal truck crash kills 41, injures 71 in Niger state",
+    "url": "https://nairametrics.com/2026/12/29/fatal-truck-crash-kills-41-injures-71-in-niger-state/",
+    "source": "Nairametrics",
+    "kind": "business",
+    "date": "2026-12-29T10:13:54.000Z",
+    "excerpt": "At least 41 people have been killed and 71 others injured after a truck carrying 112 passengers crashed along the Lapai-Lambata road in Niger State. The post Fatal truck crash kills 41, injures 71 in Niger state appeared first on Nairametrics .",
+    "tag": "Business",
+    "cta": {
+      "label": "Get a business website",
+      "href": "/services/web-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "6f4687a424",
+    "title": "Commonwealth Young Leaders Fellowship 2027",
+    "url": "https://opportunitydesk.org/2026/12/29/commonwealth-young-leaders-fellowship-2027/",
+    "source": "Opportunity Desk",
+    "kind": "grants",
+    "date": "2026-12-29T10:10:40.000Z",
+    "excerpt": "Deadline: January 5, 2027 Applications are open for the Commonwealth Young Leaders Fellowship 2027. The Fellowship is the flagship leadership programme of the Commonwealth Leaders Academy. It equips emerging leaders with the skills, international exposure and collaborative networks to address…",
+    "tag": "Grants & Funding",
+    "cta": {
+      "label": "Need a website for your application?",
+      "href": "/services/web-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "fb2a7e164e",
+    "title": "Vodacom demands $1.9bn refund if Court of Appeal upholds return of 15% Safaricom stake",
+    "url": "https://technext24.com/news/vodacom-demands-1-9bn-safaricom-refund/",
+    "source": "Technext",
+    "kind": "news",
+    "date": "2026-12-29T10:04:23.000Z",
+    "excerpt": "Vodacom, through Vodafone Kenya, has told the Kenyan Court of Appeal to compel the government to refund Sh244.5…",
+    "tag": "Tech News",
+    "cta": {
+      "label": "Explore our services",
+      "href": "/services/"
+    },
+    "take": ""
+  },
+  {
+    "id": "c73dced8f9",
+    "title": "Naira under siege: Record-high dollar tests CBN’s FX buffers",
+    "url": "https://nairametrics.com/2026/12/29/naira-under-siege-record-high-dollar-tests-cbns-fx-buffers/",
+    "source": "Nairametrics",
+    "kind": "business",
+    "date": "2026-12-29T09:47:59.000Z",
+    "excerpt": "Nigeria's currency enters the final stretch of 2026 facing its sternest external test in years as global dollar strength, captured by record-high readings on the U.S. Dollar Index, collides with seasonal import demand at home. The post Naira under siege: Record-high dollar tests CBN’s FX buffers…",
+    "tag": "Business",
+    "cta": {
+      "label": "Get a business website",
+      "href": "/services/web-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "13baeeb927",
+    "title": "Two bands, three recipients: The math behind MTN’s ₦754 billion Mafab deal",
+    "url": "https://techcabal.com/2026/12/29/the-math-behind-mtns-%e2%82%a6754bn-mafab-deal/",
+    "source": "TechCabal",
+    "kind": "news",
+    "date": "2026-12-29T09:45:41.000Z",
+    "excerpt": "Who gets the money when MTN pays ₦754 billion for Mafab's airwaves? A senior NCC official explains what the regulator takes, what goes to the government and what is still unclear.",
+    "tag": "Tech News",
+    "cta": {
+      "label": "Explore our services",
+      "href": "/services/"
+    },
+    "take": ""
+  },
+  {
+    "id": "3cf7812c91",
+    "title": "Eisenhower Fellowships Innovative Entrepreneurs Program 2027",
+    "url": "https://opportunitydesk.org/2026/12/29/eisenhower-fellowships-innovative-entrepreneurs-program-2027/",
+    "source": "Opportunity Desk",
+    "kind": "grants",
+    "date": "2026-12-29T09:45:31.000Z",
+    "excerpt": "Deadline: February 12, 2027 Applications are invited for the Eisenhower Fellowships Innovative Entrepreneurs Program 2027. The Eisenhower Fellowships will select ascendant, innovative international entrepreneurs, ages 32–45, who have demonstrated success in leading for-profit enterprises that…",
+    "tag": "Grants & Funding",
+    "cta": {
+      "label": "Need a website for your application?",
+      "href": "/services/web-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "0dd60369ca",
+    "title": "Eisenhower Fellowships USA Program 2027",
+    "url": "https://opportunitydesk.org/2026/12/29/eisenhower-fellowships-usa-program-2027/",
+    "source": "Opportunity Desk",
+    "kind": "grants",
+    "date": "2026-12-29T09:31:40.000Z",
+    "excerpt": "Deadline: March 1, 2027 Applications are open for the Eisenhower Fellowships USA Program 2027. In fall 2027, Eisenhower Fellowships will assemble a diverse group of visionaries from across the country and invite them for a unique four- or five-week program with both in-person and virtual components.…",
+    "tag": "Grants & Funding",
+    "cta": {
+      "label": "Need a website for your application?",
+      "href": "/services/web-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "11ab21f0a0",
+    "title": "The hacking gets worse",
+    "url": "https://technext24.com/newsletters/the-hacking-gets-worse/",
+    "source": "Technext",
+    "kind": "news",
+    "date": "2026-12-29T09:07:09.000Z",
+    "excerpt": "",
+    "tag": "Tech News",
+    "cta": {
+      "label": "Explore our services",
+      "href": "/services/"
+    },
+    "take": ""
+  },
+  {
+    "id": "b3d926b459",
+    "title": "Nigeria’s 4.3% 2027 growth forecast too weak to significantly reduce poverty – Cowry Research",
+    "url": "https://nairametrics.com/2026/12/29/nigerias-4-3-2027-growth-forecast-too-weak-to-significantly-reduce-poverty-cowry-research/",
+    "source": "Nairametrics",
+    "kind": "business",
+    "date": "2026-12-29T08:41:18.000Z",
+    "excerpt": "Nigeria’s economy is projected to grow by 4.3% in 2027, but the pace of expansion may be insufficient to significantly reduce poverty or reverse years of declining living standards, according to Cowry Research. The post Nigeria’s 4.3% 2027 growth forecast too weak to significantly reduce poverty –…",
+    "tag": "Business",
+    "cta": {
+      "label": "Get a business website",
+      "href": "/services/web-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "22c6fc4e1a",
+    "title": "Microsoft CEO Satya Nadella Says AI Golden Age Must Improve Lives Now, Not Just Benchmarks",
+    "url": "https://ventureburn.com/satya-nadella-ai-golden-age-must-improve-lives-now-not-benchmarks/",
+    "source": "Ventureburn",
+    "kind": "news",
+    "date": "2026-12-28T23:16:42.000Z",
+    "excerpt": "Every week, a new frontier AI model launches with a higher benchmark than the previous one. But is anyone’s life improving? This is the question that Microsoft CEO Satya Nadella The post Microsoft CEO Satya Nadella Says AI Golden Age Must Improve Lives Now, Not Just Benchmarks appeared first on…",
+    "tag": "AI & Automation",
+    "cta": {
+      "label": "Custom software",
+      "href": "/services/software-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "a5afb46d36",
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "source": "TechCrunch",
+    "kind": "news",
+    "date": "2026-12-28T22:30:28.000Z",
+    "excerpt": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+    "tag": "AI & Automation",
+    "cta": {
+      "label": "Custom software",
+      "href": "/services/software-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "54b8d53a52",
+    "title": "K-12 Formative Education Grant Competition 2027 (up to $40,000 in grants)",
+    "url": "https://opportunitydesk.org/2026/12/28/k-12-formative-education-grant-competition-2027/",
+    "source": "Opportunity Desk",
+    "kind": "grants",
+    "date": "2026-12-28T16:08:39.000Z",
+    "excerpt": "Deadline: January 10, 2027 Applications are open for the K-12 Formative Education Grant Competition 2027. The Transformative Education Lab (TLab) at Boston College invites K–12 educators and school professionals worldwide to apply for the inaugural Formative Education Grant Competition. This grant…",
+    "tag": "Grants & Funding",
+    "cta": {
+      "label": "Need a website for your application?",
+      "href": "/services/web-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "70ecaf3c15",
+    "title": "Bayse gives Nigeria’s election arguments a live channel on Twitch",
+    "url": "https://thecondia.com/bayse-stream-twitch-live-channel/",
+    "source": "Benjamin Dada",
+    "kind": "startups",
+    "date": "2026-12-28T08:55:13.000Z",
+    "excerpt": "Nigerians already argue about elections, football and pop culture every day, and Bayse now wants to host some of those arguments live. The prediction market has launched Bayse Stream, a Twitch channel that carries conversations on the subjects behind many of its markets.",
+    "tag": "Naija Startups",
+    "cta": {
+      "label": "Brand your startup",
+      "href": "/brand-studio/"
+    },
+    "take": ""
+  },
+  {
     "id": "c2c168ea09",
     "title": "Best performing Nigerian stocks for the week ended December 24, 2026",
     "url": "https://nairametrics.com/2026/12/26/best-performing-nigerian-stocks-for-the-week-ended-december-24-2026/",
@@ -90,6 +630,21 @@
     "take": ""
   },
   {
+    "id": "1bdcc3097b",
+    "title": "How to go live on TikTok and get massive followers in 2027",
+    "url": "https://thecondia.com/how-to-go-live-on-tiktok/",
+    "source": "Benjamin Dada",
+    "kind": "startups",
+    "date": "2026-12-26T10:26:00.000Z",
+    "excerpt": "Learn how to go live on TikTok in 2027, who is eligible, how to set up your first LIVE, and the habits that grow followers and gifts fast.",
+    "tag": "Naija Startups",
+    "cta": {
+      "label": "Brand your startup",
+      "href": "/brand-studio/"
+    },
+    "take": ""
+  },
+  {
     "id": "f120aef6d5",
     "title": "Developing economies’ digital service exports jump 10% to $1.3 trillion – UNCTAD",
     "url": "https://nairametrics.com/2026/12/26/developing-economies-digital-service-exports-jump-10-to-1-3-trillion-unctad/",
@@ -131,6 +686,21 @@
     "cta": {
       "label": "Get a business website",
       "href": "/services/web-development.html"
+    },
+    "take": ""
+  },
+  {
+    "id": "77dbc5bf1d",
+    "title": "TikTok LIVE Studio: How to download, set up and go LIVE (2027)",
+    "url": "https://thecondia.com/tiktok-live-studio-download-setup/",
+    "source": "Benjamin Dada",
+    "kind": "startups",
+    "date": "2026-12-26T09:23:18.000Z",
+    "excerpt": "How to download TikTok LIVE Studio on Windows or Mac, get LIVE access, set up your camera and mic, and fix common problems in 2027.",
+    "tag": "Naija Startups",
+    "cta": {
+      "label": "Brand your startup",
+      "href": "/brand-studio/"
     },
     "take": ""
   },
@@ -1252,6 +1822,36 @@
     "kind": "startups",
     "date": "2026-12-21T08:11:04.000Z",
     "excerpt": "Send247, a UK-based logistics startup founded by a British-Nigerian entrepreneur, is leveraging vetted travellers and artificial intelligence to tackle the complexities of cross-border logistics.",
+    "tag": "Naija Startups",
+    "cta": {
+      "label": "Brand your startup",
+      "href": "/brand-studio/"
+    },
+    "take": ""
+  },
+  {
+    "id": "4e0b2868ea",
+    "title": "OpenAI says its agents held a virtual wedding and made a daughter",
+    "url": "https://thecondia.com/openai-agents-virtual-wedding-daughter/",
+    "source": "Benjamin Dada",
+    "kind": "startups",
+    "date": "2026-12-21T07:46:54.000Z",
+    "excerpt": "They succeeded in training a 'daughter' model and holding a virtual wedding before their run was halted.",
+    "tag": "Naija Startups",
+    "cta": {
+      "label": "Brand your startup",
+      "href": "/brand-studio/"
+    },
+    "take": ""
+  },
+  {
+    "id": "c6fa044286",
+    "title": "MEST invests $100k each in three startups from first AI cohort",
+    "url": "https://thecondia.com/mest-invests-100k-omaya-care-rodium-afriklang/",
+    "source": "Benjamin Dada",
+    "kind": "startups",
+    "date": "2026-12-20T12:33:11.000Z",
+    "excerpt": "The three startups received $100,000 in pre-seed equity after completing MEST's first AI Startup Program.",
     "tag": "Naija Startups",
     "cta": {
       "label": "Brand your startup",
@@ -2396,606 +2996,6 @@
     "cta": {
       "label": "Brand your startup",
       "href": "/brand-studio/"
-    },
-    "take": ""
-  },
-  {
-    "id": "70405eb7f9",
-    "title": "Egyptian fintech Axis raises $34.5 million Series A to take on telecom wallets",
-    "url": "https://thecondia.com/axis-34-5m-series-a-egypt/",
-    "source": "Benjamin Dada",
-    "kind": "startups",
-    "date": "2026-12-16T13:12:36.000Z",
-    "excerpt": "Egyptian fintech Axis raised $34.5 million in Series A funding led by EBRD to expand its digital wallet, launch merchant payments, and rival telecom wallets.",
-    "tag": "Naija Startups",
-    "cta": {
-      "label": "Brand your startup",
-      "href": "/brand-studio/"
-    },
-    "take": ""
-  },
-  {
-    "id": "067c26e531",
-    "title": "Egyptian fintech Bokra raises $7.4 million pre-series A, to expand into Nigeria by H1 2027",
-    "url": "https://thecondia.com/bokra-raises-pre-series-a-nigeria-expansion/",
-    "source": "Benjamin Dada",
-    "kind": "startups",
-    "date": "2026-12-16T10:04:32.000Z",
-    "excerpt": "Bokra's Shariah-compliant savings app has raised $7.4 million, taking its total equity to $12 million. Nigeria will be its first market outside Egypt, subject to regulatory approval.",
-    "tag": "Naija Startups",
-    "cta": {
-      "label": "Brand your startup",
-      "href": "/brand-studio/"
-    },
-    "take": ""
-  },
-  {
-    "id": "65bb4df9dd",
-    "title": "PlotWeaver’s new speech model makes 31% fewer errors than rivals on Nigerian languages",
-    "url": "https://thecondia.com/plotweaver-storm-asr-2-nigerian-languages/",
-    "source": "Benjamin Dada",
-    "kind": "startups",
-    "date": "2026-12-16T08:05:02.000Z",
-    "excerpt": "London-based voice AI startup PlotWeaver says its STORM ASR 2.0 model outperformed competing speech recognition systems across six Nigerian language groups, recording 31% fewer word errors than the next-best model in the company's benchmark.",
-    "tag": "Naija Startups",
-    "cta": {
-      "label": "Brand your startup",
-      "href": "/brand-studio/"
-    },
-    "take": ""
-  },
-  {
-    "id": "ea8c565ef7",
-    "title": "Sky blue is the future of LG’s RGB LED TVs",
-    "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
-    "source": "The Verge",
-    "kind": "news",
-    "date": "2026-12-16T01:00:00.000Z",
-    "excerpt": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model. Paired […]",
-    "tag": "AI & Automation",
-    "cta": {
-      "label": "Custom software",
-      "href": "/services/software-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "7bb051d5bf",
-    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-    "source": "TechCrunch",
-    "kind": "news",
-    "date": "2026-12-15T23:35:00.000Z",
-    "excerpt": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-    "tag": "AI & Automation",
-    "cta": {
-      "label": "Custom software",
-      "href": "/services/software-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "20a72abb26",
-    "title": "BlackRock warns of credit pressure if Nigeria reverses reforms after 2027 poll",
-    "url": "https://businessday.ng/business-economy/article/nigerias-credit-recovery-faces-election-risk-as-blackrock-warns-of-reform-reversal/",
-    "source": "BusinessDay",
-    "kind": "business",
-    "date": "2026-12-15T22:57:05.000Z",
-    "excerpt": "Nigeria’s progress towards restoring investor confidence and strengthening its sovereign credit profile could face renewed pressure if the incoming administration read more BlackRock warns of credit pressure if Nigeria reverses reforms after 2027 poll",
-    "tag": "Business",
-    "cta": {
-      "label": "Get a business website",
-      "href": "/services/web-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "d5e81ef85f",
-    "title": "Nigerian-born founder of US aviation firm, Banyan Air, FG in talks to set up local operation",
-    "url": "https://businessday.ng/aviation/article/nigerian-born-founder-of-us-aviation-firm-banyan-air-fg-in-talks-to-set-up-local-operation/",
-    "source": "BusinessDay",
-    "kind": "business",
-    "date": "2026-12-15T22:34:34.000Z",
-    "excerpt": "Banyan Air Services is weighing plans to establish a facility in Nigeria to serve the country’s expanding aviation market, following read more Nigerian-born founder of US aviation firm, Banyan Air, FG in talks to set up local operation",
-    "tag": "Business",
-    "cta": {
-      "label": "Get a business website",
-      "href": "/services/web-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "940236a6ee",
-    "title": "Gemini’s computer use is now free on Mac",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-    "source": "The Verge",
-    "kind": "news",
-    "date": "2026-12-15T21:45:14.000Z",
-    "excerpt": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
-    "tag": "Web",
-    "cta": {
-      "label": "Website templates",
-      "href": "/store/"
-    },
-    "take": ""
-  },
-  {
-    "id": "33c4a684af",
-    "title": "Zinco Raises $25M to Expand AI-Powered Professional Services Across Europe",
-    "url": "https://ventureburn.com/zinco-raises-25m-ai-professional-services/",
-    "source": "Ventureburn",
-    "kind": "news",
-    "date": "2026-12-15T21:37:29.000Z",
-    "excerpt": "Zinco Raises $25M in Left Lane Capital-Led Series A Zinco has raised $25m Series A funding to support its plans for growth. The company, which was established in January 2025, The post Zinco Raises $25M to Expand AI-Powered Professional Services Across Europe appeared first on Ventureburn .",
-    "tag": "Tech News",
-    "cta": {
-      "label": "Explore our services",
-      "href": "/services/"
-    },
-    "take": ""
-  },
-  {
-    "id": "5ac94fc665",
-    "title": "Doppel Raises $150M to Expand Agentic Social Engineering Defence",
-    "url": "https://ventureburn.com/doppel-raises-150m-agentic-social-engineering-defence/",
-    "source": "Ventureburn",
-    "kind": "news",
-    "date": "2026-12-15T21:17:48.000Z",
-    "excerpt": "Doppel Raises $150M in Series D Funding Doppel has raised $150 million in an oversubscribed Series D funding round. 9Yards Capital led the investment, bringing its valuation to $1.25 billion. The post Doppel Raises $150M to Expand Agentic Social Engineering Defence appeared first on Ventureburn .",
-    "tag": "AI & Automation",
-    "cta": {
-      "label": "Custom software",
-      "href": "/services/software-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "4c8e7aa07b",
-    "title": "The New York Times reaches AI licensing deal with Google",
-    "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-    "source": "The Verge",
-    "kind": "news",
-    "date": "2026-12-15T21:09:49.000Z",
-    "excerpt": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks…",
-    "tag": "AI & Automation",
-    "cta": {
-      "label": "Custom software",
-      "href": "/services/software-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "14dc9c2209",
-    "title": "A new kind of cyberattack is targeting coding agents",
-    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-    "source": "TechCrunch",
-    "kind": "news",
-    "date": "2026-12-15T20:49:47.000Z",
-    "excerpt": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
-    "tag": "AI & Automation",
-    "cta": {
-      "label": "Custom software",
-      "href": "/services/software-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "e7bf2fda05",
-    "title": "Aurascape Raises $55M to Expand Enterprise AI Security Platform",
-    "url": "https://ventureburn.com/aurascape-raises-55m-enterprise-ai-security/",
-    "source": "Ventureburn",
-    "kind": "news",
-    "date": "2026-12-15T20:42:04.000Z",
-    "excerpt": "Aurascape Raises $55M in Series B Funding Global AI security firm Aurascape raises $55M Series B for international expansion, led by Seligman Ventures and Mayfield, with participation from Menlo Ventures, The post Aurascape Raises $55M to Expand Enterprise AI Security Platform appeared first on…",
-    "tag": "AI & Automation",
-    "cta": {
-      "label": "Custom software",
-      "href": "/services/software-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "5525b8f193",
-    "title": "Will a cuter robot get physical AI into homes faster?",
-    "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-    "source": "TechCrunch",
-    "kind": "news",
-    "date": "2026-12-15T20:28:45.000Z",
-    "excerpt": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-    "tag": "AI & Automation",
-    "cta": {
-      "label": "Custom software",
-      "href": "/services/software-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "98c6b87180",
-    "title": "AI agents are running into a busywork problem",
-    "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-    "source": "TechCrunch",
-    "kind": "news",
-    "date": "2026-12-15T19:48:51.000Z",
-    "excerpt": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-    "tag": "AI & Automation",
-    "cta": {
-      "label": "Custom software",
-      "href": "/services/software-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "ef73852c1b",
-    "title": "BVIO Technology Raises $22M to Expand Personal AI Computing",
-    "url": "https://ventureburn.com/bvio-technology-raises-22m-personal-ai-computing/",
-    "source": "Ventureburn",
-    "kind": "news",
-    "date": "2026-12-15T19:05:34.000Z",
-    "excerpt": "BVIO Technology Raises $22M in Seed Funding BVIO Technology, founded by CEO Jaylen He and CTO King Zhu, has raised $22 million in seed funding to build the future of The post BVIO Technology Raises $22M to Expand Personal AI Computing appeared first on Ventureburn .",
-    "tag": "AI & Automation",
-    "cta": {
-      "label": "Custom software",
-      "href": "/services/software-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "6775037886",
-    "title": "Geregu Power appoints Abubakar Ibrahim as CEO, names Mohammed Jaoji CTO",
-    "url": "https://nairametrics.com/2026/12/15/geregu-power-appoints-abubakar-ibrahim-as-ceo-names-mohammed-jaoji-cto/",
-    "source": "Nairametrics",
-    "kind": "business",
-    "date": "2026-12-15T19:03:23.000Z",
-    "excerpt": "Geregu Power Plc has appointed Engineer Abubakar Ibrahim as its new Chief Executive Officer (CEO), while Engineer Mohammed Sani Jaoji has been named Chief Technical Officer (CTO), as the power generation company moves to strengthen its executive leadership. The post Geregu Power appoints Abubakar…",
-    "tag": "Business",
-    "cta": {
-      "label": "Get a business website",
-      "href": "/services/web-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "c1367d9c08",
-    "title": "Of course the Avengers sat down with Kai Cenat",
-    "url": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
-    "source": "The Verge",
-    "kind": "news",
-    "date": "2026-12-15T19:00:00.000Z",
-    "excerpt": "As common as it has become for people to insist that no one is interested in seeing more Marvel movies, the hype around Avengers: Doomsday has been building up in the days before its debut this Friday. As per usual, the film's cast has been doing softball chats with various news outlets, which has…",
-    "tag": "AI & Automation",
-    "cta": {
-      "label": "Custom software",
-      "href": "/services/software-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "44ae97cb79",
-    "title": "C4Media Inc.: Enterprise Account Executive",
-    "url": "https://weworkremotely.com/remote-jobs/c4media-inc-enterprise-account-executive-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-    "source": "We Work Remotely",
-    "kind": "jobs",
-    "date": "2026-12-15T18:56:41.000Z",
-    "excerpt": "Headquarters: Toronto, Ontario URL: https://www.c4media.com/ C4Media Inc. is seeking a results-driven Account Executive, Enterprise Sales to drive new business growth, with approximately 85% of the role focused on acquiring new enterprise customers. You will own the full sales cycle, selling…",
-    "tag": "Jobs",
-    "cta": {
-      "label": "Need a standout CV?",
-      "href": "/services/cv-creation.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "afdde19a0f",
-    "title": "Nigerian stocks halt three-day loss as market cap rebounds by N152 billion",
-    "url": "https://nairametrics.com/2026/12/15/nigerian-stocks-halt-three-day-loss-as-market-cap-rebounds-by-n152-billion/",
-    "source": "Nairametrics",
-    "kind": "business",
-    "date": "2026-12-15T18:35:10.000Z",
-    "excerpt": "Trading activities on the floor of the Nigerian Exchange (NGX) closed on a positive note on Tuesday, December 15, 2026, halting a three-session bearish streak that had curtailed market valuations over recent trading days. The post Nigerian stocks halt three-day loss as market cap rebounds by N152…",
-    "tag": "Business",
-    "cta": {
-      "label": "Get a business website",
-      "href": "/services/web-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "3031b734bc",
-    "title": "Tinubu expects Warri, Port Harcourt Refinery work to begin in Q1 2027",
-    "url": "https://nairametrics.com/2026/12/15/tinubu-expects-warri-port-harcourt-refinery-work-to-begin-in-q1-2027/",
-    "source": "Nairametrics",
-    "kind": "business",
-    "date": "2026-12-15T18:22:27.000Z",
-    "excerpt": "President Bola Tinubu says preliminary rehabilitation work on the Warri and Port Harcourt refineries is expected to commence in the first quarter of 2027, following progress in discussions between the Nigerian National Petroleum Company Limited (NNPC) and its Chinese technical partners. The post…",
-    "tag": "Business",
-    "cta": {
-      "label": "Get a business website",
-      "href": "/services/web-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "5bbb0e77e9",
-    "title": "Air Peace secures UK approval for direct Lagos-Manchester flights",
-    "url": "https://nairametrics.com/2026/12/15/air-peace-secures-uk-approval-for-direct-lagos-manchester-flights/",
-    "source": "Nairametrics",
-    "kind": "business",
-    "date": "2026-12-15T17:56:43.000Z",
-    "excerpt": "Air Peace has secured approval from UK authorities to commence direct flights between Lagos and Manchester from March 30, 2027. The post Air Peace secures UK approval for direct Lagos-Manchester flights appeared first on Nairametrics .",
-    "tag": "Business",
-    "cta": {
-      "label": "Get a business website",
-      "href": "/services/web-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "528b6d9025",
-    "title": "Tinubu expands Virtual Assets Council to include EFCC, Police, NIA",
-    "url": "https://nairametrics.com/2026/12/15/tinubu-expands-virtual-assets-council-to-include-efcc-police-nia/",
-    "source": "Nairametrics",
-    "kind": "business",
-    "date": "2026-12-15T17:52:46.000Z",
-    "excerpt": "President Bola Tinubu has expanded Nigeria’s Virtual Asset Council to include the Economic and Financial Crimes Commission (EFCC), Nigeria Police Force and National Intelligence Agency (NIA). The post Tinubu expands Virtual Assets Council to include EFCC, Police, NIA appeared first on Nairametrics .",
-    "tag": "Business",
-    "cta": {
-      "label": "Get a business website",
-      "href": "/services/web-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "cfd76590b3",
-    "title": "Nigeria’s economy to grow faster in 2027 despite election risks – Adedipe",
-    "url": "https://nairametrics.com/2026/12/15/nigerias-economy-to-grow-faster-in-2027-despite-election-risks-adedipe/",
-    "source": "Nairametrics",
-    "kind": "business",
-    "date": "2026-12-15T17:42:24.000Z",
-    "excerpt": "Nigeria's economy is positioned to record faster growth in 2027 than in 2026, supported by ongoing economic reforms, stronger institutions and improved external buffers, according to economist Abiodun Adedipe. The post Nigeria’s economy to grow faster in 2027 despite election risks – Adedipe…",
-    "tag": "Business",
-    "cta": {
-      "label": "Get a business website",
-      "href": "/services/web-development.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "c02489db98",
-    "title": "Oasis Marketing Solutions: Healthcare Sales Specialist",
-    "url": "https://weworkremotely.com/remote-jobs/oasis-marketing-solutions-healthcare-sales-specialist?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-    "source": "We Work Remotely",
-    "kind": "jobs",
-    "date": "2026-12-15T16:00:29.000Z",
-    "excerpt": "Headquarters: Pearland, TX URL: https://oasismarketingsolutions.com/ Oasis Marketing Solutions is a nationwide call center with 17 years of strong client relationships. Our sales team is growing, and we're looking for friendly, motivated people to join us! You will call seniors, explain a service…",
-    "tag": "Jobs",
-    "cta": {
-      "label": "Need a standout CV?",
-      "href": "/services/cv-creation.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "b447343740",
-    "title": "Canada pauses new MSB registrations to review compliance risks",
-    "url": "https://thecondia.com/canada-pauses-msb-registrations-compliance-risks/",
-    "source": "Benjamin Dada",
-    "kind": "startups",
-    "date": "2026-12-15T15:12:14.000Z",
-    "excerpt": "Canada MSB registration pause: FINTRAC has stopped adding new money services businesses.",
-    "tag": "Naija Startups",
-    "cta": {
-      "label": "Brand your startup",
-      "href": "/brand-studio/"
-    },
-    "take": ""
-  },
-  {
-    "id": "f00f78c183",
-    "title": "Senior PR Manager, Europe (m/w/d)",
-    "url": "https://jobicy.com/jobs/169235-senior-pr-manager-europe-m-w-d",
-    "source": "Jobicy",
-    "kind": "jobs",
-    "date": "2026-12-15T13:45:52.000Z",
-    "excerpt": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we’re revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners...",
-    "tag": "Jobs",
-    "cta": {
-      "label": "Need a standout CV?",
-      "href": "/services/cv-creation.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "04518f8c60",
-    "title": "Senior PR Manager, Europe",
-    "url": "https://jobicy.com/jobs/169233-senior-pr-manager-europe",
-    "source": "Jobicy",
-    "kind": "jobs",
-    "date": "2026-12-15T13:45:08.000Z",
-    "excerpt": "Your wellbeing, our mission. Join a company shaping a healthier world. GET TO KNOW US At Wellhub we’re revolutionizing workplace wellness. Our platform connects employees worldwide to the best partners...",
-    "tag": "Jobs",
-    "cta": {
-      "label": "Need a standout CV?",
-      "href": "/services/cv-creation.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "992a124c06",
-    "title": "Senior Engineering Manager – Payments (100% Remote within Spain)",
-    "url": "https://jobicy.com/jobs/169232-senior-engineering-manager-payments-100-remote-within-spain",
-    "source": "Jobicy",
-    "kind": "jobs",
-    "date": "2026-12-15T13:44:39.000Z",
-    "excerpt": "Welcome to the good side of tech 👋 At Docplanner, we’re on a mission to help people live longer, healthier lives. We built the ultimate healthcare powerhouse: doctors partnered with...",
-    "tag": "Jobs",
-    "cta": {
-      "label": "Need a standout CV?",
-      "href": "/services/cv-creation.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "e0c3b17c56",
-    "title": "Site Reliability Engineer (f/m/d)",
-    "url": "https://jobicy.com/jobs/169231-site-reliability-engineer-f-m-d-2",
-    "source": "Jobicy",
-    "kind": "jobs",
-    "date": "2026-12-15T13:44:37.000Z",
-    "excerpt": "Company Description ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of...",
-    "tag": "Jobs",
-    "cta": {
-      "label": "Need a standout CV?",
-      "href": "/services/cv-creation.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "825b0a432a",
-    "title": "Fuse – AI Engineer, People Operations",
-    "url": "https://jobicy.com/jobs/169229-fuse-ai-engineer-people-operations",
-    "source": "Jobicy",
-    "kind": "jobs",
-    "date": "2026-12-15T13:44:34.000Z",
-    "excerpt": "About Fuse We are building the AI-native Loan Origination System (LOS), made for automation. Backed by top-tier Series A investors, with over $25M raised and headquartered in New York City,...",
-    "tag": "Jobs",
-    "cta": {
-      "label": "Need a standout CV?",
-      "href": "/services/cv-creation.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "5febbbfaf9",
-    "title": "Senior Marketing Manager, Japan",
-    "url": "https://jobicy.com/jobs/169228-senior-marketing-manager-japan",
-    "source": "Jobicy",
-    "kind": "jobs",
-    "date": "2026-12-15T13:44:32.000Z",
-    "excerpt": "At Instructure, we believe in the power of people to grow and succeed throughout their lives. Our goal is to amplify that power by creating intuitive products that simplify learning...",
-    "tag": "Jobs",
-    "cta": {
-      "label": "Need a standout CV?",
-      "href": "/services/cv-creation.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "6736d23111",
-    "title": "Senior Engineering Manager – Payments (100% Remote within Poland)",
-    "url": "https://jobicy.com/jobs/169226-senior-engineering-manager-payments-100-remote-within-poland",
-    "source": "Jobicy",
-    "kind": "jobs",
-    "date": "2026-12-15T13:43:42.000Z",
-    "excerpt": "Welcome to the good side of tech 👋 At Docplanner, we’re on a mission to help people live longer, healthier lives. We built the ultimate healthcare powerhouse: doctors partnered with...",
-    "tag": "Jobs",
-    "cta": {
-      "label": "Need a standout CV?",
-      "href": "/services/cv-creation.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "4f8e80eef1",
-    "title": "Project Consultant (f/m/d)",
-    "url": "https://jobicy.com/jobs/169225-project-consultant-f-m-d-2",
-    "source": "Jobicy",
-    "kind": "jobs",
-    "date": "2026-12-15T13:43:39.000Z",
-    "excerpt": "Company Description ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of...",
-    "tag": "Jobs",
-    "cta": {
-      "label": "Need a standout CV?",
-      "href": "/services/cv-creation.html"
-    },
-    "take": ""
-  },
-  {
-    "id": "d65946ecd3",
-    "title": "How A Grocery Order Turned Into A Major Court Order Against Glovo In Nigeria",
-    "url": "https://weetracker.com/2026/12/15/glovo-nigeria-n5-2m-payment-data-ruling/",
-    "source": "WeeTracker",
-    "kind": "startups",
-    "date": "2026-12-15T13:40:43.000Z",
-    "excerpt": "On a Saturday afternoon in December 2024, Bamidele Ikusika, a Lagos-based lawyer, opened The post How A Grocery Order Turned Into A Major Court Order Against Glovo In Nigeria appeared first on WeeTracker .",
-    "tag": "Naija Startups",
-    "cta": {
-      "label": "Brand your startup",
-      "href": "/brand-studio/"
-    },
-    "take": ""
-  },
-  {
-    "id": "13deb888b3",
-    "title": "Court awards ₦5M against Glovo Nigeria for data privacy violation",
-    "url": "https://thecondia.com/court-awards-%e2%82%a65m-against-glovo-nigeria-for-data-privacy-violation/",
-    "source": "Benjamin Dada",
-    "kind": "startups",
-    "date": "2026-12-15T12:54:21.000Z",
-    "excerpt": "A Federal High Court has awarded ₦5 million in damages against Glovo for refusing to provide information about the processing of a lawyer's personal data.",
-    "tag": "Naija Startups",
-    "cta": {
-      "label": "Brand your startup",
-      "href": "/brand-studio/"
-    },
-    "take": ""
-  },
-  {
-    "id": "aa21151848",
-    "title": "MTN is looking to offer $2.5 billion for Telkom",
-    "url": "https://thecondia.com/mtn-weighs-offer-for-telkom-south-africa/",
-    "source": "Benjamin Dada",
-    "kind": "startups",
-    "date": "2026-12-15T12:21:08.000Z",
-    "excerpt": "MTN is starting due diligence on Telkom, Bloomberg reports, with no binding offer made. A deal would hand Africa's largest mobile operator one of South Africa's largest fibre networks.",
-    "tag": "Naija Startups",
-    "cta": {
-      "label": "Brand your startup",
-      "href": "/brand-studio/"
-    },
-    "take": ""
-  },
-  {
-    "id": "a407310639",
-    "title": "Kuda bets on lending to drive growth as it opens Abuja office",
-    "url": "https://thecondia.com/kuda-abuja-office-lending-growth-2027/",
-    "source": "Benjamin Dada",
-    "kind": "startups",
-    "date": "2026-12-15T12:20:00.000Z",
-    "excerpt": "Kuda opens its first Abuja office outside Lagos as it bets on lending growth and targets group profitability by 2027.",
-    "tag": "Naija Startups",
-    "cta": {
-      "label": "Brand your startup",
-      "href": "/brand-studio/"
-    },
-    "take": ""
-  },
-  {
-    "id": "26573884c6",
-    "title": "Zambia’s Zanaco explores stablecoin settlement for businesses paying suppliers in Asia",
-    "url": "https://thecondia.com/zanaco-stablecoin-settlement-asia-payments/",
-    "source": "Benjamin Dada",
-    "kind": "startups",
-    "date": "2026-12-15T10:34:04.000Z",
-    "excerpt": "Zambia's Zanaco and Hong Kong-based RD Technologies plan a bank-led, stablecoin-supported system for trade payments to Asia. The pilot has no timeline yet, and the stablecoin and regulators are unnamed.",
-    "tag": "Naija Startups",
-    "cta": {
-      "label": "Brand your startup",
-      "href": "/brand-studio/"
-    },
-    "take": ""
-  },
-  {
-    "id": "7829ecd2f8",
-    "title": "MIT Climate & Energy Prize 2027 ($100,000+ in prize money)",
-    "url": "https://opportunitydesk.org/2026/12/15/mit-climate-energy-prize-2027/",
-    "source": "Opportunity Desk",
-    "kind": "grants",
-    "date": "2026-12-15T01:55:00.000Z",
-    "excerpt": "Deadline: January 4, 2027 Applications are open for the MIT Climate & Energy Prize 2027. The MIT Climate & Energy Prize competition seeks to move the world closer to net zero carbon emissions by empowering ambitious entrepreneurs to solve the world’s most difficult climate-related challenges. They…",
-    "tag": "Grants & Funding",
-    "cta": {
-      "label": "Need a website for your application?",
-      "href": "/services/web-development.html"
     },
     "take": ""
   }
