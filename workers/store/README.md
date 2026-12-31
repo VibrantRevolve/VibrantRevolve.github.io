@@ -31,6 +31,7 @@ With the PayPal webhook on, an approved payment is taken even if the buyer never
 
 ## Dashboard
 Open `<worker URL>/dashboard` and sign in with your email and password. The browser labels the email box "Username".
+Once `RESEND_API_KEY` and `MAIL_FROM` are set, it then emails a 6-digit code to `DASH_EMAIL` (works 10 minutes, 5 tries). A correct code keeps you signed in for 12 hours. Without those two settings the dashboard uses the password only and says so.
 1. `npx wrangler secret put DASH_EMAIL` (a private address, not one shown on the site) and `npx wrangler secret put DASH_PASSWORD` (long and unique). Both are required.
 2. Cloudflare > My Profile > API Tokens: create a token with only **Account Analytics: Read**, then `npx wrangler secret put CF_API_TOKEN`.
 3. `npx wrangler secret put CF_ACCOUNT_ID` (shown on your Cloudflare account home).

@@ -69,3 +69,7 @@
 @media (max-width:560px){.h-bar{justify-content:center}.h-bar .h-social{display:none}.h-start{display:none!important}#menuBtn{margin-left:auto}.h-why{grid-template-columns:1fr 1fr}.h-quotes{grid-template-columns:1fr}.h-cta{flex-direction:column;align-items:flex-start}.home .h-cta>svg{display:none}.h-cta .h-btn{margin-left:0}.h-phones{height:200px}}
 @media (prefers-reduced-motion:reduce){.home *{transition:none!important;scroll-behavior:auto!important}}
 @media (max-width:360px){.h-foot{grid-template-columns:minmax(0,1fr)}}
+.vr-logo .vr-mark,.h-logo .vr-mark{height:36px!important;width:auto!important;border-radius:0;flex:none}footer .vr-mark{height:44px!important}
+@media (max-width:420px){.vr-logo .vr-mark,.h-logo .vr-mark{height:30px!important}}
+.h-world{display:none;font-style:normal}@media (max-width:980px){.h-world{display:inline}}
+.h-top .vr-mark{filter:brightness(.8) saturate(1.3)}

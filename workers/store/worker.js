@@ -4,8 +4,9 @@
 const DAYS = 7;
 
 const hex = (buf) => [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
-async function sign(env, text) {
-  const key = await crypto.subtle.importKey('raw', new TextEncoder().encode(env.PAYSTACK_SECRET), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+const sign = (env, text) => hmac(env.PAYSTACK_SECRET, text);
+async function hmac(secret, text) {
+  const key = await crypto.subtle.importKey('raw', new TextEncoder().encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
   return hex(await crypto.subtle.sign('HMAC', key, new TextEncoder().encode(text)));
 }
 const paystack = (env, path, init = {}) => fetch('https://api.paystack.co' + path, {
@@ -304,6 +305,7 @@ button{font:inherit;font-weight:700;background:#e6b422;color:#14110d;border:0;bo
 .items{display:grid}.items article{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
 .thumb{width:52px;height:52px;flex:none;border-radius:12px;background:#2b2410;color:#f0cb5c;display:grid;place-items:center;font-size:20px;font-weight:800;overflow:hidden}.thumb img{width:100%;height:100%;object-fit:cover}
 .info{flex:1;display:grid;justify-items:start;gap:2px;min-width:0;overflow-wrap:anywhere}.acts{display:flex;gap:8px;align-items:center}.link{color:var(--mark);font-weight:600;text-decoration:none}.tag.ok{color:var(--up)}.tag.warn{color:var(--down)}
+.codebox{max-width:360px;margin:12vh auto;text-align:center}.codebox form{display:grid;gap:12px}.codebox input{text-align:center;font-size:28px;letter-spacing:8px}.out{margin-top:16px;text-align:right}
 @media (max-width:760px){.stats{grid-template-columns:1fr 1fr}.grid,.split,.form{grid-template-columns:1fr}.stat strong{font-size:22px}}`;
 
 function locked(request, env) {
@@ -317,16 +319,74 @@ function locked(request, env) {
   return null;
 }
 
+// ---- Second step: a 6-digit code emailed to DASH_EMAIL, then a 12-hour session cookie ----
+// On when RESEND_API_KEY and MAIL_FROM are set; without them the password alone is used, so you are never locked out.
+const codeOn = (env) => Boolean(env.RESEND_API_KEY && env.MAIL_FROM);
+const CODE_MS = 10 * 60 * 1000, TRIES = 5;
+const sessionFor = async (env, expires) => expires + '.' + await hmac(env.DASH_PASSWORD, 'session:' + env.DASH_EMAIL + ':' + expires);
+const setSession = (value, age) => `vr_session=${value}; Path=/dashboard; HttpOnly; Secure; SameSite=Lax; Max-Age=${age}`;
+const go = (location, cookie) => new Response(null, { status: 303, headers: { Location: location, ...(cookie ? { 'Set-Cookie': cookie } : {}) } });
+async function signedIn(request, env) {
+  const value = (/(?:^|;\s*)vr_session=([^;]+)/.exec(request.headers.get('Cookie') || '') || [])[1] || '';
+  const expires = Number(value.split('.')[0]);
+  return expires > Date.now() && value === await sessionFor(env, expires);
+}
+
+async function codeRecord(env) {
+  const o = await env.FILES.get('otp/owner');
+  return o ? { ...JSON.parse(await o.text()), etag: o.etag } : null;
+}
+// Saves only if nobody else changed the record meanwhile, so parallel guesses cannot skip the counter.
+const saveCode = (env, { etag, ...record }) => env.FILES.put('otp/owner', JSON.stringify(record), etag ? { onlyIf: { etagMatches: etag } } : {});
+
+async function sendCode(env) {
+  const old = await codeRecord(env), now = Date.now();
+  const live = old && old.until > now; // the guess limit covers this whole window, resends included
+  if (live && old.tries >= TRIES) return 'Too many wrong codes. Wait 10 minutes, then reload this page.';
+  if (live && old.sent > now - 60000) return 'A code was sent to your email. Wait a minute before asking for another.';
+  const code = String(crypto.getRandomValues(new Uint32Array(1))[0] % 1000000).padStart(6, '0');
+  const record = { hash: await hmac(env.DASH_PASSWORD, 'code:' + code), expires: now + CODE_MS, sent: now,
+    until: live ? old.until : now + CODE_MS, tries: live ? old.tries : 0, etag: old && old.etag };
+  if (!(await saveCode(env, record))) return 'Reload this page to get your code.';
+  const r = await fetch('https://api.resend.com/emails', { method: 'POST',
+    headers: { Authorization: 'Bearer ' + env.RESEND_API_KEY, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ from: env.MAIL_FROM, to: [env.DASH_EMAIL.trim()], subject: 'Your dashboard code: ' + code,
+      text: `Your VibrantRevolve dashboard code is ${code}. It works for 10 minutes.\n\nIf you did not try to sign in, change your dashboard password now.` }) }).catch(() => null);
+  if (!r || !r.ok) {
+    const saved = await codeRecord(env);
+    if (saved) await saveCode(env, { ...saved, sent: 0 });
+    return 'The code email could not be sent. Check RESEND_API_KEY and MAIL_FROM, then reload.';
+  }
+  return 'We emailed you a 6-digit code.';
+}
+
+const codePage = (message) => new Response(`<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Enter your code</title><style>${CSS}</style></head><body><main class="wrap"><section class="panel codebox"><h1>Check your email</h1><p>${esc(message)}</p>
+<form method="post" action="/dashboard/verify"><input name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6" required aria-label="6-digit code" placeholder="000000"><button>Sign in</button></form><p><a class="link" href="/dashboard">Send a new code</a></p></section></main></body></html>`,
+  { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'Content-Security-Policy': "default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; frame-ancestors 'none'" } });
+
+async function verifyCode(request, env) {
+  if (request.headers.get('Origin') !== new URL(request.url).origin) return new Response('Forbidden', { status: 403 });
+  const code = String((await request.formData()).get('code') || '').trim();
+  const record = await codeRecord(env);
+  if (!record || record.expires < Date.now()) return codePage('That code has expired. Press "Send a new code".');
+  if (record.tries >= TRIES) return codePage('Too many wrong codes. Wait 10 minutes, then ask for a new one.');
+  if (!(await saveCode(env, { ...record, tries: record.tries + 1 }))) return codePage('Please enter the code again.');
+  if (record.hash !== await hmac(env.DASH_PASSWORD, 'code:' + code)) return codePage('Wrong code. Please try again.');
+  await env.FILES.delete('otp/owner');
+  return go('/dashboard', setSession(await sessionFor(env, Date.now() + 12 * 36e5), 12 * 3600));
+}
+
 async function dashboard(request, env) {
   const no = locked(request, env);
   if (no) return no;
+  if (codeOn(env) && !(await signedIn(request, env))) return codePage(await sendCode(env));
   const url = new URL(request.url);
   const days = url.searchParams.get('days') === '30' ? 30 : 7;
   const tab = url.searchParams.get('tab') === 'products' ? 'products' : 'overview';
   const link = (k, label) => `<a href="?tab=${k}"${tab === k ? ' aria-current="page"' : ''}>${label}</a>`;
   const page = (body, controls, subtitle) => new Response(`<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>VibrantRevolve dashboard</title><style>${CSS}</style></head><body><main class="wrap">
 <div class="top"><div class="brand"><span class="logo">VR</span><div><h1>VibrantRevolve</h1><span class="label">${subtitle}</span></div></div>${controls}</div><nav class="tabs" aria-label="Sections">${link('overview', 'Overview')}${link('products', 'Products')}</nav>
-${body}</main></body></html>`,
+${body}${codeOn(env) ? '<form class="out" method="post" action="/dashboard/signout"><button class="ghost">Sign out</button></form>' : '<p class="panel notice">Email code is off. Add RESEND_API_KEY and MAIL_FROM to the Worker to turn it on.</p>'}</main></body></html>`,
     { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'Content-Security-Policy': "default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; form-action 'self'; frame-ancestors 'none'" } });
   if (tab === 'products') return page(await productsTab(env, url).catch((e) => `<p class="panel notice">${esc(e.message)}</p>`), '', 'Products');
   const safe = (p) => p.then((value) => ({ value }), (e) => ({ error: e.message }));
@@ -379,7 +439,14 @@ export default {
 
     try {
       if (request.method === 'GET' && url.pathname === '/dashboard') return await dashboard(request, env);
-      if (request.method === 'POST' && url.pathname === '/dashboard/products') return locked(request, env) || await productAction(request, env);
+      if (request.method === 'POST' && url.pathname === '/dashboard/products') {
+        const no = locked(request, env);
+        if (no) return no;
+        if (codeOn(env) && !(await signedIn(request, env))) return go('/dashboard');
+        return await productAction(request, env);
+      }
+      if (request.method === 'POST' && url.pathname === '/dashboard/verify') return locked(request, env) || (codeOn(env) ? await verifyCode(request, env) : go('/dashboard'));
+      if (request.method === 'POST' && url.pathname === '/dashboard/signout') return request.headers.get('Origin') === url.origin ? go('/dashboard', setSession('', 0)) : new Response('Forbidden', { status: 403 });
       if (request.method === 'GET' && url.pathname === '/products') {
         const saved = await savedProducts(env);
         return json({ products: saved.filter((p) => !p.hidden), hidden: saved.filter((p) => p.hidden).map((p) => p.id) });
