@@ -71,11 +71,10 @@ async function loadComponent(selector, url) {
 // ===== THEME TOGGLE =====
 const ThemeManager = {
   saved() { try { const v = localStorage.getItem('vr_theme') || localStorage.getItem('vibrantrevolve-theme'); return v === 'light' || v === 'dark' ? v : null; } catch (e) { return null; } },
-  system() { return window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; },
+  system() { return 'light'; }, // the design is light; visitors can still switch to dark
   init() {
     // Follow the visitor's phone/computer setting until they pick a theme themselves
     this.apply(this.saved() || this.system(), false);
-    if (window.matchMedia) window.matchMedia('(prefers-color-scheme: light)').addEventListener('change', (e) => { if (!this.saved()) this.apply(e.matches ? 'light' : 'dark', false); });
     document.addEventListener('click', (e) => {
       const toggle = e.target.closest('#theme-toggle');
       if (toggle) {
@@ -97,6 +96,17 @@ function initNavigation() {
   const navbar = document.getElementById('navbar');
 
   if (!hamburger || !navbar) return;
+
+  // Gold pill on the current section, and one dropdown open at a time
+  const here = location.pathname.replace(/index\.html$/, '');
+  const match = [...navbar.querySelectorAll('a:not(.nav-book-link)')].find((a) => a.getAttribute('href') === here);
+  const section = here.startsWith('/services/') ? 'Solutions' : here.startsWith('/tools/') || here.startsWith('/brand-studio/') ? 'Free Tools' : here.startsWith('/blog/') ? 'About' : '';
+  const dd = match && match.closest('.vr-dd');
+  const pill = dd ? dd.querySelector('summary') : match || [...navbar.querySelectorAll('summary')].find((s) => s.textContent === section);
+  if (pill) pill.classList.add('h-on');
+  const drops = navbar.querySelectorAll('.vr-dd');
+  document.addEventListener('click', (e) => drops.forEach((d) => { if (!d.contains(e.target)) d.open = false; }));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') drops.forEach((d) => { d.open = false; }); });
 
   // Remove old listeners by cloning (prevents duplicates on re-init)
   const newHamburger = hamburger.cloneNode(true);
