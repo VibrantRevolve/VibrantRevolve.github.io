@@ -21,23 +21,32 @@
     const preview = safeUrl(p.previewUrl)
       ? `<a class="btn btn-secondary btn-sm" href="${esc(safeUrl(p.previewUrl))}" target="_blank" rel="noopener"><i class="fas fa-eye" aria-hidden="true"></i> Live Preview</a>` : '';
     return `<article class="card product-card" data-category="${esc(p.category)}">
-      <div class="product-image" style="color:var(--accent-light,#e8cd7a)">${window.VRIcons ? VRIcons.svg(p.icon || 'globe', '3.4rem') : ''}</div>
+      <div class="product-image" style="color:var(--accent-light,#e8cd7a)">${safeUrl(p.image) ? `<img src="${esc(p.image)}" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover">` : window.VRIcons ? VRIcons.svg(p.icon || 'globe', '3.4rem') : ''}</div>
       <div class="product-body">
         ${tag}<h3>${esc(p.name)}</h3><p>${esc(p.description)}</p>
-        <div class="product-price">$${esc(p.price)} ${orig}</div>
+        <div class="product-price">${p.priceNgn > 0 ? `₦${Number(p.priceNgn).toLocaleString('en-NG')}<small>or $${esc(p.price)} with PayPal</small>` : `$${esc(p.price)} ${orig}`}</div>
         <ul style="list-style:none;font-size:.85rem;color:var(--text-muted);margin-bottom:1rem">${feats}</ul>
         <div class="product-actions">
-          <button class="btn btn-primary buy-now-btn" data-id="${esc(p.id)}"><i class="fas fa-shopping-cart" aria-hidden="true"></i> Buy Now — $${esc(p.price)}</button>
+          <button class="btn btn-primary buy-now-btn" data-id="${esc(p.id)}"><i class="fas fa-shopping-cart" aria-hidden="true"></i> Buy now</button>
           ${preview}
         </div>
       </div></article>`;
   }
 
+  let chosen = 'all';
+  const search = document.getElementById('store-search'), none = document.getElementById('store-none');
   function applyFilter(filter) {
+    chosen = filter || chosen;
+    const q = search ? search.value.trim().toLowerCase() : '';
+    let shown = 0;
     grid.querySelectorAll('.product-card').forEach((c) => {
-      c.style.display = filter === 'all' || c.dataset.category === filter ? 'flex' : 'none';
+      const ok = (chosen === 'all' || c.dataset.category === chosen) && c.textContent.toLowerCase().includes(q);
+      c.style.display = ok ? 'flex' : 'none';
+      if (ok) shown++;
     });
+    if (none) none.hidden = shown > 0;
   }
+  if (search) search.addEventListener('input', () => applyFilter());
 
   function loadPayPal() {
     if (!CFG.paypalClientId) return Promise.reject(new Error('no client id'));
@@ -69,6 +78,19 @@
     const pp = document.getElementById('paypal-buttons');
     pp.innerHTML = '';
 
+    // Card / transfer payment with automatic download, through workers/store.
+    if (CFG.storeApiUrl && p.priceNgn > 0) {
+      opts.insertAdjacentHTML('beforeend', `<form id="ps-form" style="display:flex;flex-direction:column;gap:.5rem"><label for="ps-email">Your email (for the receipt)</label><input id="ps-email" type="email" required autocomplete="email" style="padding:.75rem;border-radius:8px;border:1px solid var(--border-color)"><button class="btn btn-primary" type="submit">Pay ₦${Number(p.priceNgn).toLocaleString('en-NG')} and download</button></form>`);
+      document.getElementById('ps-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const btn = e.target.querySelector('button'); btn.disabled = true; status.textContent = 'Opening Paystack…';
+        fetch(CFG.storeApiUrl.replace(/\/$/, '') + '/checkout', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: p.id, email: document.getElementById('ps-email').value }) })
+          .then((r) => r.json())
+          .then((d) => { if (!d.url) throw new Error(d.error || 'Could not start payment.'); location.href = d.url; })
+          .catch((err) => { btn.disabled = false; status.textContent = err.message + ' You can also order on WhatsApp.'; });
+      });
+    }
+
     const checkout = safeUrl(p.checkoutUrl);
     if (checkout) {
       opts.insertAdjacentHTML('beforeend', `<a class="btn btn-primary" href="${esc(checkout)}" target="_blank" rel="noopener"><i class="fas fa-credit-card" aria-hidden="true"></i> Pay with Card / Bank Transfer</a>`);
@@ -76,7 +98,17 @@
 
     // PayPal: Smart Buttons if a client ID is set; otherwise a PayPal link.
     const ppLink = safeUrl(p.paypalUrl) || (CFG.paypalMeUser ? `https://www.paypal.me/${encodeURIComponent(CFG.paypalMeUser)}/${p.price}${CUR}` : '');
-    if (CFG.paypalClientId) {
+    const autoPP = CFG.storeApiUrl && CFG.paypalAutoDownload && p.price > 0;
+    if (autoPP) {
+      pp.innerHTML = `<button type="button" class="btn btn-secondary" id="pp-auto" style="width:100%">Pay $${esc(p.price)} with PayPal and download</button>`;
+      document.getElementById('pp-auto').addEventListener('click', (e) => {
+        const btn = e.currentTarget; btn.disabled = true; status.textContent = 'Opening PayPal…';
+        fetch(CFG.storeApiUrl.replace(/\/$/, '') + '/paypal/checkout', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: p.id }) })
+          .then((r) => r.json())
+          .then((d) => { if (!d.url) throw new Error(d.error || 'Could not start payment.'); location.href = d.url; })
+          .catch((err) => { btn.disabled = false; status.textContent = err.message + ' You can also order on WhatsApp.'; });
+      });
+    } else if (CFG.paypalClientId) {
       pp.textContent = 'Loading PayPal…';
       loadPayPal().then(() => {
         if (current !== p) return;
@@ -123,9 +155,17 @@
     if (p) { e.preventDefault(); openModal(p); }
   });
 
+  // Products added from the dashboard come from the store Worker and override the file.
+  const uploaded = CFG.storeApiUrl ? fetch(CFG.storeApiUrl.replace(/\/$/, '') + '/products').then((r) => (r.ok ? r.json() : {})).catch(() => ({})) : Promise.resolve({});
   fetch('/assets/data/products.json', { cache: 'no-cache' })
     .then((r) => { if (!r.ok) throw new Error('products.json returned HTTP ' + r.status); return r.json(); })
-    .then((d) => { products = d.products || []; if (products.length) grid.innerHTML = products.map(card).join(''); })
+    .then((d) => uploaded.then((u) => {
+      const map = new Map((d.products || []).map((p) => [p.id, p]));
+      (u.products || []).forEach((p) => map.set(p.id, Object.assign({}, map.get(p.id), p)));
+      (u.hidden || []).forEach((id) => map.delete(id));
+      return { products: [...map.values()] };
+    }))
+    .then((d) => { products = d.products || []; if (products.length) grid.innerHTML = products.map(card).join(''); applyFilter(); })
     .catch((e) => {
       console.error('Store: could not load products.json.', e);
       if (!grid.querySelector('.product-card')) grid.innerHTML = '<p>Products could not be loaded right now. Please refresh, or message us on WhatsApp.</p>';

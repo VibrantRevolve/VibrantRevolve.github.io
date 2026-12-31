@@ -1,0 +1,17 @@
+name = "vr-store"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+SITE_URL = "https://vibrantrevolve.com"
+# PayPal app client ID (public). Start with sandbox, then use https://api-m.paypal.com and the live ID.
+PAYPAL_CLIENT_ID = ""
+PAYPAL_API = "https://api-m.sandbox.paypal.com"
+PAYPAL_WEBHOOK_ID = ""
+# Sale emails (Resend). MAIL_FROM must use a domain you have verified in Resend.
+MAIL_FROM = "VibrantRevolve <store@vibrantrevolve.com>"
+OWNER_EMAIL = "vr@vibrantrevolve.com"
+
+[[r2_buckets]]
+binding = "FILES"
+bucket_name = "vr-store-files"

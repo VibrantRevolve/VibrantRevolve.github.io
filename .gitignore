@@ -41,3 +41,9 @@ coverage/
 .wrangler/
 **/.wrangler/
 .dev.vars
+
+# Products for sale: never commit these, this repo is public
+*.zip
+*.rar
+*.7z
+products-private/

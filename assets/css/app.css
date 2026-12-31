@@ -148,3 +148,34 @@ button:active,.btn-primary:active,.btn-secondary:active,.tb:active,.hub-card:act
 @media (max-width:1023px){.vr-navapp-li{display:list-item}}
 @media (min-width:1024px){#mobileNav .vr-navapp{display:none}}
 .is-app .vr-navapp,.is-app .vr-navapp-li{display:none!important}
+
+/* Always show the brand name in the header */
+.site-header .logo-text{display:inline!important}
+
+/* Public pages share the Home look */
+body:not(.home) :is(h1,h2,h3,h4){font-family:Inter,system-ui,sans-serif;letter-spacing:-.02em}
+body:not(.home) h1{font-weight:800;line-height:1.08}
+body:not(.home) .hero-section{min-height:0;text-align:left;padding:3.5rem max(1.25rem,calc((100% - 1200px)/2)) 3rem;background:linear-gradient(115deg,transparent 62%,rgba(230,180,34,.18) 62%,transparent 86%);border-bottom:1px solid rgba(230,180,34,.22)}
+body:not(.home) .hero-section .hero-content{margin:0;max-width:680px;text-align:left}
+body:not(.home) .hero-section h1{font-size:clamp(2.2rem,5vw,3.6rem);margin:0 0 .8rem}
+body:not(.home) .hero-section .hero-subtitle{margin:0;max-width:560px}
+body:not(.home) .hero-section :is(.hero-badges,.trust-badges){justify-content:flex-start}
+body:not(.home) .btn{border-radius:999px;min-height:44px;font-weight:700}
+body:not(.home) .card{border-radius:16px;border:1px solid rgba(230,180,34,.22)}
+body:not(.home) .card:hover{border-color:#e6b422}
+/* Store */
+.store-search{display:block;width:100%;max-width:420px;margin:0 auto 1rem;padding:.8rem 1.1rem;border-radius:999px;border:1px solid rgba(230,180,34,.45);background:transparent;color:inherit;font:inherit;font-size:16px}
+#products-grid .product-card{text-align:left;padding:0}
+#products-grid .product-price{font-size:1.5rem;font-weight:800}
+#products-grid .product-price small{display:block;font-size:.85rem;font-weight:500;opacity:.75}
+#products-grid .product-actions{margin-top:auto;display:flex;flex-wrap:wrap;gap:.5rem}
+#products-grid .product-actions .btn{flex:1;justify-content:center}
+/* Keep the brand and buttons on one row on phones */
+@media (max-width:768px){
+ .site-header .header-container{flex-wrap:nowrap;gap:.4rem;padding-left:.8rem;padding-right:.8rem}
+ .site-header .logo{min-width:0;flex:0 1 auto;gap:.4rem}
+ .site-header .logo-text{font-size:1.05rem;white-space:nowrap}
+ .site-header .logo-icon{width:36px;height:36px}
+ .site-header .header-actions{margin-left:auto;gap:.3rem;flex:none}
+}
+@media (max-width:359px){.site-header .vt-btn--header{display:none!important}}

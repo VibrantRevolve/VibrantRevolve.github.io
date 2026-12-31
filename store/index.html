@@ -234,15 +234,20 @@
           <strong>Buying more than one?</strong> Message us on WhatsApp for a bundle price.</p>
       </div>
 
+      <input class="store-search" id="store-search" type="search" placeholder="Search products" aria-label="Search products">
+
       <!-- Filters -->
       <div class="store-filters">
         <button class="active" data-filter="all">All Products</button>
+        <button data-filter="script">Scripts &amp; Code</button>
         <button data-filter="template">Templates</button>
         <button data-filter="ecommerce">Ecommerce</button>
         <button data-filter="tool">Tools</button>
         <button data-filter="asset">Design Assets</button>
         <button data-filter="guide">Guides</button>
       </div>
+
+      <p id="store-none" hidden style="text-align:center">No products match yet. Try another word or category.</p>
 
       <!-- Products Grid -->
       <div class="card-grid" id="products-grid" aria-live="polite">

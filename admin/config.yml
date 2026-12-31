@@ -21,12 +21,13 @@ collections:
             fields:
               - { label: ID (lowercase-with-dashes), name: id, widget: string }
               - { label: Name, name: name, widget: string }
-              - { label: Category, name: category, widget: select, options: [template, ecommerce, tool, asset, guide] }
+              - { label: Category, name: category, widget: select, options: [script, template, ecommerce, tool, asset, guide] }
               - { label: Icon, name: icon, widget: select, options: [globe, cart, palette, rocket, home, building, briefcase, file, phone-mobile, clipboard, laptop, bulb] }
               - { label: Tag (HOT, NEW...), name: tag, widget: string, required: false }
               - { label: Tag style, name: tagStyle, widget: select, options: ["", hot, new, bestseller], required: false }
               - { label: Description, name: description, widget: text }
               - { label: Price (USD), name: price, widget: number }
+              - { label: "Price in Naira (turns on pay-and-download)", name: priceNgn, widget: number, required: false }
               - { label: Original price (0 = none), name: originalPrice, widget: number, required: false }
               - { label: Features, name: features, widget: list, field: { label: Feature, name: feature, widget: string } }
               - { label: Live preview URL, name: previewUrl, widget: string, required: false }

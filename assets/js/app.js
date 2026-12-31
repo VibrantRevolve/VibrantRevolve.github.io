@@ -108,9 +108,11 @@
   };
   // Friendly install bar: after a little engagement, never in the app, snoozed for 14 days after "x"
   function maybeBar() {
+    if (!/^\/(tools\/[^/]+|brand-studio)\//.test(path)) return;
+    if (!window.__vrUsed) { addEventListener('input', () => { window.__vrUsed = 1; maybeBar(); }, { once: true }); return; }
     if (installed() || $('.vr-installbar') || /^\/(admin|payment|offline)/.test(path)) return;
     const snoozed = +lsGet(SNOOZE) || 0; if (Date.now() < snoozed) return;
-    const views = (+lsGet('vr_views') || 0) + 1; lsSet('vr_views', String(views)); if (views < 2) return;
+    
     setTimeout(() => {
       if (installed() || $('.vr-installbar') || sheet) return;
       const bar = document.createElement('div'); bar.className = 'vr-installbar'; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', 'Install the app');
@@ -223,7 +225,8 @@
 
   /* 6. Floating blog button: journal and pen, with a "new post" signal */
   (function () {
-    if (/^\/(blog|payment|admin|offline)/.test(path) || document.querySelector('.vr-blogfab')) return;
+    return; // floating Blog tab removed: Blog is in the menu
+
     const a = document.createElement('a'); a.className = 'vr-blogfab'; a.href = '/blog/'; a.setAttribute('aria-label', 'Read the VibrantRevolve blog');
     a.innerHTML = '<svg viewBox="0 0 32 32" aria-hidden="true"><path class="bk" d="M6 6.5A2.5 2.5 0 0 1 8.5 4H22v21H8.5A2.5 2.5 0 0 0 6 27.5z"/><path class="bk" d="M6 27.5A2.5 2.5 0 0 0 8.5 30H22v-5"/><path class="ln" d="M11 10h7M11 14h7M11 18h4"/><g class="pen"><path d="M17.5 24.5l1-3.6L27 12.4a1.9 1.9 0 0 1 2.7 2.7l-8.5 8.5z"/><path d="M26 13.4l2.7 2.7"/></g></svg><b>Blog</b><i class="dot" hidden></i>';
     document.body.appendChild(a);

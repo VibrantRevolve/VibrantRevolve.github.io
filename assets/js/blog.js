@@ -28,7 +28,11 @@
           applyFilter(b.dataset.tag);
         });
       }
-      const applyFilter = (tag) => { const s = getSaved(); list.querySelectorAll('article').forEach((a) => { a.style.display = tag === 'All' || (tag === 'Saved' ? s.indexOf(a.dataset.id) > -1 : a.dataset.tag === tag) ? '' : 'none'; }); };
+      const PAGE = 12; let limit = PAGE, current = 'All';
+      const more = document.createElement('button'); more.type = 'button'; more.className = 'btn btn-secondary'; more.textContent = 'Load more'; more.style.cssText = 'display:none;margin:2rem auto';
+      list.parentNode.insertBefore(more, list.nextSibling);
+      const applyFilter = (tag) => { if (tag !== current) { current = tag; limit = PAGE; } const s = getSaved(); let n = 0; list.querySelectorAll('article').forEach((a) => { const ok = tag === 'All' || (tag === 'Saved' ? s.indexOf(a.dataset.id) > -1 : a.dataset.tag === tag); if (ok) n++; a.style.display = ok && n <= limit ? '' : 'none'; }); more.style.display = n > limit ? 'block' : 'none'; };
+      more.addEventListener('click', () => { limit += PAGE; applyFilter(current); });
       if (!posts.length) { list.innerHTML = '<p>The first Tech Radar posts will appear here soon.</p>'; return; }
       list.innerHTML = posts.map((p) => `
         <article class="card" data-id="${esc(p.id)}" data-tag="${esc(p.tag || 'Tech')}" style="padding:0;overflow:hidden">
@@ -48,6 +52,7 @@
       const paintStars = () => { const s = getSaved(); list.querySelectorAll('.save-star').forEach((b) => { const on = s.indexOf(b.dataset.save) > -1; b.setAttribute('aria-pressed', String(on)); b.innerHTML = on ? '&#9733;' : '&#9734;'; }); const sb = document.querySelector('#blog-filters [data-tag="Saved"]'); if (sb) sb.textContent = s.length ? 'Saved (' + s.length + ')' : 'Saved'; };
       list.addEventListener('click', (e) => { const b = e.target.closest('.save-star'); if (!b) return; const s = getSaved(), i = s.indexOf(b.dataset.save); if (i > -1) s.splice(i, 1); else s.push(b.dataset.save); setSaved(s); paintStars(); const act = document.querySelector('#blog-filters .active'); if (act && act.dataset.tag === 'Saved') applyFilter('Saved'); });
       paintStars();
+      applyFilter(current);
     })
     .catch(() => { list.innerHTML = '<p>Posts could not be loaded right now.</p>'; });
 })();

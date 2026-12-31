@@ -25,6 +25,10 @@ window.VR_CONFIG = {
   flutterwavePublicKey: "",
   // Optional: Google Appointment Schedule / Calendly link for /book/. "" = the page shows a "request a time" form that sends to WhatsApp.
   bookingUrl: "",
+  // URL of your store Worker (see workers/store/README.md). "" = pay-and-download is off.
+  storeApiUrl: "",
+  // true = PayPal (USD) buyers also get the automatic download (needs storeApiUrl and PayPal set up in the Worker).
+  paypalAutoDownload: false,
   currency: "USD",
   whatsapp: "2349012739299",
   supportEmail: "vr@vibrantrevolve.com"
