@@ -179,6 +179,9 @@ function chart(series) {
 // ---- Products tab: add, edit, hide ----
 const CATEGORIES = { script: 'Scripts & Code', template: 'Template', ecommerce: 'Ecommerce', tool: 'Tool', asset: 'Design asset', guide: 'Guide' };
 const MAX_ZIP = 90 * 1024 * 1024, MAX_IMG = 2 * 1024 * 1024;
+const PAY = { paystack: 'Paystack (naira)', paypal: 'PayPal (dollars)', whatsapp: 'WhatsApp order' };
+// Products saved before the tick boxes existed accept every method.
+const accepts = (p, method) => !Array.isArray(p && p.pay) || p.pay.includes(method);
 
 async function catalogue(env) {
   const [site, saved, files] = await Promise.all([siteProducts(env), savedProducts(env), env.FILES.list({ limit: 1000 })]);
@@ -199,6 +202,9 @@ async function saveProduct(env, origin, form) {
   const price = Number(form.get('price')), priceNgn = Number(form.get('priceNgn'));
   if (!(price > 0) || !(priceNgn > 0)) return 'Enter both the dollar and naira prices.';
 
+  const pay = Object.keys(PAY).filter((k) => form.getAll('pay').includes(k));
+  if (!pay.length) return 'Tick at least one way for buyers to pay.';
+
   const zip = form.get('file'), image = form.get('image');
   const hasZip = zip && typeof zip !== 'string' && zip.size > 0;
   if (!hasZip && !(current && current.hasFile)) return 'Attach the ZIP file buyers will download.';
@@ -214,7 +220,7 @@ async function saveProduct(env, origin, form) {
     imageBytes = await image.arrayBuffer();
   }
 
-  const product = { ...current, id, name, price, priceNgn, hidden: false,
+  const product = { ...current, id, name, price, priceNgn, pay, hidden: false,
     category: CATEGORIES[text('category', 20)] ? text('category', 20) : 'script',
     description: text('description', 600),
     features: text('features', 1000).split('\n').map((f) => f.trim()).filter(Boolean).slice(0, 8) };
@@ -256,6 +262,7 @@ ${field('Product name', `<input name="name" required maxlength="90" value="${esc
 ${field('Category', `<select name="category">${Object.entries(CATEGORIES).map(([k, v]) => `<option value="${k}"${(e.category || 'script') === k ? ' selected' : ''}>${esc(v)}</option>`).join('')}</select>`)}
 ${field('Price in naira (Paystack)', `<input name="priceNgn" type="number" min="100" step="1" required value="${esc(e.priceNgn || '')}">`)}
 ${field('Price in dollars (PayPal)', `<input name="price" type="number" min="1" step="0.01" required value="${esc(e.price || '')}">`)}
+<fieldset class="wide pays"><legend>How buyers can pay</legend>${Object.entries(PAY).map(([k, v]) => `<label><input type="checkbox" name="pay" value="${k}"${accepts(e, k) ? ' checked' : ''}> ${v}</label>`).join('')}</fieldset>
 ${field('Description', `<textarea name="description" rows="3" maxlength="600" required>${esc(e.description || '')}</textarea>`, true)}
 ${field('Features, one per line', `<textarea name="features" rows="4">${esc((e.features || []).join('\n'))}</textarea>`, true)}
 ${field('ZIP file, up to 90 MB' + (e.hasFile ? ' (leave empty to keep the current one)' : ''), `<input name="file" type="file" accept=".zip"${e.hasFile ? '' : ' required'}>`)}
@@ -264,7 +271,7 @@ ${field('Cover picture (optional, under 2 MB)', '<input name="image" type="file"
 
   const list = `<section class="panel"><header><h2>Your products</h2><span class="label">${items.length} total</span></header>${items.length ? `<div class="items">${items.map((p) => `
 <article><div class="thumb">${p.image ? `<img src="${esc(p.image)}" alt="">` : esc((p.name || '?')[0])}</div>
-<div class="info"><b>${esc(p.name)}</b><span class="label">${money(p.priceNgn || 0, 'NGN')} · ${money(p.price || 0, 'USD')}</span>
+<div class="info"><b>${esc(p.name)}</b><span class="label">${money(p.priceNgn || 0, 'NGN')} · ${money(p.price || 0, 'USD')}</span><span class="label">${Object.keys(PAY).filter((k) => accepts(p, k)).map((k) => PAY[k].split(' ')[0]).join(' · ')}</span>
 <span class="tag ${p.hidden ? '' : p.hasFile ? 'ok' : 'warn'}">${p.hidden ? 'Hidden' : p.hasFile ? 'Live' : 'Listed, no file'}</span></div>
 <div class="acts"><a class="link" href="?tab=products&edit=${esc(p.id)}">Edit</a><form method="post" action="/dashboard/products"><button class="ghost" name="toggle" value="${esc(p.id)}">${p.hidden ? 'Show' : 'Hide'}</button></form></div></article>`).join('')}</div>` : '<p class="empty">No products yet.</p>'}</section>`;
 
@@ -305,7 +312,8 @@ button{font:inherit;font-weight:700;background:#e6b422;color:#14110d;border:0;bo
 .items{display:grid}.items article{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
 .thumb{width:52px;height:52px;flex:none;border-radius:12px;background:#2b2410;color:#f0cb5c;display:grid;place-items:center;font-size:20px;font-weight:800;overflow:hidden}.thumb img{width:100%;height:100%;object-fit:cover}
 .info{flex:1;display:grid;justify-items:start;gap:2px;min-width:0;overflow-wrap:anywhere}.acts{display:flex;gap:8px;align-items:center}.link{color:var(--mark);font-weight:600;text-decoration:none}.tag.ok{color:var(--up)}.tag.warn{color:var(--down)}
-.codebox{max-width:360px;margin:12vh auto;text-align:center}.codebox form{display:grid;gap:12px}.codebox input{text-align:center;font-size:28px;letter-spacing:8px}.out{margin-top:16px;text-align:right}
+.pays{border:1px solid var(--line);border-radius:10px;padding:8px 12px 12px;display:flex;flex-wrap:wrap;gap:6px 18px}.pays legend{font-size:12px;color:var(--soft);padding:0 4px}.form .pays label{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--ink);min-height:32px}.pays input{width:18px;height:18px;accent-color:#e6b422}
+.codebox button{justify-self:center;padding:10px 32px}.codebox{max-width:360px;margin:12vh auto;text-align:center}.codebox form{display:grid;gap:12px}.codebox input{text-align:center;font-size:28px;letter-spacing:8px}.out{margin-top:16px;text-align:right}
 @media (max-width:760px){.stats{grid-template-columns:1fr 1fr}.grid,.split,.form{grid-template-columns:1fr}.stat strong{font-size:22px}}`;
 
 function locked(request, env) {
@@ -464,7 +472,7 @@ export default {
         if (!/^[a-z0-9-]{1,80}$/.test(id || '') || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email || '')) return json({ error: 'Check your email address.' }, 400);
         const p = await findProduct(env, id);
         const amount = Math.round(Number(p && p.priceNgn) * 100);
-        if (!(amount > 0) || !(await env.FILES.head(id + '.zip'))) return json({ error: 'This product is not available for instant download.' }, 404);
+        if (!(amount > 0) || !accepts(p, 'paystack') || !(await env.FILES.head(id + '.zip'))) return json({ error: 'This product is not available for instant download.' }, 404);
         const reference = 'vr-' + crypto.randomUUID();
         const res = await paystack(env, '/transaction/initialize', { method: 'POST', body: JSON.stringify({
           email, amount, currency: 'NGN', reference, callback_url: env.SITE_URL + '/store/thanks/',
@@ -478,7 +486,7 @@ export default {
         if (!env.PAYPAL_SECRET || !/^[a-z0-9-]{1,80}$/.test(id || '')) return json({ error: 'PayPal is not available.' }, 404);
         const p = await findProduct(env, id);
         const price = Number(p && p.price);
-        if (!(price > 0) || !(await env.FILES.head(id + '.zip'))) return json({ error: 'This product is not available for instant download.' }, 404);
+        if (!(price > 0) || !accepts(p, 'paypal') || !(await env.FILES.head(id + '.zip'))) return json({ error: 'This product is not available for instant download.' }, 404);
         const value = price.toFixed(2);
         const o = await paypal(env, '/v2/checkout/orders', 'POST', { intent: 'CAPTURE',
           purchase_units: [{ description: String(p.name).slice(0, 120), custom_id: await ppTag(env, id, value), amount: { currency_code: 'USD', value } }],
