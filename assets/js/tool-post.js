@@ -172,7 +172,7 @@
     ['sp-head', 'sp-body', 'sp-cat'].forEach((id) => $('#' + id).addEventListener('input', () => (cyc.stale = true)));
     const hl = K.el('button', 'tb tb--sm'); hl.type = 'button'; hl.innerHTML = K.AI_ICON + ' AI headline'; hl.style.marginTop = '.4rem';
     hl.onclick = () => K.busy(hl, async () => { if (!cyc.head.length || cyc.hstale) { const r = await K.rewrite('headline', details() || 'a business flyer'); if (!r) return K.toast('The AI service did not answer. Try again.', 'err'); cyc.head = r; cyc.headI = 0; cyc.hstale = false; } $('#sp-head').value = cyc.head[cyc.headI++ % cyc.head.length].replace(/^["\s]+|["\s]+$/g, '').slice(0, 70); $('#sp-head').dispatchEvent(new Event('input')); });
-    $('#sp-head').closest('label').after(hl);
+    // "AI headlines" below does this job, so the single-headline button is not added.
     const ph = $('#sp-photo').closest('.f'); if (ph) { const row = ph.querySelector('.tp-actions'); const b = K.el('button', 'tb tb--sm'); b.type = 'button'; b.innerHTML = K.AI_ICON + ' AI image'; b.title = 'Make a background picture from your headline'; row.appendChild(b);
       b.onclick = () => K.busy(b, async () => { const d = await K.ai('image', { prompt: (details() || 'abstract gold and dark gradient') + '. Soft lighting, space for text.' }, 90000); if (!d || !d.image) return K.toast('The image service did not answer. Try again.', 'err'); const im = new Image(); im.onload = () => { photo = im; $('#sp-photo-name').textContent = 'AI image'; redraw(); K.toast('Image added as the background'); }; im.src = 'data:image/jpeg;base64,' + d.image.replace(/^data:[^,]*,/, ''); }); }
   });

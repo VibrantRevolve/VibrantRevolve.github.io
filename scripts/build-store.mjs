@@ -20,18 +20,18 @@ const w = {}; new Function('window', await readFile('assets/js/icons.js', 'utf8'
 let wa = '2349012739299';
 try { wa = (await readFile('assets/js/site-config.js', 'utf8')).match(/whatsapp:\s*"(\d+)"/)?.[1] || wa; } catch {}
 
-const card = (p) => {
-  const orig = p.originalPrice > p.price ? `<span class="original">$${esc(p.originalPrice)}</span>` : '';
-  const tag = p.tag ? `<span class="product-tag ${esc(p.tagStyle)}">${esc(p.tag)}</span>` : '';
-  const feats = (p.features || []).map((f) => `<li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> ${esc(f)}</li>`).join('');
+const CATS = { script: 'Script', template: 'Template', ecommerce: 'Ecommerce', tool: 'Tool', asset: 'Design', guide: 'Guide' };
+const card = (p, i) => {
+  const orig = p.originalPrice > p.price ? `<s>$${esc(p.originalPrice)}</s>` : '';
+  const tag = p.tag ? `<span class="pcard-tag">${esc(p.tag)}</span>` : '';
+  const feats = (p.features || []).map((f) => `<li>${esc(f)}</li>`).join('');
   const msg = encodeURIComponent(`Hi, I want to buy "${p.name}" ($${p.price}). Please send payment details.`);
-  return `        <article class="card product-card" data-category="${esc(p.category)}">
-          <div class="product-image" style="color:var(--accent-light,#e8cd7a)">${w.VRIcons.svg(p.icon || 'globe', '3.4rem')}</div>
-          <div class="product-body">
-            ${tag}<h3>${esc(p.name)}</h3><p>${esc(p.description)}</p>
-            <div class="product-price">$${esc(p.price)} ${orig}</div>
-            <ul style="list-style:none;font-size:.85rem;color:var(--text-muted);margin-bottom:1rem">${feats}</ul>
-            <div class="product-actions"><a class="btn btn-primary buy-now-btn" data-id="${esc(p.id)}" href="https://wa.me/${wa}?text=${msg}" target="_blank" rel="noopener">Buy Now — $${esc(p.price)}</a></div>
+  return `        <article class="pcard" data-category="${esc(p.category)}" data-price="${esc(p.price)}" data-name="${esc(p.name)}" data-i="${i}">
+          <div class="pcard-cover">${w.VRIcons.svg(p.icon || 'globe', '2.6rem')}${tag}</div>
+          <div class="pcard-body">
+            <span class="pcard-cat">${esc(CATS[p.category] || p.category)}</span><h3>${esc(p.name)}</h3><p>${esc(p.description)}</p>
+            ${feats ? `<details><summary>Details</summary><ul>${feats}</ul></details>` : ''}
+            <div class="pcard-foot"><div class="pcard-price">$${esc(p.price)} ${orig}</div><a class="btn btn-primary buy-now-btn" data-id="${esc(p.id)}" href="https://wa.me/${wa}?text=${msg}" target="_blank" rel="noopener">Buy now</a></div>
           </div></article>`;
 };
 
@@ -39,7 +39,7 @@ const html = await readFile('store/index.html', 'utf8');
 const block = `<!-- products:start -->\n${products.map(card).join('\n')}\n        <!-- products:end -->`;
 let out;
 if (html.includes('<!-- products:start -->')) out = html.replace(/<!-- products:start -->[\s\S]*?<!-- products:end -->/, () => block);
-else out = html.replace(/(<div class="card-grid" id="products-grid"[^>]*>)[\s\S]*?(<\/div>\s*\n\s*<!-- Guarantee Banner -->)/, (m, a, b) => `${a}\n        ${block}\n      ${b}`);
+else out = html.replace(/(<div class="shop-grid" id="products-grid"[^>]*>)[\s\S]*?(<\/div>\s*\n\s*<!-- Guarantee Banner -->)/, (m, a, b) => `${a}\n        ${block}\n      ${b}`);
 if (out === html && !html.includes('<!-- products:start -->')) { console.error('Could not find the product grid in store/index.html.'); process.exit(1); }
 await writeFile('store/index.html', out);
 console.log(`Store pre-rendered with ${products.length} product(s).`);

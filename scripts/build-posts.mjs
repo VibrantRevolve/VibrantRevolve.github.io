@@ -131,7 +131,6 @@ ${p.url ? `        <p class="post-legal">${lic ? 'Credit to ' + esc(p.source) + 
   <script defer src="/assets/js/main.js"></script>
   <script defer src="/assets/js/post.js"></script>
   <script defer src="/assets/js/site-config.js"></script>
-  <script defer src="/assets/js/banner.js"></script>
   <script defer src="/assets/js/assistant.js"></script>
   <script defer src="/assets/js/enhance.js"></script>
   <script defer src="/assets/js/tools.js"></script>

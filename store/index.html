@@ -21,146 +21,7 @@
   <script defer src="/assets/js/analytics.js"></script>
   <script defer src="/assets/js/icons.js"></script>
   <script defer src="/assets/js/store.js"></script>
-  <script defer src="/assets/js/banner.js"></script>
-
-  <style>
-    .product-card {
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-    }
-    .product-image {
-      width: 100%;
-      aspect-ratio: 16 / 10;
-      background: linear-gradient(135deg, var(--bg-tertiary) 0%, var(--card-bg) 100%);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 3rem;
-      border-bottom: 1px solid var(--border-color);
-      position: relative;
-      overflow: hidden;
-    }
-    .product-body {
-      padding: 1.5rem;
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-    }
-    .product-tag {
-      display: inline-block;
-      background: rgba(var(--accent-rgb), 0.15);
-      color: var(--accent);
-      padding: 0.25rem 0.75rem;
-      border-radius: 50px;
-      font-size: 0.75rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      margin-bottom: 0.75rem;
-    }
-    .product-tag.bestseller { background: rgba(34, 197, 94, 0.15); color: #22c55e; }
-    .product-tag.new { background: rgba(59, 130, 246, 0.15); color: #3b82f6; }
-    .product-tag.hot { background: rgba(239, 68, 68, 0.15); color: #ef4444; }
-    .product-price {
-      font-size: 1.75rem;
-      font-weight: 800;
-      color: var(--text-primary);
-      margin: 0.5rem 0;
-    }
-    .product-price .original {
-      font-size: 1rem;
-      color: var(--text-muted);
-      text-decoration: line-through;
-      margin-left: 0.5rem;
-      font-weight: 500;
-    }
-    .product-actions {
-      margin-top: auto;
-      display: flex;
-      flex-direction: column;
-      gap: 0.75rem;
-    }
-    .trust-row {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.8rem;
-      color: var(--text-muted);
-      margin-top: 0.5rem;
-    }
-    .store-filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      justify-content: center;
-      margin-bottom: 2rem;
-    }
-    .store-filters button {
-      padding: 0.5rem 1.25rem;
-      background: var(--card-bg);
-      border: 1px solid var(--border-color);
-      color: var(--text-secondary);
-      border-radius: 50px;
-      cursor: pointer;
-      font-weight: 600;
-      transition: all var(--transition-base);
-    }
-    .store-filters button:hover,
-    .store-filters button.active {
-      background: var(--accent);
-      color: #000;
-      border-color: var(--accent);
-    }
-    .highlight-banner {
-      background: linear-gradient(135deg, rgba(var(--accent-rgb), 0.1) 0%, rgba(var(--accent-rgb), 0.05) 100%);
-      border: 1px solid rgba(var(--accent-rgb), 0.2);
-      border-radius: var(--radius-md);
-      padding: 1.5rem;
-      text-align: center;
-      margin-bottom: 2rem;
-    }
-    .faq-section {
-      max-width: 800px;
-      margin: 3rem auto 0;
-    }
-    .faq-item {
-      border-bottom: 1px solid var(--border-color);
-      padding: 1.5rem 0;
-    }
-    .faq-item h4 {
-      margin-bottom: 0.5rem;
-      color: var(--accent);
-    }
-    .faq-item p {
-      color: var(--text-secondary);
-      font-size: 0.95rem;
-      margin: 0;
-    }
-    .guarantee-banner {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 2rem;
-      flex-wrap: wrap;
-      padding: 2rem;
-      background: var(--card-bg);
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius-md);
-      margin-top: 3rem;
-    }
-    .guarantee-item {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-      font-size: 0.9rem;
-      color: var(--text-secondary);
-    }
-    .guarantee-item i {
-      color: var(--accent);
-      font-size: 1.2rem;
-    }
-  </style>
+    <link rel="stylesheet" href="/assets/css/store.css">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&display=swap">
   <link rel="stylesheet" href="/assets/css/enhance.css">
   <script defer src="/assets/js/enhance.js"></script>
@@ -212,34 +73,26 @@
   <div id="site-header"></div>
 
   <main id="main">
-    <!-- Hero -->
-    <section class="hero-section" style="min-height: 35vh;">
-      <div class="hero-content">
-        <h1>Digital Store</h1>
-        <p class="hero-subtitle">Premium templates and tools for growing businesses. Build faster, ship sooner.</p>
-        <div class="trust-badges">
-          <span><i class="fas fa-bolt" aria-hidden="true"></i> Fast Delivery</span>
-          <span><i class="fas fa-undo" aria-hidden="true"></i> 7-Day Money Back</span>
-          <span><i class="fas fa-headset" aria-hidden="true"></i> Priority Support</span>
-          <span><i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp Support</span>
-        </div>
+    <section class="shop-head">
+      <div class="shop-wrap">
+        <h1>Digital <em>Store</em></h1>
+        <p>Website templates, business tools and design packs. Buying more than one? <a href="https://wa.me/2349012739299?text=Hi%2C%20I%20want%20a%20bundle%20price" target="_blank" rel="noopener">Ask for a bundle price</a>.</p>
       </div>
     </section>
 
-    <section class="container fade-in-element" style="padding: 2rem 1.5rem 5rem;">
-
-      <!-- Highlight Banner -->
-      <div class="highlight-banner">
-        <p style="margin: 0; font-size: 1.1rem;">
-          <i class="fas fa-gift" style="color: var(--accent);"></i>
-          <strong>Buying more than one?</strong> Message us on WhatsApp for a bundle price.</p>
+    <section class="shop-wrap shop-body">
+      <div class="shop-bar">
+        <input class="store-search" id="store-search" type="search" placeholder="Search products" aria-label="Search products">
+        <select id="store-sort" aria-label="Sort products">
+          <option value="">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="name">Name A to Z</option>
+        </select>
+        <div class="view-toggle" role="group" aria-label="Layout">
+          <button type="button" data-view="grid" aria-pressed="true" aria-label="Grid view"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg></button>
+          <button type="button" data-view="list" aria-pressed="false" aria-label="List view"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h4v4H4zM10 6h10v2H10zM4 10h4v4H4zM10 11h10v2H10zM4 15h4v4H4zM10 16h10v2H10z"/></svg></button>
+        </div>
       </div>
-
-      <input class="store-search" id="store-search" type="search" placeholder="Search products" aria-label="Search products">
-
-      <!-- Filters -->
       <div class="store-filters">
-        <button class="active" data-filter="all">All Products</button>
+        <button class="active" data-filter="all">All</button>
         <button data-filter="script">Scripts &amp; Code</button>
         <button data-filter="template">Templates</button>
         <button data-filter="ecommerce">Ecommerce</button>
@@ -247,91 +100,80 @@
         <button data-filter="asset">Design Assets</button>
         <button data-filter="guide">Guides</button>
       </div>
-
+      <p id="store-count" class="shop-count" role="status"></p>
       <p id="store-none" hidden style="text-align:center">No products match yet. Try another word or category.</p>
 
-      <!-- Products Grid -->
-      <div class="card-grid" id="products-grid" aria-live="polite">
+      <div class="shop-grid" id="products-grid">
         <!-- products:start -->
-        <article class="card product-card" data-category="ecommerce">
-          <div class="product-image" style="color:var(--accent-light,#e8cd7a)"><svg class="vr-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="3.4rem" height="3.4rem" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:-.15em"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg></div>
-          <div class="product-body">
-            <span class="product-tag hot">HOT</span><h3>Nigerian Ecommerce Storefront</h3><p>Complete online store for Nigerian businesses. Paystack &amp; Flutterwave ready. Mobile-first, admin dashboard included.</p>
-            <div class="product-price">$99 <span class="original">$149</span></div>
-            <ul style="list-style:none;font-size:.85rem;color:var(--text-muted);margin-bottom:1rem"><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Product catalog + cart</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Paystack &amp; Flutterwave checkout</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Admin dashboard</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> &quot;Pay on Delivery&quot; option</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> WhatsApp order button</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Delivery fee by state</li></ul>
-            <div class="product-actions"><a class="btn btn-primary buy-now-btn" data-id="nigerian-ecommerce-storefront" href="https://wa.me/2349012739299?text=Hi%2C%20I%20want%20to%20buy%20%22Nigerian%20Ecommerce%20Storefront%22%20(%2499).%20Please%20send%20payment%20details." target="_blank" rel="noopener">Buy Now — $99</a></div>
+        <article class="pcard" data-category="ecommerce" data-price="99" data-name="Nigerian Ecommerce Storefront" data-i="0">
+          <div class="pcard-cover"><svg class="vr-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="2.6rem" height="2.6rem" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:-.15em"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg><span class="pcard-tag">HOT</span></div>
+          <div class="pcard-body">
+            <span class="pcard-cat">Ecommerce</span><h3>Nigerian Ecommerce Storefront</h3><p>Complete online store for Nigerian businesses. Paystack &amp; Flutterwave ready. Mobile-first, admin dashboard included.</p>
+            <details><summary>Details</summary><ul><li>Product catalog + cart</li><li>Paystack &amp; Flutterwave checkout</li><li>Admin dashboard</li><li>&quot;Pay on Delivery&quot; option</li><li>WhatsApp order button</li><li>Delivery fee by state</li></ul></details>
+            <div class="pcard-foot"><div class="pcard-price">$99 <s>$149</s></div><a class="btn btn-primary buy-now-btn" data-id="nigerian-ecommerce-storefront" href="https://wa.me/2349012739299?text=Hi%2C%20I%20want%20to%20buy%20%22Nigerian%20Ecommerce%20Storefront%22%20(%2499).%20Please%20send%20payment%20details." target="_blank" rel="noopener">Buy now</a></div>
           </div></article>
-        <article class="card product-card" data-category="template">
-          <div class="product-image" style="color:var(--accent-light,#e8cd7a)"><svg class="vr-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="3.4rem" height="3.4rem" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:-.15em"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
-          <div class="product-body">
-            <span class="product-tag bestseller">Bestseller</span><h3>Nigerian Business Starter Website</h3><p>Complete HTML/CSS website template for Nigerian SMEs. Mobile responsive, SEO-ready, contact form included.</p>
-            <div class="product-price">$49 <span class="original">$79</span></div>
-            <ul style="list-style:none;font-size:.85rem;color:var(--text-muted);margin-bottom:1rem"><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> 5 pre-built pages</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Mobile responsive</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Contact form + map</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> WhatsApp integration</li></ul>
-            <div class="product-actions"><a class="btn btn-primary buy-now-btn" data-id="nigerian-business-starter-website" href="https://wa.me/2349012739299?text=Hi%2C%20I%20want%20to%20buy%20%22Nigerian%20Business%20Starter%20Website%22%20(%2449).%20Please%20send%20payment%20details." target="_blank" rel="noopener">Buy Now — $49</a></div>
+        <article class="pcard" data-category="template" data-price="49" data-name="Nigerian Business Starter Website" data-i="1">
+          <div class="pcard-cover"><svg class="vr-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="2.6rem" height="2.6rem" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:-.15em"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><span class="pcard-tag">Bestseller</span></div>
+          <div class="pcard-body">
+            <span class="pcard-cat">Template</span><h3>Nigerian Business Starter Website</h3><p>Complete HTML/CSS website template for Nigerian SMEs. Mobile responsive, SEO-ready, contact form included.</p>
+            <details><summary>Details</summary><ul><li>5 pre-built pages</li><li>Mobile responsive</li><li>Contact form + map</li><li>WhatsApp integration</li></ul></details>
+            <div class="pcard-foot"><div class="pcard-price">$49 <s>$79</s></div><a class="btn btn-primary buy-now-btn" data-id="nigerian-business-starter-website" href="https://wa.me/2349012739299?text=Hi%2C%20I%20want%20to%20buy%20%22Nigerian%20Business%20Starter%20Website%22%20(%2449).%20Please%20send%20payment%20details." target="_blank" rel="noopener">Buy now</a></div>
           </div></article>
-        <article class="card product-card" data-category="template">
-          <div class="product-image" style="color:var(--accent-light,#e8cd7a)"><svg class="vr-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="3.4rem" height="3.4rem" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:-.15em"><circle cx="13.5" cy="6.5" r=".6"/><circle cx="17.5" cy="10.5" r=".6"/><circle cx="8.5" cy="7.5" r=".6"/><circle cx="6.5" cy="12.5" r=".6"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.93 0 1.65-.75 1.65-1.69 0-.44-.18-.84-.44-1.13-.29-.29-.44-.65-.44-1.12a1.64 1.64 0 0 1 1.67-1.67h2c3.05 0 5.55-2.5 5.55-5.55C21.97 6.01 17.46 2 12 2z"/></svg></div>
-          <div class="product-body">
-            <span class="product-tag new">NEW</span><h3>Artist Portfolio Pro</h3><p>For musicians, photographers, painters, and creatives. Gallery, music player, booking form, press kit.</p>
-            <div class="product-price">$39 </div>
-            <ul style="list-style:none;font-size:.85rem;color:var(--text-muted);margin-bottom:1rem"><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Image/video gallery</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Embedded music player</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Event/gig calendar</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Press kit download</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Dark, moody aesthetic</li></ul>
-            <div class="product-actions"><a class="btn btn-primary buy-now-btn" data-id="artist-portfolio-pro" href="https://wa.me/2349012739299?text=Hi%2C%20I%20want%20to%20buy%20%22Artist%20Portfolio%20Pro%22%20(%2439).%20Please%20send%20payment%20details." target="_blank" rel="noopener">Buy Now — $39</a></div>
+        <article class="pcard" data-category="template" data-price="39" data-name="Artist Portfolio Pro" data-i="2">
+          <div class="pcard-cover"><svg class="vr-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="2.6rem" height="2.6rem" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:-.15em"><circle cx="13.5" cy="6.5" r=".6"/><circle cx="17.5" cy="10.5" r=".6"/><circle cx="8.5" cy="7.5" r=".6"/><circle cx="6.5" cy="12.5" r=".6"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.93 0 1.65-.75 1.65-1.69 0-.44-.18-.84-.44-1.13-.29-.29-.44-.65-.44-1.12a1.64 1.64 0 0 1 1.67-1.67h2c3.05 0 5.55-2.5 5.55-5.55C21.97 6.01 17.46 2 12 2z"/></svg><span class="pcard-tag">NEW</span></div>
+          <div class="pcard-body">
+            <span class="pcard-cat">Template</span><h3>Artist Portfolio Pro</h3><p>For musicians, photographers, painters, and creatives. Gallery, music player, booking form, press kit.</p>
+            <details><summary>Details</summary><ul><li>Image/video gallery</li><li>Embedded music player</li><li>Event/gig calendar</li><li>Press kit download</li><li>Dark, moody aesthetic</li></ul></details>
+            <div class="pcard-foot"><div class="pcard-price">$39 </div><a class="btn btn-primary buy-now-btn" data-id="artist-portfolio-pro" href="https://wa.me/2349012739299?text=Hi%2C%20I%20want%20to%20buy%20%22Artist%20Portfolio%20Pro%22%20(%2439).%20Please%20send%20payment%20details." target="_blank" rel="noopener">Buy now</a></div>
           </div></article>
-        <article class="card product-card" data-category="template">
-          <div class="product-image" style="color:var(--accent-light,#e8cd7a)"><svg class="vr-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="3.4rem" height="3.4rem" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:-.15em"><path d="M3 9.5 12 2l9 7.5V20a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
-          <div class="product-body">
-            <span class="product-tag new">NEW</span><h3>Real Estate Pro Landing</h3><p>For agents and developers in Lagos, Abuja, Port Harcourt. Property listings, mortgage calculator, inquiry forms.</p>
-            <div class="product-price">$59 </div>
-            <ul style="list-style:none;font-size:.85rem;color:var(--text-muted);margin-bottom:1rem"><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Property grid + filters</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Mortgage calculator</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Schedule viewing form</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Agent profile pages</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Naira + USD pricing</li></ul>
-            <div class="product-actions"><a class="btn btn-primary buy-now-btn" data-id="real-estate-pro-landing" href="https://wa.me/2349012739299?text=Hi%2C%20I%20want%20to%20buy%20%22Real%20Estate%20Pro%20Landing%22%20(%2459).%20Please%20send%20payment%20details." target="_blank" rel="noopener">Buy Now — $59</a></div>
+        <article class="pcard" data-category="template" data-price="59" data-name="Real Estate Pro Landing" data-i="3">
+          <div class="pcard-cover"><svg class="vr-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="2.6rem" height="2.6rem" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:-.15em"><path d="M3 9.5 12 2l9 7.5V20a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span class="pcard-tag">NEW</span></div>
+          <div class="pcard-body">
+            <span class="pcard-cat">Template</span><h3>Real Estate Pro Landing</h3><p>For agents and developers in Lagos, Abuja, Port Harcourt. Property listings, mortgage calculator, inquiry forms.</p>
+            <details><summary>Details</summary><ul><li>Property grid + filters</li><li>Mortgage calculator</li><li>Schedule viewing form</li><li>Agent profile pages</li><li>Naira + USD pricing</li></ul></details>
+            <div class="pcard-foot"><div class="pcard-price">$59 </div><a class="btn btn-primary buy-now-btn" data-id="real-estate-pro-landing" href="https://wa.me/2349012739299?text=Hi%2C%20I%20want%20to%20buy%20%22Real%20Estate%20Pro%20Landing%22%20(%2459).%20Please%20send%20payment%20details." target="_blank" rel="noopener">Buy now</a></div>
           </div></article>
-        <article class="card product-card" data-category="template">
-          <div class="product-image" style="color:var(--accent-light,#e8cd7a)"><svg class="vr-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="3.4rem" height="3.4rem" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:-.15em"><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7"/><line x1="2" y1="18" x2="22" y2="18"/></svg></div>
-          <div class="product-body">
-            <span class="product-tag new">NEW</span><h3>Church Website Pro</h3><p>For churches and ministries. Sermons, events, online giving, prayer requests, branch locator.</p>
-            <div class="product-price">$49 </div>
-            <ul style="list-style:none;font-size:.85rem;color:var(--text-muted);margin-bottom:1rem"><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Sermon archive (audio/video)</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Event calendar</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Online giving (Paystack)</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Prayer request form</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Branch locator</li></ul>
-            <div class="product-actions"><a class="btn btn-primary buy-now-btn" data-id="church-website-pro" href="https://wa.me/2349012739299?text=Hi%2C%20I%20want%20to%20buy%20%22Church%20Website%20Pro%22%20(%2449).%20Please%20send%20payment%20details." target="_blank" rel="noopener">Buy Now — $49</a></div>
+        <article class="pcard" data-category="template" data-price="49" data-name="Church Website Pro" data-i="4">
+          <div class="pcard-cover"><svg class="vr-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="2.6rem" height="2.6rem" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:-.15em"><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7"/><line x1="2" y1="18" x2="22" y2="18"/></svg><span class="pcard-tag">NEW</span></div>
+          <div class="pcard-body">
+            <span class="pcard-cat">Template</span><h3>Church Website Pro</h3><p>For churches and ministries. Sermons, events, online giving, prayer requests, branch locator.</p>
+            <details><summary>Details</summary><ul><li>Sermon archive (audio/video)</li><li>Event calendar</li><li>Online giving (Paystack)</li><li>Prayer request form</li><li>Branch locator</li></ul></details>
+            <div class="pcard-foot"><div class="pcard-price">$49 </div><a class="btn btn-primary buy-now-btn" data-id="church-website-pro" href="https://wa.me/2349012739299?text=Hi%2C%20I%20want%20to%20buy%20%22Church%20Website%20Pro%22%20(%2449).%20Please%20send%20payment%20details." target="_blank" rel="noopener">Buy now</a></div>
           </div></article>
-        <article class="card product-card" data-category="template">
-          <div class="product-image" style="color:var(--accent-light,#e8cd7a)"><svg class="vr-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="3.4rem" height="3.4rem" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:-.15em"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></div>
-          <div class="product-body">
-            <span class="product-tag ">Premium</span><h3>SaaS Starter Kit</h3><p>Full-stack starter template for SaaS apps. Auth, payments, dashboard, database — all wired up.</p>
-            <div class="product-price">$79 <span class="original">$129</span></div>
-            <ul style="list-style:none;font-size:.85rem;color:var(--text-muted);margin-bottom:1rem"><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> React + Node.js + MongoDB</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> User auth (JWT + bcrypt)</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Stripe payment integration</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Admin dashboard included</li></ul>
-            <div class="product-actions"><a class="btn btn-primary buy-now-btn" data-id="saas-starter-kit" href="https://wa.me/2349012739299?text=Hi%2C%20I%20want%20to%20buy%20%22SaaS%20Starter%20Kit%22%20(%2479).%20Please%20send%20payment%20details." target="_blank" rel="noopener">Buy Now — $79</a></div>
+        <article class="pcard" data-category="template" data-price="79" data-name="SaaS Starter Kit" data-i="5">
+          <div class="pcard-cover"><svg class="vr-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="2.6rem" height="2.6rem" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:-.15em"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg><span class="pcard-tag">Premium</span></div>
+          <div class="pcard-body">
+            <span class="pcard-cat">Template</span><h3>SaaS Starter Kit</h3><p>Full-stack starter template for SaaS apps. Auth, payments, dashboard, database — all wired up.</p>
+            <details><summary>Details</summary><ul><li>React + Node.js + MongoDB</li><li>User auth (JWT + bcrypt)</li><li>Stripe payment integration</li><li>Admin dashboard included</li></ul></details>
+            <div class="pcard-foot"><div class="pcard-price">$79 <s>$129</s></div><a class="btn btn-primary buy-now-btn" data-id="saas-starter-kit" href="https://wa.me/2349012739299?text=Hi%2C%20I%20want%20to%20buy%20%22SaaS%20Starter%20Kit%22%20(%2479).%20Please%20send%20payment%20details." target="_blank" rel="noopener">Buy now</a></div>
           </div></article>
-        <article class="card product-card" data-category="template">
-          <div class="product-image" style="color:var(--accent-light,#e8cd7a)"><svg class="vr-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="3.4rem" height="3.4rem" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:-.15em"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
-          <div class="product-body">
-            <span class="product-tag ">Popular</span><h3>Developer Portfolio Pro Template</h3><p>The exact portfolio structure that gets developers hired. Dark/light mode, animations, SEO optimized.</p>
-            <div class="product-price">$29 </div>
-            <ul style="list-style:none;font-size:.85rem;color:var(--text-muted);margin-bottom:1rem"><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Dark &amp; light mode</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> 6 project showcases</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Contact form + booking</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> 1-click deploy to Vercel</li></ul>
-            <div class="product-actions"><a class="btn btn-primary buy-now-btn" data-id="developer-portfolio-pro-template" href="https://wa.me/2349012739299?text=Hi%2C%20I%20want%20to%20buy%20%22Developer%20Portfolio%20Pro%20Template%22%20(%2429).%20Please%20send%20payment%20details." target="_blank" rel="noopener">Buy Now — $29</a></div>
+        <article class="pcard" data-category="template" data-price="29" data-name="Developer Portfolio Pro Template" data-i="6">
+          <div class="pcard-cover"><svg class="vr-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="2.6rem" height="2.6rem" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:-.15em"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg><span class="pcard-tag">Popular</span></div>
+          <div class="pcard-body">
+            <span class="pcard-cat">Template</span><h3>Developer Portfolio Pro Template</h3><p>The exact portfolio structure that gets developers hired. Dark/light mode, animations, SEO optimized.</p>
+            <details><summary>Details</summary><ul><li>Dark &amp; light mode</li><li>6 project showcases</li><li>Contact form + booking</li><li>1-click deploy to Vercel</li></ul></details>
+            <div class="pcard-foot"><div class="pcard-price">$29 </div><a class="btn btn-primary buy-now-btn" data-id="developer-portfolio-pro-template" href="https://wa.me/2349012739299?text=Hi%2C%20I%20want%20to%20buy%20%22Developer%20Portfolio%20Pro%20Template%22%20(%2429).%20Please%20send%20payment%20details." target="_blank" rel="noopener">Buy now</a></div>
           </div></article>
-        <article class="card product-card" data-category="tool">
-          <div class="product-image" style="color:var(--accent-light,#e8cd7a)"><svg class="vr-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="3.4rem" height="3.4rem" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:-.15em"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
-          <div class="product-body">
-            <span class="product-tag ">Tool</span><h3>Invoice &amp; Quote Generator</h3><p>Python script that generates branded PDF invoices and quotes. Perfect for freelancers and small agencies.</p>
-            <div class="product-price">$15 </div>
-            <ul style="list-style:none;font-size:.85rem;color:var(--text-muted);margin-bottom:1rem"><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Branded PDF output</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Auto-calculate totals</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Multiple currency support</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> CSV export for accounting</li></ul>
-            <div class="product-actions"><a class="btn btn-primary buy-now-btn" data-id="invoice-quote-generator" href="https://wa.me/2349012739299?text=Hi%2C%20I%20want%20to%20buy%20%22Invoice%20%26%20Quote%20Generator%22%20(%2415).%20Please%20send%20payment%20details." target="_blank" rel="noopener">Buy Now — $15</a></div>
+        <article class="pcard" data-category="tool" data-price="15" data-name="Invoice &amp; Quote Generator" data-i="7">
+          <div class="pcard-cover"><svg class="vr-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="2.6rem" height="2.6rem" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:-.15em"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg><span class="pcard-tag">Tool</span></div>
+          <div class="pcard-body">
+            <span class="pcard-cat">Tool</span><h3>Invoice &amp; Quote Generator</h3><p>Python script that generates branded PDF invoices and quotes. Perfect for freelancers and small agencies.</p>
+            <details><summary>Details</summary><ul><li>Branded PDF output</li><li>Auto-calculate totals</li><li>Multiple currency support</li><li>CSV export for accounting</li></ul></details>
+            <div class="pcard-foot"><div class="pcard-price">$15 </div><a class="btn btn-primary buy-now-btn" data-id="invoice-quote-generator" href="https://wa.me/2349012739299?text=Hi%2C%20I%20want%20to%20buy%20%22Invoice%20%26%20Quote%20Generator%22%20(%2415).%20Please%20send%20payment%20details." target="_blank" rel="noopener">Buy now</a></div>
           </div></article>
-        <article class="card product-card" data-category="asset">
-          <div class="product-image" style="color:var(--accent-light,#e8cd7a)"><svg class="vr-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="3.4rem" height="3.4rem" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:-.15em"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></div>
-          <div class="product-body">
-            <span class="product-tag ">Design</span><h3>Social Media Starter Kit</h3><p>30 Canva templates for Instagram, Facebook &amp; Twitter. Perfect for Nigerian small businesses and creators.</p>
-            <div class="product-price">$19 </div>
-            <ul style="list-style:none;font-size:.85rem;color:var(--text-muted);margin-bottom:1rem"><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> 30 editable templates</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Instagram, FB, Twitter sizes</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Brand color guides included</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Canva + PSD files</li></ul>
-            <div class="product-actions"><a class="btn btn-primary buy-now-btn" data-id="social-media-starter-kit" href="https://wa.me/2349012739299?text=Hi%2C%20I%20want%20to%20buy%20%22Social%20Media%20Starter%20Kit%22%20(%2419).%20Please%20send%20payment%20details." target="_blank" rel="noopener">Buy Now — $19</a></div>
+        <article class="pcard" data-category="asset" data-price="19" data-name="Social Media Starter Kit" data-i="8">
+          <div class="pcard-cover"><svg class="vr-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="2.6rem" height="2.6rem" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:-.15em"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg><span class="pcard-tag">Design</span></div>
+          <div class="pcard-body">
+            <span class="pcard-cat">Design</span><h3>Social Media Starter Kit</h3><p>30 Canva templates for Instagram, Facebook &amp; Twitter. Perfect for Nigerian small businesses and creators.</p>
+            <details><summary>Details</summary><ul><li>30 editable templates</li><li>Instagram, FB, Twitter sizes</li><li>Brand color guides included</li><li>Canva + PSD files</li></ul></details>
+            <div class="pcard-foot"><div class="pcard-price">$19 </div><a class="btn btn-primary buy-now-btn" data-id="social-media-starter-kit" href="https://wa.me/2349012739299?text=Hi%2C%20I%20want%20to%20buy%20%22Social%20Media%20Starter%20Kit%22%20(%2419).%20Please%20send%20payment%20details." target="_blank" rel="noopener">Buy now</a></div>
           </div></article>
-        <article class="card product-card" data-category="guide">
-          <div class="product-image" style="color:var(--accent-light,#e8cd7a)"><svg class="vr-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="3.4rem" height="3.4rem" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:-.15em"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></svg></div>
-          <div class="product-body">
-            <span class="product-tag ">Guide</span><h3>CV ATS Optimizer Guide</h3><p>PDF guide + checklist to make your CV pass Applicant Tracking Systems. Get more interview calls.</p>
-            <div class="product-price">$9 </div>
-            <ul style="list-style:none;font-size:.85rem;color:var(--text-muted);margin-bottom:1rem"><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> ATS checklist (50+ points)</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Before/after examples</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> Keyword optimization tips</li><li><i class="fas fa-check" style="color:var(--accent);margin-right:.3rem" aria-hidden="true"></i> LinkedIn profile bonus</li></ul>
-            <div class="product-actions"><a class="btn btn-primary buy-now-btn" data-id="cv-ats-optimizer-guide" href="https://wa.me/2349012739299?text=Hi%2C%20I%20want%20to%20buy%20%22CV%20ATS%20Optimizer%20Guide%22%20(%249).%20Please%20send%20payment%20details." target="_blank" rel="noopener">Buy Now — $9</a></div>
+        <article class="pcard" data-category="guide" data-price="9" data-name="CV ATS Optimizer Guide" data-i="9">
+          <div class="pcard-cover"><svg class="vr-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="2.6rem" height="2.6rem" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="vertical-align:-.15em"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></svg><span class="pcard-tag">Guide</span></div>
+          <div class="pcard-body">
+            <span class="pcard-cat">Guide</span><h3>CV ATS Optimizer Guide</h3><p>PDF guide + checklist to make your CV pass Applicant Tracking Systems. Get more interview calls.</p>
+            <details><summary>Details</summary><ul><li>ATS checklist (50+ points)</li><li>Before/after examples</li><li>Keyword optimization tips</li><li>LinkedIn profile bonus</li></ul></details>
+            <div class="pcard-foot"><div class="pcard-price">$9 </div><a class="btn btn-primary buy-now-btn" data-id="cv-ats-optimizer-guide" href="https://wa.me/2349012739299?text=Hi%2C%20I%20want%20to%20buy%20%22CV%20ATS%20Optimizer%20Guide%22%20(%249).%20Please%20send%20payment%20details." target="_blank" rel="noopener">Buy now</a></div>
           </div></article>
         <!-- products:end -->
       </div>
