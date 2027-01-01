@@ -26,7 +26,7 @@ window.VR_CONFIG = {
   // Optional: Google Appointment Schedule / Calendly link for /book/. "" = the page shows a "request a time" form that sends to WhatsApp.
   bookingUrl: "",
   // URL of your store Worker (see workers/store/README.md). "" = pay-and-download is off.
-  storeApiUrl: "",
+  storeApiUrl: "https://vr-store.vr-studio.workers.dev",
   // true = PayPal (USD) buyers also get the automatic download (needs storeApiUrl and PayPal set up in the Worker).
   paypalAutoDownload: false,
   currency: "USD",
